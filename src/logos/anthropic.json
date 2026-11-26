@@ -1,0 +1,19 @@
+{
+  "id": "anthropic",
+  "displayName": "Anthropic",
+  "brandColor": "#D97757",
+  "backingColor": "#141821",
+  "borderColor": "#D97757",
+  "grid": [
+    "...CC....CC...",
+    "..CCCC...CC...",
+    "..CC.CC..CC...",
+    ".CC..CC...CC..",
+    ".CCCCCCC..CC..",
+    "CC....CC...CC.",
+    "CC....CC...CC."
+  ],
+  "palette": {
+    "C": { "color": "#E68A68", "emit": 1.05 }
+  }
+}

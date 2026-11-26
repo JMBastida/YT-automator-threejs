@@ -1,0 +1,23 @@
+{
+  "id": "tsmc",
+  "displayName": "TSMC",
+  "brandColor": "#E11D48",
+  "backingColor": "#161B26",
+  "borderColor": "#E11D48",
+  "grid": [
+    "....RRRRRR....",
+    "..RRRRRRRRRR..",
+    ".RR.WW..WW.RR.",
+    "RR.WWWWWWWW.RR",
+    "RR.WW.RR.WW.RR",
+    "RR.WWWWWWWW.RR",
+    "RR.WW.RR.WW.RR",
+    ".RR.WWWWWW.RR.",
+    "..RRRRRRRRRR..",
+    "....RRRRRR...."
+  ],
+  "palette": {
+    "R": { "color": "#E11D48", "emit": 1.05 },
+    "W": { "color": "#F8FAFC", "emit": 0.85 }
+  }
+}

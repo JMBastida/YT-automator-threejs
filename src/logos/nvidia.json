@@ -1,0 +1,28 @@
+{
+  "id": "nvidia",
+  "displayName": "NVIDIA",
+  "brandColor": "#76B900",
+  "backingColor": "#F8FAFC",
+  "backingEmit": 0.45,
+  "borderColor": "#1E293B",
+  "grid": [
+    "........GGGGGGGGGGGGGG",
+    "......GGGGGGGGGGGGGGGG",
+    "....GGGG...GGGGGGGGGGG",
+    "..GGG...GGG..GGGGGGGGG",
+    ".GG..GGG..GG..GGGGGGGG",
+    "GG..GG..GG..G..GGGGGGG",
+    "G..GG.GG.GG..G..GGGGGG",
+    "G..G..G..GGG..G..GGGGG",
+    "G..GG.GG...G....GGGGGG",
+    "GG..GG..GGG...GGGGGGGG",
+    ".GG..GGG....GGGGGGGGGG",
+    "..GGG...GGGGGGGGGGGGGG",
+    "....GGGGGGGGGGGGGGGGGG",
+    "......GGGGGGGGGGGGGGGG",
+    "........GGGGGGGGGGGGGG"
+  ],
+  "palette": {
+    "G": { "color": "#76B900", "emit": 0.95 }
+  }
+}

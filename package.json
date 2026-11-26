@@ -1,0 +1,45 @@
+{
+  "name": "yt-tech-automator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Automated 2D minimalist educational tech video pipeline (Remotion + dual-language ES/EN)",
+  "scripts": {
+    "studio": "remotion studio",
+    "dev": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "build": "remotion bundle src/index.ts --out-dir=build",
+    "render:en": "remotion render src/index.ts ai-token-poc-EN out/ai-token-poc-en.mp4",
+    "render:es": "remotion render src/index.ts ai-token-poc-ES out/ai-token-poc-es.mp4",
+    "render:both": "npm run render:en && npm run render:es",
+    "render:shorts": "tsx scripts/render-shorts.ts",
+    "generate:audio": "tsx scripts/generate-audio.ts",
+    "generate:sfx": "tsx scripts/generate-sfx.ts",
+    "generate:storyboard": "tsx scripts/generate-storyboard.ts",
+    "generate:asset": "tsx scripts/generate-asset.ts",
+    "fetch-transcript": "tsx scripts/fetch-transcript.ts",
+    "fetch-reference": "tsx scripts/fetch-transcript.ts --visuals",
+    "postprocess": "tsx scripts/postprocess-audio.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/cli": "4.0.546",
+    "@remotion/paths": "^4.0.546",
+    "@remotion/three": "^4.0.546",
+    "@types/three": "^0.170.0",
+    "dotenv": "^16.4.7",
+    "lucide-react": "^0.475.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.546",
+    "three": "^0.170.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.12",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,35 @@
+1
+00:00:00,184 --> 00:00:02,344
+AI models never read words the way
+
+2
+00:00:02,344 --> 00:00:04,924
+you do. They slice every prompt into
+
+3
+00:00:04,924 --> 00:00:06,264
+tiny pieces called tokens.
+
+4
+00:00:06,642 --> 00:00:08,782
+A common word is one token, while
+
+5
+00:00:08,782 --> 00:00:11,402
+complex words break into chunks, each mapped
+
+6
+00:00:11,402 --> 00:00:12,277
+to a unique ID.
+
+7
+00:00:12,650 --> 00:00:15,590
+Roughly four characters make one token. More
+
+8
+00:00:15,590 --> 00:00:18,310
+tokens mean higher cost, slower speed, and
+
+9
+00:00:18,310 --> 00:00:18,970
+less memory.

@@ -1,0 +1,275 @@
+1
+00:00:00,100 --> 00:00:02,940
+For over twenty years, a single capital
+
+2
+00:00:02,940 --> 00:00:06,384
+letter silently disabled HTTPS encryption in PHP.
+
+3
+00:00:07,384 --> 00:00:08,921
+If a URL ended its scheme with
+
+4
+00:00:08,921 --> 00:00:11,261
+an uppercase S, your data traveled in
+
+5
+00:00:11,261 --> 00:00:11,842
+plain text.
+
+6
+00:00:12,367 --> 00:00:15,514
+Write lowercase https in file get contents,
+
+7
+00:00:15,514 --> 00:00:17,811
+and PHP wraps your request inside a
+
+8
+00:00:17,811 --> 00:00:22,329
+secure TLS tunnel. Capitalize that final S,
+
+9
+00:00:22,329 --> 00:00:24,203
+and the request slips right past encryption
+
+10
+00:00:24,203 --> 00:00:25,215
+without warning.
+
+11
+00:00:25,733 --> 00:00:27,705
+No exception was thrown, and no error
+
+12
+00:00:27,705 --> 00:00:30,849
+appeared in your logs. PHP treated the
+
+13
+00:00:30,849 --> 00:00:34,629
+secure address like unencrypted traffic, exposing headers,
+
+14
+00:00:34,629 --> 00:00:37,377
+payloads, and secret tokens across the network.
+
+15
+00:00:37,900 --> 00:00:40,251
+The culprit hides inside PHP's underlying C
+
+16
+00:00:40,251 --> 00:00:43,677
+source code. To enable SSL, it checks
+
+17
+00:00:43,677 --> 00:00:45,370
+if the scheme length exceeds four and
+
+18
+00:00:45,370 --> 00:00:49,248
+character index four equals lowercase s. An
+
+19
+00:00:49,248 --> 00:00:50,836
+uppercase S simply fails.
+
+20
+00:00:51,333 --> 00:00:52,718
+Right next to it sat the exact
+
+21
+00:00:52,718 --> 00:00:56,403
+same mistake for secure FTP. Because FTP
+
+22
+00:00:56,403 --> 00:00:58,659
+is one letter shorter, the code checked
+
+23
+00:00:58,659 --> 00:01:01,449
+index three for lowercase s, leaving uppercase
+
+24
+00:01:01,449 --> 00:01:02,764
+FTPS unencrypted too.
+
+25
+00:01:03,267 --> 00:01:05,140
+This flaw entered in PHP four point
+
+26
+00:01:05,140 --> 00:01:08,406
+three over two decades ago, survived refactors
+
+27
+00:01:08,406 --> 00:01:10,425
+nine years back, and reached PHP eight
+
+28
+00:01:10,425 --> 00:01:13,275
+point five, earning a high severity score
+
+29
+00:01:13,275 --> 00:01:14,399
+of eight point two.
+
+30
+00:01:14,900 --> 00:01:16,934
+Online critics joked it was a feature,
+
+31
+00:01:16,934 --> 00:01:20,402
+asking who writes uppercase schemes anyway. Yet
+
+32
+00:01:20,402 --> 00:01:22,897
+the official URI standard, RFC thirty nine
+
+33
+00:01:22,897 --> 00:01:25,574
+eighty six, mandates that protocol schemes are
+
+34
+00:01:25,574 --> 00:01:27,468
+strictly case insensitive.
+
+35
+00:01:28,000 --> 00:01:29,934
+Developers do not type a capital S
+
+36
+00:01:29,934 --> 00:01:32,330
+by mistake, attackers inject it on purpose.
+
+37
+00:01:33,330 --> 00:01:35,668
+By feeding mixed case URLs into webhooks
+
+38
+00:01:35,668 --> 00:01:38,143
+or callbacks, an attacker can force silent
+
+39
+00:01:38,143 --> 00:01:39,390
+plaintext downgrades.
+
+40
+00:01:39,900 --> 00:01:41,979
+Worst of all, avoiding file get contents
+
+41
+00:01:41,979 --> 00:01:45,035
+directly did not protect your app. Built
+
+42
+00:01:45,035 --> 00:01:47,328
+in PHP functions like exif read data
+
+43
+00:01:47,328 --> 00:01:49,412
+and simple XML load file use that
+
+44
+00:01:49,412 --> 00:01:51,579
+same stream engine underneath.
+
+45
+00:01:52,100 --> 00:01:53,918
+When any of those wrappers fetches a
+
+46
+00:01:53,918 --> 00:01:55,736
+remote image or XML feed with an
+
+47
+00:01:55,736 --> 00:01:57,836
+uppercase S, the packet hits that single
+
+48
+00:01:57,836 --> 00:01:59,819
+C character check and gets diverted away
+
+49
+00:01:59,819 --> 00:02:00,381
+from TLS.
+
+50
+00:02:01,667 --> 00:02:03,916
+Instead of an encrypted tunnel, your server
+
+51
+00:02:03,916 --> 00:02:06,520
+opens a transparent connection across the wire,
+
+52
+00:02:06,520 --> 00:02:08,999
+letting any network sniffer read internal requests
+
+53
+00:02:08,999 --> 00:02:11,302
+and credentials while legacy PHP versions stay
+
+54
+00:02:11,302 --> 00:02:12,258
+vulnerable.
+
+55
+00:02:12,767 --> 00:02:15,704
+Then came the final twist. Viral posts
+
+56
+00:02:15,704 --> 00:02:18,703
+praised artificial intelligence for uncovering a twenty
+
+57
+00:02:18,703 --> 00:02:20,707
+year bug humans missed, yet a security
+
+58
+00:02:20,707 --> 00:02:22,917
+researcher had already published it earlier and
+
+59
+00:02:22,917 --> 00:02:24,558
+almost nobody paid attention.
+
+60
+00:02:25,067 --> 00:02:26,988
+Whether AI found the flaw directly in
+
+61
+00:02:26,988 --> 00:02:29,812
+C or surfaced that overlooked report, modern
+
+62
+00:02:29,812 --> 00:02:32,694
+PHP patches finally normalize scheme casing so
+
+63
+00:02:32,694 --> 00:02:35,383
+both lowercase and uppercase URLs lock into
+
+64
+00:02:35,383 --> 00:02:35,844
+TLS.
+
+65
+00:02:36,367 --> 00:02:38,761
+Old code is not automatically broken, yet
+
+66
+00:02:38,761 --> 00:02:41,432
+twenty years in production never guarantees perfection.
+
+67
+00:02:42,432 --> 00:02:45,509
+Sometimes, the entire wall between encrypted security
+
+68
+00:02:45,509 --> 00:02:46,990
+and plain text comes down to one
+
+69
+00:02:46,990 --> 00:02:48,043
+capital letter.

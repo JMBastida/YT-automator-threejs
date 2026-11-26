@@ -1,0 +1,21 @@
+{
+  "id": "datacenter-tech",
+  "displayName": "Data Center Technician",
+  "notes": "Amber hard hat with headlamp, cyber visor, safety overalls.",
+  "seed": 12,
+  "appearance": {
+    "skin": "#9e5e36",
+    "hairStyle": "short",
+    "hairColor": "#242024",
+    "hatStyle": "hard_hat",
+    "hatColor": "#FBBF24",
+    "eyeStyle": "visor",
+    "facialHair": "stubble",
+    "topStyle": "overalls",
+    "topColor": "#E2E8F0",
+    "bottomStyle": "cargo",
+    "bottomColor": "#1E293B",
+    "shoeColor": "#181a20",
+    "accessory": "none"
+  }
+}

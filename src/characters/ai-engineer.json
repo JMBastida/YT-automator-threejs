@@ -1,0 +1,22 @@
+{
+  "id": "ai-engineer",
+  "displayName": "AI Engineer",
+  "notes": "Studio headphones, emerald hoodie, cyan tech backpack.",
+  "seed": 27,
+  "appearance": {
+    "skin": "#eab586",
+    "hairStyle": "short",
+    "hairColor": "#4a3121",
+    "hatStyle": "headphones",
+    "hatColor": "#38BDF8",
+    "eyeStyle": "classic",
+    "facialHair": "none",
+    "topStyle": "hoodie",
+    "topColor": "#76B900",
+    "bottomStyle": "cargo",
+    "bottomColor": "#1E293B",
+    "shoeColor": "#fcfaf5",
+    "accessory": "backpack",
+    "accessoryColor": "#38BDF8"
+  }
+}

@@ -1,0 +1,2172 @@
+{
+  "id": "nvidia-crash-analysis",
+  "compositionPrefix": "NvidiaCrashAnalysis",
+  "title": {
+    "en": "Why Did Nvidia Crash 48% After Record Earnings?",
+    "es": "¿Por Qué Cayó Nvidia un 48% Tras Resultados Récord?"
+  },
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audioTracks": {
+    "en": "audio/nvidia-crash-analysis-en.wav",
+    "es": "audio/nvidia-crash-analysis-es.wav"
+  },
+  "subtitles": {
+    "en": "subtitles/nvidia-crash-analysis-en.srt",
+    "es": "subtitles/nvidia-crash-analysis-es.srt"
+  },
+  "scenes": [
+    {
+      "id": "s01-the-paradox",
+      "type": "kinetic_hook",
+      "durationSeconds": 11,
+      "narration": {
+        "en": "Nvidia just posted record quarterly revenue, up one hundred three percent year over year, and raised guidance. Yet its stock plunged forty eight percent from two hundred forty dollars to one hundred twenty five.",
+        "es": "Nvidia acaba de anunciar ingresos trimestrales récord, con un alza del ciento tres por ciento anual, y subió sus previsiones. Aun así, su acción cayó cuarenta y ocho por ciento, de doscientos cuarenta dólares a ciento veinticinco."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.28
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 1.2,
+          "volume": 0.3
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 6.4,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "01 · THE PARADOX",
+          "es": "01 · LA PARADOJA"
+        },
+        "headline": {
+          "en": "Record +103% Revenue. 48% Stock Crash.",
+          "es": "Ingresos +103% Récord. Caída del 48%."
+        },
+        "subheadline": {
+          "en": "Wall Street sold off the market's biggest AI winner",
+          "es": "Wall Street vendió al mayor ganador de la IA"
+        },
+        "visualMetaphor": "Animated side-by-side revenue growth (+103% YoY) vs stock plunge ($240 -> $125) charts with curious stick figure.",
+        "diagramKind": "world-price-cliff",
+        "highlightPhrase": {
+          "en": "48% Stock Crash.",
+          "es": "Caída del 48%."
+        },
+        "bigStat": {
+          "value": "-48%",
+          "label": {
+            "en": "$240 -> $125 per share",
+            "es": "$240 -> $125 por acción"
+          },
+          "accent": "rose",
+          "secondaryValue": "+103%",
+          "secondaryLabel": {
+            "en": "YoY Quarterly Revenue",
+            "es": "Ingresos Anuales"
+          }
+        },
+        "cards": [
+          {
+            "id": "c1",
+            "title": {
+              "en": "Guidance Raised",
+              "es": "Guía al Alza"
+            },
+            "icon": "Sparkles",
+            "accent": "emerald"
+          },
+          {
+            "id": "c2",
+            "title": {
+              "en": "Sharp Repricing",
+              "es": "Reajuste Brusco"
+            },
+            "icon": "TrendingDown",
+            "accent": "rose"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.05,
+          "focuses": [
+            {
+              "startSec": 2.2,
+              "endSec": 7.5,
+              "panTo": [
+                -45,
+                -18
+              ],
+              "zoomTo": 1.06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s02-market-cap-pe",
+      "type": "presenter_breakdown",
+      "durationSeconds": 13,
+      "narration": {
+        "en": "That drop wiped out over two point seven trillion dollars in market value and cut Nvidia's forward price to earnings ratio to roughly nine times, half the S and P five hundred average.",
+        "es": "Ese desplome borró más de dos coma siete billones de dólares en valor y hundió su múltiplo futuro a unas nueve veces beneficios, la mitad del promedio del S y P quinientos."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 1.4,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 7.5,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "01 · THE PARADOX",
+          "es": "01 · LA PARADOJA"
+        },
+        "headline": {
+          "en": "A $2.7 Trillion Reset",
+          "es": "Un Ajuste de $2.7 Billones"
+        },
+        "subheadline": {
+          "en": "Valuation compressed to half the S&P 500 multiple",
+          "es": "Valoración comprimida a la mitad del S&P 500"
+        },
+        "visualMetaphor": "Three animated counters showing $2.7T wiped out, 9x forward P/E vs 18x S&P 500, and 48% drawdown.",
+        "character": {
+          "expression": "curious",
+          "position": "left",
+          "crop": "bust",
+          "speechBubble": {
+            "en": "9x forward P/E?!",
+            "es": "¿P/E futuro de 9x?"
+          }
+        },
+        "metrics": [
+          {
+            "label": {
+              "en": "Market Cap Wiped Out",
+              "es": "Capitalización Borrada"
+            },
+            "value": 2.7,
+            "prefix": "-$",
+            "suffix": "T+",
+            "decimals": 1,
+            "maxValue": 4,
+            "accent": "rose"
+          },
+          {
+            "label": {
+              "en": "Nvidia Forward P/E Ratio",
+              "es": "Ratio P/E Futuro Nvidia"
+            },
+            "value": 9,
+            "prefix": "~",
+            "suffix": "x",
+            "maxValue": 24,
+            "accent": "amber"
+          },
+          {
+            "label": {
+              "en": "S&P 500 Average P/E",
+              "es": "Promedio P/E S&P 500"
+            },
+            "value": 18,
+            "prefix": "~",
+            "suffix": "x",
+            "maxValue": 24,
+            "accent": "blue"
+          }
+        ],
+        "cards": [
+          {
+            "id": "pe-discount",
+            "title": {
+              "en": "Deep Uncertainty Discount",
+              "es": "Descuento por Incertidumbre"
+            },
+            "subtitle": {
+              "en": "Price reflects risk, not just last quarter's cash",
+              "es": "El precio refleja riesgo, no solo el último trimestre"
+            },
+            "badge": "VALUATION",
+            "icon": "Scale",
+            "accent": "rose"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4,
+              "endSec": 9.5,
+              "panTo": [
+                30,
+                10
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        },
+        "diagramKind": "world-valuation-scale"
+      }
+    },
+    {
+      "id": "s03-four-layers-overview",
+      "type": "timeline_track",
+      "durationSeconds": 12.5,
+      "narration": {
+        "en": "This selloff wasn't one bad headline. Four overlapping layers hit at once: a leadership shock, geopolitical probes, accounting scrutiny, and a macro tech selloff.",
+        "es": "Esta caída no nació de un solo titular. Cuatro capas se sumaron a la vez: un golpe de liderazgo, tensión geopolítica, dudas contables y una corrección tecnológica."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 2,
+          "volume": 0.26
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 4.2,
+          "volume": 0.26
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "02 · THE FOUR LAYERS",
+          "es": "02 · LAS CUATRO CAPAS"
+        },
+        "headline": {
+          "en": "Four Layers Behind the Crash",
+          "es": "Cuatro Capas Tras la Caída"
+        },
+        "subheadline": {
+          "en": "Governance, export risk, accounting scrutiny, and macro pressure",
+          "es": "Gobernanza, exportación, contabilidad y presión macro"
+        },
+        "visualMetaphor": "2x2 grid of crisp cards highlighting the 4 shock layers.",
+        "cards": [
+          {
+            "id": "l1",
+            "title": {
+              "en": "1. Leadership Shock",
+              "es": "1. Golpe de Liderazgo"
+            },
+            "subtitle": {
+              "en": "Jensen Huang resigns after 33 years",
+              "es": "Jensen Huang dimite tras 33 años"
+            },
+            "badge": "LAYER 01",
+            "icon": "UserMinus",
+            "accent": "rose"
+          },
+          {
+            "id": "l2",
+            "title": {
+              "en": "2. Singapore Probe",
+              "es": "2. Caso Singapur"
+            },
+            "subtitle": {
+              "en": "US Treasury & DOJ chip diversion inquiry",
+              "es": "Pesquisa del Tesoro y DOJ por desvíos"
+            },
+            "badge": "LAYER 02",
+            "icon": "Globe",
+            "accent": "amber"
+          },
+          {
+            "id": "l3",
+            "title": {
+              "en": "3. SEC Accounting",
+              "es": "3. Revisión SEC"
+            },
+            "subtitle": {
+              "en": "Neocloud circular financing scrutiny",
+              "es": "Foco en financiación circular Neocloud"
+            },
+            "badge": "LAYER 03",
+            "icon": "RefreshCw",
+            "accent": "blue"
+          },
+          {
+            "id": "l4",
+            "title": {
+              "en": "4. Macro Tech Selloff",
+              "es": "4. Corrección Macro"
+            },
+            "subtitle": {
+              "en": "Nasdaq -10% & semiconductor cycle fear",
+              "es": "Nasdaq -10% y temor a pico del ciclo"
+            },
+            "badge": "LAYER 04",
+            "icon": "TrendingDown",
+            "accent": "slate"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.06
+        },
+        "diagramKind": "world-four-layers"
+      }
+    },
+    {
+      "id": "s04-leadership-shock",
+      "type": "split_versus",
+      "durationSeconds": 13,
+      "narration": {
+        "en": "Layer one is leadership. Co-founder and CEO Jensen Huang resigned suddenly after thirty three years amid internal scandals and chip diversion probes. CFO Colette Kress stepped in as interim CEO.",
+        "es": "La primera capa es el liderazgo. El cofundador y CEO Jensen Huang dimitió tras treinta y tres años, entre escándalos internos e investigaciones. La CFO Colette Kress asumió como CEO interina."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 1.6,
+          "volume": 0.28
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 7,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "03 · LAYER 1: LEADERSHIP",
+          "es": "03 · CAPA 1: LIDERAZGO"
+        },
+        "headline": {
+          "en": "Sudden Exit After 33 Years",
+          "es": "Salida Súbita Tras 33 Años"
+        },
+        "subheadline": {
+          "en": "Co-founder steps down; CFO steps into the breach",
+          "es": "El cofundador dimite; la CFO asume el mando"
+        },
+        "visualMetaphor": "Stick figure next to transition flow: Jensen Huang Resigns -> Colette Kress Interim CEO.",
+        "character": {
+          "expression": "curious",
+          "position": "left",
+          "speechBubble": {
+            "en": "After 33 years?!",
+            "es": "¿Tras 33 años?"
+          }
+        },
+        "cards": [
+          {
+            "id": "jensen-exit",
+            "title": {
+              "en": "Jensen Huang Resigns",
+              "es": "Dimite Jensen Huang"
+            },
+            "subtitle": {
+              "en": "33 years at the helm; exits amid internal scandals & probes",
+              "es": "33 años al mando; sale entre escándalos y pesquisas"
+            },
+            "badge": "FOUNDER EXIT",
+            "icon": "UserMinus",
+            "accent": "rose"
+          },
+          {
+            "id": "kress-interim",
+            "title": {
+              "en": "Colette Kress Steps In",
+              "es": "Asume Colette Kress"
+            },
+            "subtitle": {
+              "en": "CFO named interim CEO while succession search begins",
+              "es": "La CFO toma el cargo interino sin sucesor definitivo"
+            },
+            "badge": "INTERIM CEO",
+            "icon": "Building2",
+            "accent": "amber"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4.5,
+              "endSec": 9.8,
+              "panTo": [
+                -140,
+                0
+              ],
+              "zoomTo": 1.08
+            }
+          ]
+        },
+        "diagramKind": "world-helm-handoff"
+      }
+    },
+    {
+      "id": "s05-leadership-impact",
+      "type": "presenter_breakdown",
+      "durationSeconds": 11.5,
+      "narration": {
+        "en": "Because the board insists Jensen will not return, investors lost the single visionary architect who steered Nvidia across three decades, leaving a major strategic void at the top.",
+        "es": "Como la junta insiste en que Jensen no volverá, el mercado perdió al arquitecto que guió a Nvidia durante tres décadas, dejando un enorme vacío estratégico en la cima."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 2.4,
+          "volume": 0.26
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "03 · LAYER 1: LEADERSHIP",
+          "es": "03 · CAPA 1: LIDERAZGO"
+        },
+        "headline": {
+          "en": "The Founder Premium Vanishes",
+          "es": "Se Evapora la Prima del Fundador"
+        },
+        "subheadline": {
+          "en": "Comparing three decades of stability against an open succession",
+          "es": "Tres décadas de estabilidad frente a una sucesión abierta"
+        },
+        "visualMetaphor": "VS comparison card between Founder-Led Execution and Interim Transition Risk.",
+        "cards": [
+          {
+            "id": "founder-era",
+            "title": {
+              "en": "Founder-Led Era",
+              "es": "Era del Fundador"
+            },
+            "subtitle": {
+              "en": "Unified roadmap across silicon, software & partners",
+              "es": "Hoja de ruta unificada en chips, software y socios"
+            },
+            "badge": "1993–2026",
+            "icon": "Shield",
+            "accent": "blue"
+          },
+          {
+            "id": "board-stance",
+            "title": {
+              "en": "Succession Risk",
+              "es": "Riesgo de Sucesión"
+            },
+            "subtitle": {
+              "en": "No permanent successor; board rules out return",
+              "es": "Sin sucesor fijo; la junta descarta su vuelta"
+            },
+            "badge": "NO RETURN",
+            "icon": "AlertTriangle",
+            "accent": "rose"
+          }
+        ],
+        "character": {
+          "expression": "curious",
+          "position": "right",
+          "crop": "closeup",
+          "speechBubble": {
+            "en": "No return?",
+            "es": "¿Sin regreso?"
+          }
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 3.5,
+              "endSec": 8.5,
+              "panTo": [
+                110,
+                40
+              ],
+              "zoomTo": 1.09
+            }
+          ]
+        },
+        "diagramKind": "world-founder-void"
+      }
+    },
+    {
+      "id": "s06-singapore-probe",
+      "type": "full_canvas_metaphor",
+      "durationSeconds": 12,
+      "narration": {
+        "en": "Layer two is geopolitics. The US Treasury and Justice Department are probing alleged illicit AI chip diversions to China through Singapore firms, triggering serious regulatory and legal overhang.",
+        "es": "La segunda capa es la geopolítica. El Tesoro y Justicia de Estados Unidos investigan presuntos desvíos ilícitos de chips de IA hacia China mediante firmas en Singapur, creando un fuerte riesgo legal."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 2.8,
+          "volume": 0.28
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 7.4,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "04 · LAYER 2: GEOPOLITICS",
+          "es": "04 · CAPA 2: GEOPOLÍTICA"
+        },
+        "headline": {
+          "en": "The Singapore Diversion Probe",
+          "es": "La Pesquisa de Singapur"
+        },
+        "subheadline": {
+          "en": "US Treasury & DOJ scrutinize alleged smuggling routes into China",
+          "es": "El Tesoro y DOJ investigan posibles rutas hacia China"
+        },
+        "visualMetaphor": "Supply chain flow from Nvidia -> Singapore Billing Hub (22% vs 2%) -> dashed red arrow to China.",
+        "diagramKind": "world-supply-radar",
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 3.2,
+              "endSec": 8.6,
+              "panTo": [
+                -25,
+                0
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s07-export-risk",
+      "type": "kinetic_hook",
+      "durationSeconds": 12,
+      "narration": {
+        "en": "Here is why regulators are alarmed: in a single quarter, Singapore accounted for twenty two percent of Nvidia's billing, yet only two percent of physical deliveries actually landed there.",
+        "es": "Este dato encendió las alarmas: en un trimestre, Singapur representó el veintidós por ciento de la facturación de Nvidia, pero solo el dos por ciento de las entregas físicas llegó allí."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 2.2,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 7.6,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "04 · LAYER 2: GEOPOLITICS",
+          "es": "04 · CAPA 2: GEOPOLÍTICA"
+        },
+        "headline": {
+          "en": "22% Billed vs. 2% Delivered",
+          "es": "22% Facturado vs. 2% Entregado"
+        },
+        "subheadline": {
+          "en": "A massive physical shipment gap in a single quarter",
+          "es": "Una brecha física enorme en un solo trimestre"
+        },
+        "visualMetaphor": "Counters comparing 22% Singapore Billing vs 2% Physical Delivery + Export Penalty card.",
+        "character": {
+          "expression": "curious",
+          "position": "right",
+          "speechBubble": {
+            "en": "Where did the 20% go?",
+            "es": "¿Dónde fue ese 20%?"
+          }
+        },
+        "metrics": [
+          {
+            "label": {
+              "en": "Singapore Share of Billing",
+              "es": "Facturación en Singapur"
+            },
+            "value": 22,
+            "suffix": "%",
+            "maxValue": 30,
+            "accent": "amber"
+          },
+          {
+            "label": {
+              "en": "Physical Shipments to Singapore",
+              "es": "Envíos Físicos a Singapur"
+            },
+            "value": 2,
+            "suffix": "%",
+            "maxValue": 30,
+            "accent": "rose"
+          }
+        ],
+        "cards": [
+          {
+            "id": "r1",
+            "title": {
+              "en": "Export Compliance Risk",
+              "es": "Riesgo de Sanciones"
+            },
+            "icon": "FileWarning",
+            "accent": "rose"
+          }
+        ],
+        "highlightPhrase": {
+          "en": "2% Delivered",
+          "es": "2% Entregado"
+        },
+        "bigStat": {
+          "value": "22%",
+          "label": {
+            "en": "Singapore Billing Share",
+            "es": "Facturación Singapur"
+          },
+          "accent": "amber",
+          "secondaryValue": "2%",
+          "secondaryLabel": {
+            "en": "Actual Physical Delivery",
+            "es": "Entrega Física Real"
+          }
+        },
+        "camera": {
+          "driftScale": 1.05,
+          "focuses": [
+            {
+              "startSec": 4.2,
+              "endSec": 9.2,
+              "panTo": [
+                -130,
+                0
+              ],
+              "zoomTo": 1.09
+            }
+          ]
+        },
+        "diagramKind": "world-gap-columns"
+      }
+    },
+    {
+      "id": "s08-sec-circular-loop",
+      "type": "full_canvas_metaphor",
+      "durationSeconds": 12,
+      "narration": {
+        "en": "Layer three involves SEC accounting rumors. Reports say regulators are reviewing Nvidia's revenue criteria and circular Neocloud financing, where Nvidia backs startups or guarantees chip buybacks for its own buyers.",
+        "es": "La tercera capa son los rumores de la SEC. Se reporta que revisan sus criterios contables y la financiación circular Neocloud, donde Nvidia invierte o garantiza recompras a startups que compran sus GPUs."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3,
+          "volume": 0.28
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 7.6,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "05 · LAYER 3: ACCOUNTING",
+          "es": "05 · CAPA 3: CONTABILIDAD"
+        },
+        "headline": {
+          "en": "Circular Neocloud Financing",
+          "es": "Financiación Circular Neocloud"
+        },
+        "subheadline": {
+          "en": "When vendor capital and buyback guarantees loop back as sales",
+          "es": "Cuando capital y garantías de recompra vuelven como ventas"
+        },
+        "visualMetaphor": "Circular loop diagram: Nvidia -> Capital/Buybacks -> Neocloud Startups -> GPU Orders -> Revenue + SEC Review.",
+        "diagramKind": "world-neocloud-orbit",
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4,
+              "endSec": 9.2,
+              "panTo": [
+                -140,
+                20
+              ],
+              "zoomTo": 1.08
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s09-macro-nasdaq",
+      "type": "timeline_track",
+      "durationSeconds": 11.5,
+      "narration": {
+        "en": "Layer four is macro pressure. The Nasdaq fell ten percent in one week, its worst drop since twenty twenty, reviving fears of a hardware cycle peak like Nvidia's twenty eighteen and twenty twenty two gluts.",
+        "es": "La cuarta capa es el factor macro. El Nasdaq cayó diez por ciento en una semana, su peor golpe desde dos mil veinte, reavivando el miedo a un pico del ciclo como en dos mil dieciocho y dos mil veintidós."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 3.2,
+          "volume": 0.28
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 7.2,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "06 · LAYER 4: MACRO CYCLE",
+          "es": "06 · CAPA 4: CICLO MACRO"
+        },
+        "headline": {
+          "en": "Macro Selloff Meets Cycle Fears",
+          "es": "Corrección Macro y Miedo Cíclico"
+        },
+        "subheadline": {
+          "en": "Nasdaq -10% in a week echoes Nvidia's 2018 and 2022 inventory gluts",
+          "es": "El Nasdaq -10% recuerda los excesos de 2018 y 2022"
+        },
+        "visualMetaphor": "Animated cycle wave marking 2018 Crypto Glut, 2022 Gaming Glut, and 2026 AI Capex Peak + Nasdaq -10% badge.",
+        "diagramKind": "world-cycle-storm",
+        "cards": [
+          {
+            "id": "c2018",
+            "title": {
+              "en": "Crypto Glut",
+              "es": "Exceso Cripto"
+            },
+            "subtitle": {
+              "en": "Mining boom reverses, leaving channel inventory",
+              "es": "Cae la minería y sobra inventario"
+            },
+            "badge": "2018",
+            "icon": "Coins",
+            "accent": "amber"
+          },
+          {
+            "id": "c2022",
+            "title": {
+              "en": "Gaming Reset",
+              "es": "Parón Gaming"
+            },
+            "subtitle": {
+              "en": "Post-pandemic GPU demand cools sharply",
+              "es": "La demanda post-pandemia se enfría"
+            },
+            "badge": "2022",
+            "icon": "Cpu",
+            "accent": "amber"
+          },
+          {
+            "id": "c2026",
+            "title": {
+              "en": "Nasdaq -10%",
+              "es": "Nasdaq -10%"
+            },
+            "subtitle": {
+              "en": "Worst week since 2020 revives AI cycle fears",
+              "es": "Peor semana desde 2020 y temor cíclico"
+            },
+            "badge": "TODAY",
+            "icon": "TrendingDown",
+            "accent": "rose"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.04,
+          "driftPan": [
+            -80,
+            0
+          ],
+          "focuses": [
+            {
+              "startSec": 5.5,
+              "endSec": 10.2,
+              "panTo": [
+                -140,
+                40
+              ],
+              "zoomTo": 1.09
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s10-five-moats-intro",
+      "type": "presenter_breakdown",
+      "durationSeconds": 9.5,
+      "narration": {
+        "en": "That raises the crucial question for investors and engineers alike: can Nvidia's five core technological moats actually survive without Jensen Huang at the helm?",
+        "es": "Esto abre la pregunta clave para inversores e ingenieros: ¿pueden sobrevivir los cinco fosos tecnológicos de Nvidia sin Jensen Huang al mando?"
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 2.4,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 6.8,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "07 · TECH MOATS",
+          "es": "07 · FOSOS TECNOLÓGICOS"
+        },
+        "headline": {
+          "en": "Can the 5 Tech Moats Survive?",
+          "es": "¿Sobreviven sus 5 Fosos Tech?"
+        },
+        "subheadline": {
+          "en": "Testing each structural advantage after the founder's exit",
+          "es": "Evaluando cada ventaja estructural tras la salida del fundador"
+        },
+        "visualMetaphor": "5 shield cards (CUDA, AI Factories, Yearly Cadence, HBM Supply, Sovereign AI) with curious stick figure.",
+        "character": {
+          "expression": "curious",
+          "position": "left",
+          "crop": "bust",
+          "speechBubble": {
+            "en": "Can 5 moats hold?",
+            "es": "¿Aguantan 5 fosos?"
+          }
+        },
+        "cards": [
+          {
+            "id": "m1",
+            "title": {
+              "en": "CUDA Software",
+              "es": "Software CUDA"
+            },
+            "badge": "01",
+            "icon": "Lock",
+            "accent": "blue"
+          },
+          {
+            "id": "m2",
+            "title": {
+              "en": "Full-Stack AI Racks",
+              "es": "Fábricas IA"
+            },
+            "badge": "02",
+            "icon": "Server",
+            "accent": "emerald"
+          },
+          {
+            "id": "m3",
+            "title": {
+              "en": "Yearly Chip Cadence",
+              "es": "Ritmo Anual"
+            },
+            "badge": "03",
+            "icon": "Zap",
+            "accent": "blue"
+          },
+          {
+            "id": "m4",
+            "title": {
+              "en": "Pre-Paid HBM Supply",
+              "es": "Memoria HBM"
+            },
+            "badge": "04",
+            "icon": "Database",
+            "accent": "amber"
+          },
+          {
+            "id": "m5",
+            "title": {
+              "en": "Sovereign AI Deals",
+              "es": "IA Soberana"
+            },
+            "badge": "05",
+            "icon": "Globe",
+            "accent": "emerald"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.05,
+          "focuses": [
+            {
+              "startSec": 3.2,
+              "endSec": 8,
+              "panTo": [
+                -90,
+                0
+              ],
+              "zoomTo": 1.08
+            }
+          ]
+        },
+        "diagramKind": "world-fortress-core"
+      }
+    },
+    {
+      "id": "s11-moat-cuda",
+      "type": "split_versus",
+      "durationSeconds": 11,
+      "narration": {
+        "en": "Moat one is CUDA. Millions of developers rely on Nvidia's parallel computing software lock-in. Yet modern AI coding models are rapidly helping rivals translate code and narrow that software gap.",
+        "es": "El primer foso es CUDA. Millones de programadores dependen de su software de cómputo paralelo. Pero los modelos de IA actuales ayudan a rivales a traducir código y acortar esa brecha."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "type",
+          "offsetSeconds": 4.4,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "08 · MOAT 1: SOFTWARE",
+          "es": "08 · FOSO 1: SOFTWARE"
+        },
+        "headline": {
+          "en": "CUDA Lock-In Under AI Pressure",
+          "es": "CUDA Bajo Presión de la IA"
+        },
+        "subheadline": {
+          "en": "Still dominant today, though AI translators lower switching costs",
+          "es": "Aún dominante, aunque la IA reduce el costo de migrar"
+        },
+        "visualMetaphor": "VS comparison between CUDA Software Ecosystem and AI Coding Models closing the software gap.",
+        "cards": [
+          {
+            "id": "cuda-lockin",
+            "title": {
+              "en": "CUDA Ecosystem",
+              "es": "Ecosistema CUDA"
+            },
+            "subtitle": {
+              "en": "Decades of libraries, kernels & developer habit",
+              "es": "Décadas de librerías, kernels y adopción"
+            },
+            "badge": "MOAT #1",
+            "icon": "Lock",
+            "accent": "blue"
+          },
+          {
+            "id": "ai-translators",
+            "title": {
+              "en": "AI Code Translation",
+              "es": "IA Traduciendo Código"
+            },
+            "subtitle": {
+              "en": "LLMs port CUDA kernels to rival chips faster",
+              "es": "Los LLMs portan kernels a chips rivales más rápido"
+            },
+            "badge": "EROSION RISK",
+            "icon": "Terminal",
+            "accent": "amber"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4,
+              "endSec": 9,
+              "panTo": [
+                120,
+                0
+              ],
+              "zoomTo": 1.08
+            }
+          ]
+        },
+        "diagramKind": "world-cuda-laser"
+      }
+    },
+    {
+      "id": "s12-moat-full-stack",
+      "type": "full_canvas_metaphor",
+      "durationSeconds": 11.5,
+      "narration": {
+        "en": "Moat two is full-stack AI factories. Instead of selling bare chips, Nvidia delivers pre-integrated racks with networking and software, beating standalone custom ASICs like Google TPUs or AWS Trainium on deployment speed.",
+        "es": "El segundo foso son las fábricas de IA completas. En lugar de chips sueltos, Nvidia vende racks integrados con red y software, superando en despliegue a ASICs propios como TPU o Trainium."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.4,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 8,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "09 · MOAT 2: SYSTEMS",
+          "es": "09 · FOSO 2: SISTEMAS"
+        },
+        "headline": {
+          "en": "Full-Stack AI Factories vs. ASICs",
+          "es": "Fábricas de IA vs. ASICs Propios"
+        },
+        "subheadline": {
+          "en": "Rack-scale integration beats standalone silicon on system efficiency",
+          "es": "La integración total en rack supera a chips aislados"
+        },
+        "visualMetaphor": "Comparison between standalone Google TPU / AWS Trainium chips and Nvidia's 4-layer pre-integrated AI Factory rack.",
+        "diagramKind": "world-rack-blueprint",
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 3.5,
+              "endSec": 9,
+              "panTo": [
+                -25,
+                0
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s13-moat-cadence",
+      "type": "timeline_track",
+      "durationSeconds": 10,
+      "narration": {
+        "en": "Moat three is innovation cadence. Nvidia's yearly architecture cycle keeps it one full generation ahead, forcing competitors to chase last year's performance while Nvidia ships the next leap.",
+        "es": "El tercer foso es su ritmo de innovación. Su ciclo anual de arquitecturas la mantiene una generación por delante, obligando a los rivales a perseguir el rendimiento del año pasado."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 2.4,
+          "volume": 0.26
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 5,
+          "volume": 0.26
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "10 · MOAT 3: CADENCE",
+          "es": "10 · FOSO 3: RITMO"
+        },
+        "headline": {
+          "en": "The Annual Silicon Rhythm",
+          "es": "Ritmo Anual de Silicio"
+        },
+        "subheadline": {
+          "en": "Staying one architecture ahead compresses rival catch-up windows",
+          "es": "Ir una generación delante reduce el margen rival"
+        },
+        "visualMetaphor": "3-step pipeline cards connected by arrows showing yearly architecture progression.",
+        "cards": [
+          {
+            "id": "gen-1",
+            "title": {
+              "en": "Year 1: Baseline",
+              "es": "Año 1: Base"
+            },
+            "subtitle": {
+              "en": "Rivals finally match prior-gen speed",
+              "es": "Rivales igualan la generación previa"
+            },
+            "badge": "GEN N-1",
+            "icon": "Cpu",
+            "accent": "slate"
+          },
+          {
+            "id": "gen-2",
+            "title": {
+              "en": "Year 2: Scale-Out",
+              "es": "Año 2: Escala"
+            },
+            "subtitle": {
+              "en": "Nvidia ships next-gen rack density",
+              "es": "Nvidia lanza nueva densidad de rack"
+            },
+            "badge": "GEN N",
+            "icon": "Zap",
+            "accent": "blue"
+          },
+          {
+            "id": "gen-3",
+            "title": {
+              "en": "Year 3: Next Leap",
+              "es": "Año 3: Siguiente"
+            },
+            "subtitle": {
+              "en": "1-generation lead stays intact",
+              "es": "Ventaja de una generación intacta"
+            },
+            "badge": "GEN N+1",
+            "icon": "Sparkles",
+            "accent": "emerald"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.05
+        },
+        "diagramKind": "world-cadence-gears"
+      }
+    },
+    {
+      "id": "s14-moat-hbm-supply",
+      "type": "split_versus",
+      "durationSeconds": 11,
+      "narration": {
+        "en": "Moat four is pre-paid high-bandwidth memory. Locking up HBM supply upfront protects Nvidia when demand booms, but turns into a heavy fixed-cost liability if AI hardware orders ever slow down.",
+        "es": "El cuarto foso es la memoria HBM prepagada. Asegurar capacidad por adelantado blinda a Nvidia en plena fiebre, pero se vuelve un pasivo costoso si los pedidos de hardware se frenan."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3,
+          "volume": 0.26
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 7,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "11 · MOAT 4: HBM MEMORY",
+          "es": "11 · FOSO 4: MEMORIA HBM"
+        },
+        "headline": {
+          "en": "Pre-Paid HBM: Moat or Liability?",
+          "es": "HBM Prepagada: ¿Foso o Carga?"
+        },
+        "subheadline": {
+          "en": "Supply prepayments amplify upside in booms and risk in slowdowns",
+          "es": "Los prepagos amplifican el auge y el riesgo si cae la demanda"
+        },
+        "visualMetaphor": "VS tradeoff between HBM Boom Protection and Slowdown Inventory Liability.",
+        "cards": [
+          {
+            "id": "hbm-moat",
+            "title": {
+              "en": "High Demand = Moat",
+              "es": "Alta Demanda = Foso"
+            },
+            "subtitle": {
+              "en": "Locks up scarce HBM capacity away from rivals",
+              "es": "Bloquea capacidad HBM escasa frente a rivales"
+            },
+            "badge": "BOOM",
+            "icon": "Database",
+            "accent": "emerald"
+          },
+          {
+            "id": "hbm-risk",
+            "title": {
+              "en": "Slowdown = Liability",
+              "es": "Frenazo = Pasivo"
+            },
+            "subtitle": {
+              "en": "Pre-paid commitments squeeze margins if orders cool",
+              "es": "Compromisos fijos presionan márgenes si caen pedidos"
+            },
+            "badge": "DOWNTURN",
+            "icon": "Coins",
+            "accent": "rose"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 5,
+              "endSec": 9.5,
+              "panTo": [
+                -110,
+                0
+              ],
+              "zoomTo": 1.07
+            }
+          ]
+        },
+        "diagramKind": "world-hbm-pendulum"
+      }
+    },
+    {
+      "id": "s15-moat-sovereign-ai",
+      "type": "full_canvas_metaphor",
+      "durationSeconds": 10.5,
+      "narration": {
+        "en": "Moat five is sovereign AI and Neocloud alliances. Nvidia is expanding beyond US tech giants into Middle East sovereign data centers and independent clouds, diversifying demand even as regulations tighten.",
+        "es": "El quinto foso es la IA soberana y las alianzas Neocloud. Nvidia crece más allá de los gigantes de Estados Unidos hacia centros estatales en Oriente Medio y nubes independientes."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.2,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "12 · MOAT 5: SOVEREIGN AI",
+          "es": "12 · FOSO 5: IA SOBERANA"
+        },
+        "headline": {
+          "en": "Expanding Beyond Hyperscalers",
+          "es": "Más Allá de los Hyperscalers"
+        },
+        "subheadline": {
+          "en": "Sovereign data centers and Neoclouds create a second demand pillar",
+          "es": "Centros soberanos y Neoclouds crean otro pilar de demanda"
+        },
+        "visualMetaphor": "3-card horizontal pipeline: US Tech Giants -> Sovereign AI (Middle East) -> Independent Neoclouds.",
+        "cards": [
+          {
+            "id": "us-hyperscalers",
+            "title": {
+              "en": "US Hyperscalers",
+              "es": "Gigantes EE. UU."
+            },
+            "subtitle": {
+              "en": "Building custom ASICs alongside Nvidia",
+              "es": "Crean sus propios ASICs junto a Nvidia"
+            },
+            "badge": "CORE",
+            "icon": "Building2",
+            "accent": "slate"
+          },
+          {
+            "id": "sovereign-dc",
+            "title": {
+              "en": "Sovereign AI",
+              "es": "IA Soberana"
+            },
+            "subtitle": {
+              "en": "State-backed clusters (e.g., Middle East)",
+              "es": "Clústeres estatales (ej. Oriente Medio)"
+            },
+            "badge": "EXPANSION",
+            "icon": "Globe",
+            "accent": "blue"
+          },
+          {
+            "id": "neocloud-allies",
+            "title": {
+              "en": "Neocloud Alliances",
+              "es": "Red Neocloud"
+            },
+            "subtitle": {
+              "en": "GPU-first cloud operators scaling rapidly",
+              "es": "Nubes especializadas en GPUs de rápido auge"
+            },
+            "badge": "NEW DEMAND",
+            "icon": "Server",
+            "accent": "emerald"
+          }
+        ],
+        "diagramKind": "world-sovereign-constellation",
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 3.6,
+              "endSec": 8.6,
+              "panTo": [
+                -140,
+                0
+              ],
+              "zoomTo": 1.08
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s16-probability-math",
+      "type": "kinetic_hook",
+      "durationSeconds": 11.5,
+      "narration": {
+        "en": "Put it all together and today's one hundred twenty five dollar price isn't blind panic. It is the market weighing three outcomes: full recovery near two thirty, a cycle slowdown near one hundred, or severe fallout near sixty.",
+        "es": "Al unir todo, el precio actual de ciento veinticinco dólares no es pánico ciego. El mercado pondera tres escenarios: recuperación total cerca de doscientos treinta, freno cíclico en cien o golpe regulatorio en sesenta."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.4,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 8.4,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "13 · PROBABILITY MATH",
+          "es": "13 · CÁLCULO DE PROBABILIDAD"
+        },
+        "headline": {
+          "en": "How the Market Prices ~$125",
+          "es": "Cómo Calcula el Mercado ~$125"
+        },
+        "subheadline": {
+          "en": "Three probability-weighted scenarios in one share price",
+          "es": "Tres escenarios ponderados en un solo precio"
+        },
+        "visualMetaphor": "Three scenario cards ($230, $100, $60) converging via animated arrows to Weighted Market Price ~$125.",
+        "diagramKind": "world-probability-funnel",
+        "highlightPhrase": {
+          "en": "~$125",
+          "es": "~$125"
+        },
+        "bigStat": {
+          "value": "~$125",
+          "label": {
+            "en": "Weighted Market Price",
+            "es": "Precio Ponderado Actual"
+          },
+          "accent": "blue"
+        },
+        "cards": [
+          {
+            "id": "p1",
+            "title": {
+              "en": "Recovery: ~$230",
+              "es": "Recuperación: ~$230"
+            },
+            "icon": "CheckCircle2",
+            "accent": "emerald"
+          },
+          {
+            "id": "p2",
+            "title": {
+              "en": "Slowdown: ~$100",
+              "es": "Frenazo: ~$100"
+            },
+            "icon": "Gauge",
+            "accent": "amber"
+          },
+          {
+            "id": "p3",
+            "title": {
+              "en": "Fallout: ~$60",
+              "es": "Crisis: ~$60"
+            },
+            "icon": "AlertTriangle",
+            "accent": "rose"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.05,
+          "focuses": [
+            {
+              "startSec": 4.5,
+              "endSec": 9.8,
+              "panTo": [
+                0,
+                -24
+              ],
+              "zoomTo": 1.06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s17-core-tradeoff",
+      "type": "split_versus",
+      "durationSeconds": 10,
+      "narration": {
+        "en": "That is the core tradeoff: Nvidia still commands extraordinary full-stack engineering, yet investors now demand a steep discount for leadership turnover, regulatory risk, and semiconductor cyclicality.",
+        "es": "Ese es el compromiso central: Nvidia aún lidera en ingeniería integral, pero el mercado exige un gran descuento por el cambio directivo, el riesgo regulatorio y el ciclo de chips."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 4.2,
+          "volume": 0.26
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "14 · THE TRADEOFF",
+          "es": "14 · EL COMPROMISO"
+        },
+        "headline": {
+          "en": "Engineering Edge vs. Tail Risk",
+          "es": "Ventaja Técnica vs. Riesgo Legal"
+        },
+        "subheadline": {
+          "en": "Why a 9x forward multiple can exist alongside record revenue",
+          "es": "Por qué coexiste un múltiplo de 9x con ingresos récord"
+        },
+        "visualMetaphor": "VS tradeoff between Tech Stack Strength and Governance/Regulatory/Cycle Overhang.",
+        "cards": [
+          {
+            "id": "tech-edge",
+            "title": {
+              "en": "Full-Stack Tech Lead",
+              "es": "Liderazgo Integral"
+            },
+            "subtitle": {
+              "en": "CUDA, AI factory racks, and annual chip cadence",
+              "es": "CUDA, racks de fábrica IA y ritmo anual"
+            },
+            "badge": "BULL CASE",
+            "icon": "CheckCircle2",
+            "accent": "emerald"
+          },
+          {
+            "id": "tail-risk",
+            "title": {
+              "en": "Governance & Probe Risk",
+              "es": "Riesgo Directivo y Legal"
+            },
+            "subtitle": {
+              "en": "Post-Jensen transition, DOJ, SEC & cycle peak",
+              "es": "Transición post-Jensen, DOJ, SEC y ciclo"
+            },
+            "badge": "BEAR CASE",
+            "icon": "AlertTriangle",
+            "accent": "rose"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.05
+        },
+        "diagramKind": "world-tradeoff-magnet"
+      }
+    },
+    {
+      "id": "s18-closing-takeaway",
+      "type": "presenter_breakdown",
+      "durationSeconds": 10,
+      "narration": {
+        "en": "Watch whether Nvidia's racks and sovereign deals hold while the probes play out. Remember, this breakdown is purely educational tech and market analysis, never financial advice.",
+        "es": "Habrá que vigilar si sus racks y acuerdos soberanos resisten mientras avanzan las pesquisas. Recuerda que esto es análisis educativo de tecnología y mercado, no asesoramiento financiero."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 6.2,
+          "volume": 0.34
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "15 · TAKEAWAY",
+          "es": "15 · CONCLUSIÓN"
+        },
+        "headline": {
+          "en": "The Signals to Watch Next",
+          "es": "Las Señales a Vigilar"
+        },
+        "subheadline": {
+          "en": "Execution without Jensen vs. regulatory clarity",
+          "es": "Ejecución sin Jensen frente a claridad regulatoria"
+        },
+        "visualMetaphor": "Excited stick figure pointing to Key Signals card -> Educational Disclaimer card.",
+        "character": {
+          "expression": "excited",
+          "position": "left",
+          "crop": "closeup",
+          "speechBubble": {
+            "en": "Watch the moats!",
+            "es": "¡Ojo a los fosos!"
+          }
+        },
+        "cards": [
+          {
+            "id": "watch-signals",
+            "title": {
+              "en": "Track Execution & Probes",
+              "es": "Vigilar Ejecución y Casos"
+            },
+            "subtitle": {
+              "en": "Rack demand, HBM orders, DOJ & SEC outcomes",
+              "es": "Demanda de racks, HBM, DOJ y resolución SEC"
+            },
+            "badge": "KEY SIGNALS",
+            "icon": "BarChart3",
+            "accent": "blue"
+          },
+          {
+            "id": "disclaimer",
+            "title": {
+              "en": "Educational Analysis Only",
+              "es": "Solo Análisis Educativo"
+            },
+            "subtitle": {
+              "en": "Informational breakdown — not financial advice",
+              "es": "Contenido informativo — no es consejo financiero"
+            },
+            "badge": "DISCLAIMER",
+            "icon": "FileText",
+            "accent": "slate"
+          }
+        ],
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 3,
+              "endSec": 8.2,
+              "panTo": [
+                -70,
+                0
+              ],
+              "zoomTo": 1.06
+            }
+          ]
+        },
+        "diagramKind": "world-watch-radar"
+      }
+    },
+    {
+      "id": "s19-comeback-surge",
+      "type": "kinetic_hook",
+      "durationSeconds": 14.4,
+      "narration": {
+        "en": "Then came the plot twist. Jensen Huang returned as CEO, and in a single day Nvidia surged thirty one point five percent, adding nearly one trillion dollars—its best session since two thousand three.",
+        "es": "Entonces llegó el giro inesperado. Jensen Huang volvió como CEO y, en una sola sesión, Nvidia se disparó un treinta y uno coma cinco por ciento, sumando casi un billón de dólares, su mejor día desde dos mil tres."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.28
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 0.9,
+          "volume": 0.3
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 4.2,
+          "volume": 0.34
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "16 · ACT II: PLOT TWIST",
+          "es": "16 · ACTO II: GIRO BRUSCO"
+        },
+        "headline": {
+          "en": "Jensen Returns. +31.5% in One Day.",
+          "es": "Vuelve Jensen. +31.5% en Un Día."
+        },
+        "visualMetaphor": "Ghosted -48% crash line snaps upward into a glowing emerald +31.5% surge adding +$1T in one session.",
+        "diagramKind": "world-comeback-surge",
+        "bigStat": {
+          "value": "+31.5%",
+          "label": {
+            "en": "+$1T · Best Since 2003",
+            "es": "+$1B · Mejor Desde 2003"
+          },
+          "accent": "emerald"
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 3.4,
+              "endSec": 8.8,
+              "panTo": [
+                -45,
+                -15
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s20-market-shockwave",
+      "type": "full_canvas_metaphor",
+      "durationSeconds": 12.9,
+      "narration": {
+        "en": "Even more striking, US tech stocks jumped two point seven trillion dollars overnight. The Nasdaq rose six point five percent and chip ETFs surged fifteen percent, even though nothing physically changed.",
+        "es": "Aún más llamativo: las tecnológicas estadounidenses ganaron dos coma siete billones en un día. El Nasdaq subió seis coma cinco por ciento y los ETF de chips un quince, sin que nada cambiara físicamente."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.26
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 1.5,
+          "volume": 0.28
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 4.8,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "17 · MARKET SHOCKWAVE",
+          "es": "17 · ONDA EXPANSIVA"
+        },
+        "headline": {
+          "en": "+$2.7T Overnight Shockwave",
+          "es": "Onda Expansiva de +$2.7B"
+        },
+        "visualMetaphor": "Concentric cyan and emerald sonar rings radiating from NVDA to US Tech +$2.7T, Nasdaq +6.5%, and Semi ETFs +15%.",
+        "diagramKind": "world-market-shockwave",
+        "bigStat": {
+          "value": "+$2.7T",
+          "label": {
+            "en": "US Tech Surge",
+            "es": "Alza Tech EE. UU."
+          },
+          "accent": "blue"
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 3.6,
+              "endSec": 8.6,
+              "panTo": [
+                -25,
+                0
+              ],
+              "zoomTo": 1.04
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s21-ecosystem-web",
+      "type": "presenter_breakdown",
+      "durationSeconds": 11.9,
+      "narration": {
+        "en": "How can one executive move two point seven trillion dollars across rivals and partners? Because Nvidia sits at the exact center of a twenty four trillion dollar, twelve-company AI web.",
+        "es": "¿Cómo puede un solo directivo mover dos coma siete billones entre socios y rivales? Porque Nvidia ocupa el centro exacto de una red de doce gigantes de la IA valorada en veinticuatro billones."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 2.4,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 6.4,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "18 · $24T AI WEB",
+          "es": "18 · RED DE $24B"
+        },
+        "headline": {
+          "en": "Center of a $24T Web",
+          "es": "Centro de una Red de $24B"
+        },
+        "visualMetaphor": "Expressive narrator beside a 12-company orbital network of MSFT, GOOG, AMZN, META, TSMC, OpenAI, and Anthropic anchored on Nvidia.",
+        "diagramKind": "world-ecosystem-web",
+        "bigStat": {
+          "value": "$24T",
+          "label": {
+            "en": "12 AI Giants",
+            "es": "12 Gigantes IA"
+          },
+          "accent": "emerald"
+        },
+        "character": {
+          "expression": "curious",
+          "position": "left",
+          "crop": "closeup",
+          "gesture": "point-right",
+          "speechBubble": {
+            "en": "$24T Web?",
+            "es": "¿Red $24B?"
+          }
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 3.5,
+              "endSec": 8.6,
+              "panTo": [
+                -40,
+                0
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s22-upstream-suppliers",
+      "type": "timeline_track",
+      "durationSeconds": 16.1,
+      "narration": {
+        "en": "Look upstream first. Nvidia manufactures none of its own hardware. It relies on TSMC for chips, SK Hynix, Samsung, and Micron for memory, Foxconn for racks, and Corning for optics—locking in four hundred billion dollars in orders.",
+        "es": "Miremos primero aguas arriba. Nvidia no fabrica su propio hardware: depende de TSMC en chips, SK Hynix, Samsung y Micron en memoria, Foxconn en racks y Corning en fibra, comprometiendo casi cuatrocientos mil millones."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 2.2,
+          "volume": 0.26
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 5.4,
+          "volume": 0.26
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 8.6,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "19 · UPSTREAM $400B",
+          "es": "19 · PROVEEDORES $400MM"
+        },
+        "headline": {
+          "en": "$400B Upstream Supply Artery",
+          "es": "Arteria de $400MM en Proveedores"
+        },
+        "visualMetaphor": "Illuminated supply pipeline from TSMC, HBM memory makers, Foxconn, and Corning converging into fabless Nvidia with $400B orders.",
+        "diagramKind": "world-upstream-pipeline",
+        "bigStat": {
+          "value": "$400B",
+          "label": {
+            "en": "Supplier Orders",
+            "es": "Pedidos Proveedores"
+          },
+          "accent": "amber"
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4.2,
+              "endSec": 9.4,
+              "panTo": [
+                -25,
+                -10
+              ],
+              "zoomTo": 1.04
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s23-hyperscalers-rubin",
+      "type": "split_versus",
+      "durationSeconds": 13.97,
+      "narration": {
+        "en": "Downstream, hyperscalers drive half of Nvidia's sales and spend six hundred fifty billion dollars in capex. They need Vera Rubin racks delivering ten times more performance per watt to turn that spending into real AI revenue.",
+        "es": "Aguas abajo, los hiperescaladores aportan la mitad de las ventas e invierten seiscientos cincuenta mil millones en Capex. Necesitan racks Vera Rubin con diez veces más rendimiento por vatio para rentabilizar ese gasto."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.2,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 6.8,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "20 · HYPERSCALERS",
+          "es": "20 · HIPERESCALADORES"
+        },
+        "headline": {
+          "en": "$650B Capex Meets Vera Rubin 10x",
+          "es": "$650MM Capex y Vera Rubin 10x"
+        },
+        "visualMetaphor": "Split stage comparing $650B hyperscaler Capex and ~50% sales share against a towering 10x performance-per-watt Vera Rubin rack.",
+        "diagramKind": "world-vera-rubin-10x",
+        "bigStat": {
+          "value": "10x",
+          "label": {
+            "en": "Perf Per Watt",
+            "es": "Rend. Por Vatio"
+          },
+          "accent": "emerald"
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4.5,
+              "endSec": 9.6,
+              "panTo": [
+                -40,
+                0
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s24-neocloud-leverage",
+      "type": "full_canvas_metaphor",
+      "durationSeconds": 14.83,
+      "narration": {
+        "en": "Next are leveraged GPU neoclouds like CoreWeave, Nebius, and Nscale. Nvidia backs them with equity, thirty two billion euros in financing, lease guarantees, and one hundred two billion dollars in its own cloud rental commitments.",
+        "es": "Siguen los neoclouds apalancados como CoreWeave, Nebius y Nscale. Nvidia los respalda con capital, treinta y dos mil millones de euros en financiación, avales de alquiler y ciento dos mil millones en contratos propios de nube."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3,
+          "volume": 0.28
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 6.6,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "21 · NEOCLOUDS",
+          "es": "21 · NEOCLOUDS"
+        },
+        "headline": {
+          "en": "Leveraged Neocloud Flywheel",
+          "es": "Volante Financiero Neocloud"
+        },
+        "visualMetaphor": "Dual orbital loop connecting Nvidia with CoreWeave, Nebius, and Nscale across €32B financing and $102B cloud rental commitments.",
+        "diagramKind": "world-neocloud-flywheel",
+        "bigStat": {
+          "value": "$102B",
+          "label": {
+            "en": "Cloud Rentals",
+            "es": "Alquiler Nube"
+          },
+          "accent": "blue"
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4,
+              "endSec": 9.2,
+              "panTo": [
+                0,
+                -15
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s25-labs-and-rivals",
+      "type": "split_versus",
+      "durationSeconds": 18.17,
+      "narration": {
+        "en": "AI labs like OpenAI and Anthropic rely on Vera Rubin's tenfold token-cost drop plus Nvidia capital: thirty billion in OpenAI, ten billion in Anthropic, and hundred-billion campus guarantees. Even rivals AMD and Broadcom need Nvidia's boom alive.",
+        "es": "Laboratorios como OpenAI y Anthropic dependen del recorte de diez veces en coste de token y del dinero de Nvidia: treinta mil millones en OpenAI, diez mil en Anthropic y avales de cien mil. Incluso AMD y Broadcom necesitan vivo este auge."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.5,
+          "volume": 0.28
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 8.4,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "22 · LABS & RIVALS",
+          "es": "22 · LABS Y RIVALES"
+        },
+        "headline": {
+          "en": "Funding Labs, Lifting Rivals",
+          "es": "Financiando Labs y Rivales"
+        },
+        "visualMetaphor": "Left zone maps $30B OpenAI, ~$10B Anthropic, ÷10 token cost, and $100B+ guarantees; right zone shows AMD and Broadcom riding Nvidia's AI wave.",
+        "diagramKind": "world-labs-and-rivals",
+        "bigStat": {
+          "value": "$100B+",
+          "label": {
+            "en": "Campus Guarantees",
+            "es": "Avales Data Center"
+          },
+          "accent": "amber"
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 5.5,
+              "endSec": 10.8,
+              "panTo": [
+                -45,
+                0
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s26-keystone-paradox",
+      "type": "presenter_breakdown",
+      "durationSeconds": 15.8,
+      "narration": {
+        "en": "Nvidia is the keystone of the entire AI arch, holding together its tech roadmap, commercial flow, and financial backing. That integration creates unmatched efficiency—yet extreme fragility if an entire industry depends on one company, and one man.",
+        "es": "Nvidia es la clave de bóveda de todo el arco de la IA, sosteniendo la tecnología, el flujo comercial y la financiación. Esa integración da una eficiencia única, pero también extrema fragilidad si todo depende de una empresa y un solo hombre."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 1.6,
+          "volume": 0.3
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 8.2,
+          "volume": 0.34
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "23 · THE KEYSTONE",
+          "es": "23 · LA CLAVE DEL ARCO"
+        },
+        "headline": {
+          "en": "The Keystone Paradox",
+          "es": "La Paradoja de la Clave"
+        },
+        "visualMetaphor": "Architectural stone arch with Nvidia locking in as the glowing emerald keystone across Tech, Commerce, and Finance beside the narrator.",
+        "diagramKind": "world-keystone-arch",
+        "bigStat": {
+          "value": "3 LAYERS",
+          "label": {
+            "en": "Efficiency vs. Fragility",
+            "es": "Eficiencia vs. Fragilidad"
+          },
+          "accent": "emerald"
+        },
+        "character": {
+          "expression": "neutral",
+          "position": "left",
+          "crop": "closeup",
+          "gesture": "explain",
+          "speechBubble": {
+            "en": "One keystone",
+            "es": "Una pieza"
+          }
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4.2,
+              "endSec": 10.5,
+              "panTo": [
+                -35,
+                -10
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-1-comeback-shockwave",
+      "hookTitle": {
+        "en": "How One CEO Moved $2.7 Trillion",
+        "es": "Cómo Un CEO Movió $2.7 Billones"
+      },
+      "sceneIds": [
+        "s19-comeback-surge",
+        "s20-market-shockwave",
+        "s21-ecosystem-web"
+      ]
+    },
+    {
+      "id": "short-2-circular-money",
+      "hookTitle": {
+        "en": "Nvidia's $100B Circular Money Loop",
+        "es": "El Bucle Circular de $100MM de Nvidia"
+      },
+      "sceneIds": [
+        "s08-sec-circular-loop",
+        "s24-neocloud-leverage",
+        "s25-labs-and-rivals"
+      ]
+    },
+    {
+      "id": "short-3-ai-keystone",
+      "hookTitle": {
+        "en": "Why All of AI Rests on One Stone",
+        "es": "Por Qué Toda la IA Pende de Un Hilo"
+      },
+      "sceneIds": [
+        "s22-upstream-suppliers",
+        "s23-hyperscalers-rubin",
+        "s26-keystone-paradox"
+      ]
+    }
+  ]
+}

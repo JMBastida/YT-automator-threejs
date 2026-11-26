@@ -1,0 +1,27 @@
+{
+  "id": "microsoft",
+  "displayName": "Microsoft",
+  "brandColor": "#00A4EF",
+  "backingColor": "#131823",
+  "borderColor": "#475569",
+  "grid": [
+    "RRRRR..GGGGG",
+    "RRRRR..GGGGG",
+    "RRRRR..GGGGG",
+    "RRRRR..GGGGG",
+    "RRRRR..GGGGG",
+    "............",
+    "............",
+    "BBBBB..YYYYY",
+    "BBBBB..YYYYY",
+    "BBBBB..YYYYY",
+    "BBBBB..YYYYY",
+    "BBBBB..YYYYY"
+  ],
+  "palette": {
+    "R": { "color": "#F25022", "emit": 0.95 },
+    "G": { "color": "#7FBA00", "emit": 0.95 },
+    "B": { "color": "#00A4EF", "emit": 0.95 },
+    "Y": { "color": "#FFB900", "emit": 0.95 }
+  }
+}

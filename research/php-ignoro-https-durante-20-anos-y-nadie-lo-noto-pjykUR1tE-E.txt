@@ -1,0 +1,52 @@
+# PHP ignoró HTTPS durante 20 años y nadie lo notó
+Channel: midudev
+URL: https://www.youtube.com/watch?v=pjykUR1tE-E
+Duration: 7:23
+Upload Date: 20261124
+Subtitle Language: es (source: pjykUR1tE-E.es.vtt)
+
+## Description
+PHP tuvo un bug durante 20 años: si escribías httpS:// con la "s" en mayúscula en file_get_contents, tus datos viajaban en texto plano, sin TLS. 😱
+
+Viene desde PHP 4.3.0, también afecta a FTP y tiene una severidad de 8.2/10. Lo peor es que no basta con no usar file_get_contents directamente, porque funciones internas como exif_read_data o simplexml_load_file también lo usan. Además, el RFC dice que el protocolo no distingue entre mayúsculas y minúsculas, así que no es una "feature". 🙃
+
+Te enseño la línea de código culpable, las versiones afectadas y la polémica de si lo encontró una IA o alguien ya lo había reportado antes.
+
+## Clean Transcript
+Porque tú te puedes reír de muchas cosas. " Porque amigos, tenemos que hablar del tremendo, el tremendísimo B que había en PHP, que llevaba, no una semana, un mes, un año, no, 20 años en el código. Un back que ocurría que si escribías http con la s en mayúscula en el protocolo utilizando el método file get contents, pues te enviaba toda la información en texto plano sin cifrar. Y es eso que este error llevaba 20 años. Aquí Matías lo comenta y fijaos que aquí podéis ver el código file get content.
+
+Si tú lo escribes normal, todo en minúscula, ¿vale? Pues tenías TLS, lo cifraba, no había ningún problema. Si lo escribías todo en mayúscula, claro, lo hacías todo en mayúscula, ya te lo enviaba en texto plano. Pero, ¿por qué? Porque esta letra, si esta s la ponías en mayúscula, pues no lo hacía por https y lo mismo pasaba con FTP también.
+
+O sea, es que la historia es que es tremenda, tío. Es tremenda la historia. El código que lo causaba lo tenemos aquí. Y es que fijaos que es que es es de verdad. Mira, usar SSL.
+
+Y fijaos que dice aquí. Si el texto es mayor a cuatro y además en la posición cuatro es la S mayúscula. Ah, ta ta. [resoplido] Pues ya está. Pues la S mayúscula.
+
+Tomar por saco, amigo. Ya está. Está, o sea, más a mano no puede estar, ¿eh? O sea, la minúscula, perdón, que he dicho mayúscula. Con la S en minúscula, pues venga, ahí lo tienes.
+
+La S en minúscula, pues entonces sí. Si está en mayúscula, pues entonces no. O sea, ostras, es que la línea de código es brutal. 12. Eh, lo que pasa es que esta línea de aquí lleva desde 10,000 millones de años.
+
+Y mira, USSL, no sé qué. Y aquí hacían lo mismo, pero claro, como FTP tiene una letra menos, por lo que mira en la posición tres, que si la S es en minúscula, entonces sí utilizamos SSL. O sea, es gracioso, ¿eh? A ver, es gracioso. Es verdad que tampoco está feo hacer esto, pero podemos ver quién fue.
+
+Tin tun hace 9 años, que no es culpa suya, eh, también os digo, no es culpa de esta persona, de Laurence. No es tu culpa, Laurence, no vamos a ir a tu casa a buscarte. Pero 9 años que llevaba eso, ¿eh? Y ahí estaba, pues ahí estaba escondido. ¿Qué de cosas habrá?
+
+Eh, es que hay código que no pasa nada, no significa que el código que sea antiguo pase, tenga algún problema, ¿eh? " O sea, que hay código que dices, "Hostia, esto tiene mucho tiempo, tío. " Tiene cosillas. Claro, eh, esperaos porque hay más. Hay más porque es que esto este error está desde PHP4.
+
+Fijaos, ¿ves? 0 y aquí tenemos esa pedazo de línea de código maravillosa. Yo hay una cosa que digo, la gente, tío, ¿en qué piensa esto que estáis viendo? Que yo lo dije como un back histórico, porque me parece un back histórico, ¿vale? Pero en realidad es una vulnerabilidad.
+
+¿Qué es una vulnerabilidad? 2 2 sobre 10, que es bastante grave, es una vulnerabilidad alta, aunque es cierto que está bastante limitado el vector, ¿vale? Pero quieras o no, o sea, la complejidad era muy fácil. El tema es que es esta. 2 sobre 10.
+
+Todas las versiones que estaban afectadas. Obviamente si estáis en PHP5, por ejemplo, o en la 4, pues estáis jodidos, eh, tendríais que hacerlo manualmente el parche. Y aquí podéis ver todo lo que afectaban y tal. " A mí me encanta PHP, es un Pero me parece curioso. El tema es la gente que minimiza el error, pues en montón de en Twitter, sin ir más lejos, en Twitter, eh, mira, hay gente que dice, "Error, ¿cuál?
+
+¿Cuál error? " Madre mía, ¿cómo que intencional, hombre? Eh, no es un back, es una feature, ¿vale? Hay un montón, pero mira, estos son los problemas de la IA. 5 y no revisó el código.
+
+Bueno, hay gente que sí que es verdad que dice por aquí que tampoco es un error, que realmente eh no es grave, que por qué vas a poner el protocolo en mayúscula cuando debería ser en minúscula, no sé qué. O sea, un montón, ¿vale? Gente diciendo un montón de cosas. Pues el tema es que realmente no solo es grave por esto, sino que sí que está mal. " Vale, pues el tema es que si vamos al RFC de cómo funciona el protocolo https, vais a ver por aquí en el tema de normalización, no sé qué, no sé cuánto, que realmente habla, a ver si lo encuentro, es que está complicado, ¿eh?
+
+Porque es que hay mucho, hay mucho por aquí. Creo que es aquí, case normalization, ¿vale? Aquí se ve, por ejemplo, la URI HTTP todo en mayúscula, es equivalente a HTTP todo en minúscula. Y entonces explica eso, que realmente las mayúsculas, minúsculas pues se tienen que comportar exactamente igual, ¿no? Es que hay gente que me lo minimiza como para mental el que pone la S en mayúscula.
+
+Bueno, da igual el que lo ponga, no es tanto que alguien lo vaya a poner en mayúscula. El problema es que si un atacante sabe que haciendo eso podría enviar información eh de forma en texto plano, pues claro, eso es todavía peor. " Este, que esto se puede seguir utilizando totalmente, ¿eh? O sea, para leer ficheros de una cadena y tal. El problema no es tanto que realmente utilices esto, que es verdad que a día de hoy es raro, por ejemplo, pues muchos framews a lo mejor no lo utilizan y tal.
+
+El problema es que hay un montón de métodos internos de PHP que lo utilizan. Yo que sé, por ejemplo, el exf read data, este internamente utiliza el file get contents o el simple XML loot file, no sé qué. O sea, este es el problema, ¿vale? que hay un montón de métodos internos que lo utilizan también, entonces se amplifica el error. Pues nada, a ver, lo bueno es que la inteligencia artificial, porque me imagino que inteligencia artificial que ha encontrado este error después de tantos años, ya sería casualidad, aunque creo que, ojo, ojo, me acabo de acordar que había una polémica porque hay alguien aquí que decía que había sido con inteligencia artificial.
+
+Es que me he acordado y mira qué pena que esto no lo he no lo he guardado. Pero resulta que había gente que decía que la había encontrado inteligencia artificial y es cierto que la ha encontrado inteligencia artificial, pero alguien ya había informado sobre esto. " Y la había publicado en algún sitio. No se le hizo mucho caso. " Claro, lo que no se sabe es si encontró el error por sí misma o si vio el otro artículo donde la persona lo explicaba, ¿no?
+
+O sea, que de aquellas formas, en fin. [música]

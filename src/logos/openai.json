@@ -1,0 +1,25 @@
+{
+  "id": "openai",
+  "displayName": "OpenAI",
+  "brandColor": "#10A37F",
+  "backingColor": "#111822",
+  "borderColor": "#10A37F",
+  "grid": [
+    "....WWWWWW....",
+    "..WW......WW..",
+    ".W...WWWW...W.",
+    ".W..W....W..W.",
+    "W..W..TT..W..W",
+    "W.W..T..T..W.W",
+    "W.W..T..T..W.W",
+    "W..W..TT..W..W",
+    ".W..W....W..W.",
+    ".W...WWWW...W.",
+    "..WW......WW..",
+    "....WWWWWW...."
+  ],
+  "palette": {
+    "W": { "color": "#F8FAFC", "emit": 0.95 },
+    "T": { "color": "#10A37F", "emit": 1.25 }
+  }
+}

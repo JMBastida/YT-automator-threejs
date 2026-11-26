@@ -1,0 +1,523 @@
+1
+00:00:00,141 --> 00:00:02,881
+Nvidia acaba de anunciar ingresos trimestrales récord
+
+2
+00:00:03,001 --> 00:00:05,021
+con un alza del 103% anual y
+
+3
+00:00:05,021 --> 00:00:07,141
+subió sus previsiones. Aún así, su acción
+
+4
+00:00:07,141 --> 00:00:10,481
+cayó 48% de 240 dólares a 125.
+
+5
+00:00:11,210 --> 00:00:13,310
+Ese desplome borró más de dos coma
+
+6
+00:00:13,310 --> 00:00:15,450
+siete billones de dólares en valor y
+
+7
+00:00:15,450 --> 00:00:17,850
+hundió su múltiplo futuro a unas nueve
+
+8
+00:00:17,850 --> 00:00:20,050
+veces beneficios, la mitad del promedio del
+
+9
+00:00:20,050 --> 00:00:20,750
+S y P quinientos.
+
+10
+00:00:24,130 --> 00:00:25,690
+Esta caída no nació de un solo
+
+11
+00:00:25,690 --> 00:00:27,970
+titular. Cuatro capas se sumaron a la
+
+12
+00:00:27,970 --> 00:00:31,130
+vez: un golpe de liderazgo, tensión geopolítica,
+
+13
+00:00:31,250 --> 00:00:34,250
+dudas contables y una corrección tecnológica.
+
+14
+00:00:36,630 --> 00:00:38,890
+La primera capa es el liderazgo. El
+
+15
+00:00:38,890 --> 00:00:42,090
+cofundador y CEO Jensen Huang dimitió tras
+
+16
+00:00:42,090 --> 00:00:44,850
+treinta y tres años, entre escándalos internos
+
+17
+00:00:44,850 --> 00:00:48,110
+e investigaciones. La CFO Colette Kress asumió
+
+18
+00:00:48,110 --> 00:00:49,150
+como CEO interina.
+
+19
+00:00:49,630 --> 00:00:51,380
+Como la junta insiste en que Jensen
+
+20
+00:00:51,380 --> 00:00:54,010
+no volverá, el mercado perdió al arquitecto
+
+21
+00:00:54,010 --> 00:00:56,270
+que guió a Nvidia durante tres décadas,
+
+22
+00:00:56,560 --> 00:00:58,360
+dejando un enorme vacío estratégico en la
+
+23
+00:00:58,360 --> 00:00:58,500
+cima.
+
+24
+00:01:01,142 --> 00:01:03,542
+La segunda capa es la geopolítica. El
+
+25
+00:01:03,542 --> 00:01:06,182
+Tesoro y Justicia de Estados Unidos investigan
+
+26
+00:01:06,182 --> 00:01:08,662
+presuntos desvíos ilícitos de chips de IA
+
+27
+00:01:08,662 --> 00:01:11,722
+hacia China, mediante firmas en Singapur, creando
+
+28
+00:01:11,722 --> 00:01:12,661
+un fuerte riesgo legal.
+
+29
+00:01:13,130 --> 00:01:15,450
+Este dato encendió las alarmas: en un
+
+30
+00:01:15,450 --> 00:01:18,590
+trimestre, Singapur representó el veintidós por ciento
+
+31
+00:01:18,590 --> 00:01:20,770
+de la facturación de Nvidia, pero solo
+
+32
+00:01:20,770 --> 00:01:22,350
+el dos por ciento de las entregas
+
+33
+00:01:22,350 --> 00:01:23,160
+físicas llegó allí.
+
+34
+00:01:25,130 --> 00:01:27,070
+La tercera capa son los rumores de
+
+35
+00:01:27,070 --> 00:01:29,270
+la SEC. Se reporta que revisan sus
+
+36
+00:01:29,270 --> 00:01:32,830
+criterios contables y la financiación circular Neocloud,
+
+37
+00:01:32,950 --> 00:01:35,410
+donde Nvidia invierte o garantiza recompras a
+
+38
+00:01:35,410 --> 00:01:36,647
+startups que compran sus GPUs.
+
+39
+00:01:37,130 --> 00:01:39,210
+La cuarta capa es el factor macro.
+
+40
+00:01:39,510 --> 00:01:41,510
+El Nasdaq cayó diez por ciento en
+
+41
+00:01:41,510 --> 00:01:43,690
+una semana, su peor golpe desde dos
+
+42
+00:01:43,690 --> 00:01:45,710
+mil veinte, reavivando el miedo a un
+
+43
+00:01:45,710 --> 00:01:47,130
+pico del ciclo como en dos mil
+
+44
+00:01:47,130 --> 00:01:48,160
+dieciocho y dos mil veintidós.
+
+45
+00:01:48,630 --> 00:01:50,830
+Esto abre la pregunta clave para inversores
+
+46
+00:01:50,830 --> 00:01:53,850
+e ingenieros: ¿pueden sobrevivir los cinco fosos
+
+47
+00:01:53,850 --> 00:01:56,350
+tecnológicos de Nvidia sin Jensen Huang al
+
+48
+00:01:56,350 --> 00:01:56,770
+mando?
+
+49
+00:01:58,190 --> 00:02:00,490
+El primer foso es CUDA. Millones de
+
+50
+00:02:00,490 --> 00:02:02,850
+programadores dependen de su software de cómputo
+
+51
+00:02:02,850 --> 00:02:05,750
+paralelo. Pero los modelos de IA actuales
+
+52
+00:02:05,930 --> 00:02:07,970
+ayudan a rivales a traducir código y
+
+53
+00:02:07,970 --> 00:02:08,670
+acortar esa brecha.
+
+54
+00:02:09,183 --> 00:02:11,183
+El segundo foso son las fábricas de
+
+55
+00:02:11,183 --> 00:02:13,663
+IA completas. En lugar de chips sueltos,
+
+56
+00:02:13,683 --> 00:02:16,083
+Nvidia vende racks integrados con red y
+
+57
+00:02:16,083 --> 00:02:18,823
+software, superando en despliegue a ASICs propios
+
+58
+00:02:18,823 --> 00:02:20,172
+como TPU o Trainium.
+
+59
+00:02:20,690 --> 00:02:22,190
+El tercer foso es su ritmo de
+
+60
+00:02:22,190 --> 00:02:24,990
+innovación. Su ciclo anual de arquitecturas la
+
+61
+00:02:24,990 --> 00:02:27,710
+mantiene una generación por delante, obligando a
+
+62
+00:02:27,710 --> 00:02:29,650
+los rivales a perseguir el rendimiento del
+
+63
+00:02:29,650 --> 00:02:30,170
+año pasado.
+
+64
+00:02:30,690 --> 00:02:32,890
+El cuarto foso es la memoria HBM
+
+65
+00:02:32,950 --> 00:02:36,470
+prepagada. Asegurar capacidad por adelantado blinda a
+
+66
+00:02:36,470 --> 00:02:38,970
+Nvidia en plena fiebre, pero se vuelve
+
+67
+00:02:38,990 --> 00:02:40,690
+un pasivo costoso si los pedidos de
+
+68
+00:02:40,690 --> 00:02:41,310
+hardware se frenan.
+
+69
+00:02:41,704 --> 00:02:43,924
+El quinto foso es la IA soberana
+
+70
+00:02:43,924 --> 00:02:46,784
+y las alianzas Neocloud. Nvidia crece más
+
+71
+00:02:46,784 --> 00:02:48,644
+allá de los gigantes de Estados Unidos
+
+72
+00:02:48,804 --> 00:02:50,964
+hacia centros estatales en Oriente Medio y
+
+73
+00:02:50,964 --> 00:02:51,692
+nubes independientes.
+
+74
+00:02:52,162 --> 00:02:53,882
+Al unir todo, el precio actual de
+
+75
+00:02:53,882 --> 00:02:56,342
+ciento veinticinco dólares no es pánico ciego.
+
+76
+00:02:56,482 --> 00:02:59,542
+El mercado pondera tres escenarios: recuperación total
+
+77
+00:02:59,542 --> 00:03:01,782
+cerca de doscientos treinta, freno cíclico en
+
+78
+00:03:01,782 --> 00:03:03,162
+cien o golpe regulatorio en sesenta.
+
+79
+00:03:03,705 --> 00:03:06,405
+Ese es el compromiso central: Nvidia aún
+
+80
+00:03:06,405 --> 00:03:08,965
+lidera en ingeniería integral, pero el mercado
+
+81
+00:03:08,965 --> 00:03:10,765
+exige un gran descuento por el cambio
+
+82
+00:03:10,765 --> 00:03:12,925
+directivo, el riesgo regulatorio y el ciclo
+
+83
+00:03:12,925 --> 00:03:13,205
+de chips.
+
+84
+00:03:13,630 --> 00:03:15,370
+Habrá que vigilar si sus racks y
+
+85
+00:03:15,370 --> 00:03:18,670
+acuerdos soberanos resisten mientras avanzan las pesquisas.
+
+86
+00:03:18,830 --> 00:03:20,930
+Recuerda que esto es análisis educativo de
+
+87
+00:03:20,930 --> 00:03:23,310
+tecnología y mercado, no asesoramiento financiero.
+
+88
+00:03:23,620 --> 00:03:26,773
+Entonces llegó el giro inesperado. Jensen Huang
+
+89
+00:03:26,773 --> 00:03:28,894
+volvió como CEO y, en una sola
+
+90
+00:03:28,894 --> 00:03:31,196
+sesión, Nvidia se disparó un treinta y
+
+91
+00:03:31,196 --> 00:03:33,860
+uno coma cinco por ciento, sumando casi
+
+92
+00:03:33,860 --> 00:03:35,980
+un billón de dólares, su mejor día
+
+93
+00:03:35,980 --> 00:03:37,140
+desde dos mil tres.
+
+94
+00:03:38,040 --> 00:03:41,847
+Aún más llamativo: las tecnológicas estadounidenses ganaron
+
+95
+00:03:41,847 --> 00:03:44,022
+dos coma siete billones en un día.
+
+96
+00:03:44,022 --> 00:03:45,952
+El Nasdaq subió seis coma cinco por
+
+97
+00:03:45,952 --> 00:03:47,356
+ciento y los ETF de chips un
+
+98
+00:03:47,356 --> 00:03:50,180
+quince, sin que nada cambiara físicamente.
+
+99
+00:03:50,920 --> 00:03:53,190
+¿Cómo puede un solo directivo mover dos
+
+100
+00:03:53,190 --> 00:03:55,850
+coma siete billones entre socios y rivales?
+
+101
+00:03:55,850 --> 00:03:58,121
+Porque Nvidia ocupa el centro exacto de
+
+102
+00:03:58,121 --> 00:03:59,905
+una red de doce gigantes de la
+
+103
+00:03:59,905 --> 00:04:02,240
+IA valorada en veinticuatro billones.
+
+104
+00:04:02,820 --> 00:04:06,610
+Miremos primero aguas arriba. Nvidia no fabrica
+
+105
+00:04:06,610 --> 00:04:09,227
+su propio hardware: depende de TSMC en
+
+106
+00:04:09,227 --> 00:04:11,575
+chips, SK Hynix, Samsung y Micron en
+
+107
+00:04:11,575 --> 00:04:13,985
+memoria, Foxconn en racks y Corning en
+
+108
+00:04:13,985 --> 00:04:17,920
+fibra, comprometiendo casi cuatrocientos mil millones.
+
+109
+00:04:19,080 --> 00:04:22,347
+Aguas abajo, los hiperescaladores aportan la mitad
+
+110
+00:04:22,347 --> 00:04:24,668
+de las ventas e invierten seiscientos cincuenta
+
+111
+00:04:24,668 --> 00:04:27,222
+mil millones en Capex. Necesitan racks Vera
+
+112
+00:04:27,222 --> 00:04:29,212
+Rubin con diez veces más rendimiento por
+
+113
+00:04:29,212 --> 00:04:31,600
+vatio para rentabilizar ese gasto.
+
+114
+00:04:32,907 --> 00:04:36,376
+Siguen los neoclouds apalancados como CoreWeave, Nebius
+
+115
+00:04:36,376 --> 00:04:39,177
+y Nscale. Nvidia los respalda con capital,
+
+116
+00:04:39,177 --> 00:04:41,218
+treinta y dos mil millones de euros
+
+117
+00:04:41,218 --> 00:04:44,130
+en financiación, avales de alquiler y ciento
+
+118
+00:04:44,130 --> 00:04:46,356
+dos mil millones en contratos propios de
+
+119
+00:04:46,356 --> 00:04:46,987
+nube.
+
+120
+00:04:47,740 --> 00:04:50,838
+Laboratorios como OpenAI y Anthropic dependen del
+
+121
+00:04:50,838 --> 00:04:52,731
+recorte de diez veces en coste de
+
+122
+00:04:52,731 --> 00:04:54,917
+token y del dinero de Nvidia: treinta
+
+123
+00:04:54,917 --> 00:04:56,931
+mil millones en OpenAI, diez mil en
+
+124
+00:04:56,931 --> 00:04:59,409
+Anthropic y avales de cien mil. Incluso
+
+125
+00:04:59,409 --> 00:05:02,060
+AMD y Broadcom necesitan vivo este auge.
+
+126
+00:05:05,867 --> 00:05:07,476
+Nvidia es la clave de bóveda de
+
+127
+00:05:07,476 --> 00:05:09,333
+todo el arco de la IA, sosteniendo
+
+128
+00:05:09,333 --> 00:05:11,337
+la tecnología, el flujo comercial y la
+
+129
+00:05:11,337 --> 00:05:15,306
+financiación. Esa integración da una eficiencia única,
+
+130
+00:05:15,306 --> 00:05:17,524
+pero también extrema fragilidad si todo depende
+
+131
+00:05:17,524 --> 00:05:19,273
+de una empresa y un solo hombre.

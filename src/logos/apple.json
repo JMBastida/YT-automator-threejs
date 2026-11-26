@@ -1,0 +1,22 @@
+{
+  "id": "apple",
+  "displayName": "Apple",
+  "brandColor": "#E2E8F0",
+  "backingColor": "#131823",
+  "borderColor": "#64748B",
+  "grid": [
+    ".......WW.....",
+    "......WW......",
+    "...WWWW.WWWW..",
+    "..WWWWWWWWWW..",
+    ".WWWWWWWWWW...",
+    ".WWWWWWWWW....",
+    ".WWWWWWWWW....",
+    ".WWWWWWWWWW...",
+    "..WWWWWWWWWW..",
+    "...WWW..WWW..."
+  ],
+  "palette": {
+    "W": { "color": "#F8FAFC", "emit": 0.9 }
+  }
+}

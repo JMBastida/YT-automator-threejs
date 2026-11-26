@@ -1,0 +1,21 @@
+{
+  "id": "steve-jobs",
+  "displayName": "Classic Tech Founder",
+  "notes": "Black turtleneck, round metallic glasses, blue jeans, subtle stubble.",
+  "seed": 99,
+  "appearance": {
+    "skin": "#f4cba6",
+    "hairStyle": "short",
+    "hairColor": "#8d8f96",
+    "hatStyle": "none",
+    "eyeStyle": "glasses",
+    "glassesColor": "#94a3b8",
+    "facialHair": "stubble",
+    "topStyle": "turtleneck",
+    "topColor": "#1a1c22",
+    "bottomStyle": "jeans",
+    "bottomColor": "#364d73",
+    "shoeColor": "#c5ccd4",
+    "accessory": "none"
+  }
+}

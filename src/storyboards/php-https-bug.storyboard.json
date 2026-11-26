@@ -1,0 +1,3989 @@
+{
+  "id": "php-https-bug",
+  "compositionPrefix": "PhpHttpsBug",
+  "title": {
+    "en": "PHP Ignored HTTPS for 20 Years Because of One Capital Letter",
+    "es": "PHP Ignoró HTTPS Durante 20 Años por Una Sola Mayúscula"
+  },
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audioTracks": {
+    "en": "audio/php-https-bug-en.wav",
+    "es": "audio/php-https-bug-es.wav"
+  },
+  "subtitles": {
+    "en": "subtitles/php-https-bug-en.srt",
+    "es": "subtitles/php-https-bug-es.srt"
+  },
+  "scenes": [
+    {
+      "id": "s01-capital-s-hook",
+      "type": "kinetic_hook",
+      "engine": "svg_world",
+      "durationSeconds": 12.27,
+      "narration": {
+        "en": "For over twenty years, a single capital letter silently disabled HTTPS encryption in PHP. If a URL ended its scheme with an uppercase S, your data traveled in plain text.",
+        "es": "Durante más de veinte años, una sola letra mayúscula desactivó el cifrado HTTPS en PHP. Si el protocolo llevaba la ese en mayúscula, tus datos viajaban en texto plano."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.3
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 1.4,
+          "volume": 0.32
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 5.2,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "01 · 20-YEAR BUG",
+          "es": "01 · BUG DE 20 AÑOS"
+        },
+        "headline": {
+          "en": "httpS://",
+          "es": "httpS://"
+        },
+        "visualMetaphor": "Giant glowing URL bar where the uppercase 'S' in httpS:// fractures the emerald TLS padlock and drops packets into coral plain text.",
+        "diagramKind": "world-php-https-glitch",
+        "bigStat": {
+          "value": "CVSS 8.2",
+          "label": {
+            "en": "20 YEARS",
+            "es": "20 AÑOS"
+          },
+          "accent": "rose"
+        },
+        "camera": {
+          "driftScale": 1.05,
+          "focuses": [
+            {
+              "startSec": 3,
+              "endSec": 8.4,
+              "panTo": [
+                0,
+                -18
+              ],
+              "zoomTo": 1.06
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s02-tls-gateway-3d",
+      "type": "full_canvas_metaphor",
+      "engine": "voxel_world",
+      "durationSeconds": 13.37,
+      "narration": {
+        "en": "Write lowercase https in file get contents, and PHP wraps your request inside a secure TLS tunnel. Capitalize that final S, and the request slips right past encryption without warning.",
+        "es": "Si escribías https en minúscula usando file get contents, PHP envolvía tu petición en un túnel TLS seguro. Pero con la ese mayúscula, esquivaba el cifrado sin ningún aviso."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.12,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 2.4,
+          "volume": 0.28
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 6.2,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "02 · TLS BYPASS",
+          "es": "02 · BYPASS TLS"
+        },
+        "headline": {
+          "en": "Voxel TLS Checkpoint",
+          "es": "Control TLS Voxel"
+        },
+        "visualMetaphor": "3D Lego/voxel PHP checkpoint where lowercase https:// passes through a locked emerald TLS padlock while httpS:// races past an unlocked coral gate.",
+        "bigStat": {
+          "value": "TLS OFF",
+          "label": {
+            "en": "httpS://",
+            "es": "httpS://"
+          },
+          "accent": "emerald"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "https:// · TLS",
+                "es": "https:// · TLS"
+              },
+              "accent": "emerald"
+            },
+            {
+              "text": {
+                "en": "httpS:// · RAW",
+                "es": "httpS:// · PLANO"
+              },
+              "accent": "rose"
+            },
+            {
+              "text": {
+                "en": "0 WARNINGS",
+                "es": "0 AVISOS"
+              },
+              "accent": "amber"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": -4.8,
+              "z": -3.5,
+              "radius": 5.2,
+              "color": "emerald"
+            },
+            {
+              "x": 4.8,
+              "z": -3.5,
+              "radius": 5.2,
+              "color": "coral"
+            },
+            {
+              "x": 0,
+              "z": 5.5,
+              "radius": 4.2,
+              "color": "cyan"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                14.5,
+                11.8,
+                15.5
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -2.5
+              ],
+              "fov": 35,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.35,
+              "mode": "aerial",
+              "position": [
+                8.2,
+                8.6,
+                13.5
+              ],
+              "lookAt": [
+                0,
+                1.4,
+                -2
+              ],
+              "fov": 38,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.68,
+              "mode": "pov",
+              "position": [
+                0,
+                1.65,
+                8.8
+              ],
+              "lookAt": [
+                0.8,
+                1.5,
+                -4.5
+              ],
+              "fov": 64,
+              "headBob": 0.8
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                1.8,
+                1.55,
+                1.2
+              ],
+              "lookAt": [
+                4.2,
+                1.6,
+                -9.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "php-entry-gate",
+              "kind": "arch_gate",
+              "position": [
+                0,
+                0,
+                5.8
+              ],
+              "scaleClass": "large",
+              "width": 24,
+              "height": 14,
+              "accent": "cyan",
+              "secondaryColor": "emerald",
+              "logo": "php",
+              "delayFrames": 2
+            },
+            {
+              "id": "pad-left-tls",
+              "kind": "zone_pad",
+              "position": [
+                -4.8,
+                0,
+                -2.5
+              ],
+              "width": 14,
+              "depth": 14,
+              "accent": "emerald",
+              "delayFrames": 4
+            },
+            {
+              "id": "lock-emerald",
+              "kind": "tls_padlock",
+              "position": [
+                -4.8,
+                0.45,
+                -2.5
+              ],
+              "scaleClass": "large",
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 6
+            },
+            {
+              "id": "vault-rack-l1",
+              "kind": "server_rack",
+              "position": [
+                -5.8,
+                0,
+                -9.2
+              ],
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 8
+            },
+            {
+              "id": "vault-rack-l2",
+              "kind": "server_rack",
+              "position": [
+                -3.4,
+                0,
+                -9.2
+              ],
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 9
+            },
+            {
+              "id": "pad-right-raw",
+              "kind": "zone_pad",
+              "position": [
+                4.8,
+                0,
+                -2.5
+              ],
+              "width": 14,
+              "depth": 14,
+              "accent": "coral",
+              "delayFrames": 5
+            },
+            {
+              "id": "lock-broken-coral",
+              "kind": "tls_padlock",
+              "position": [
+                4.8,
+                0.45,
+                -2.5
+              ],
+              "scaleClass": "large",
+              "accent": "coral",
+              "secondaryColor": "coral",
+              "delayFrames": 7
+            },
+            {
+              "id": "open-gate-raw",
+              "kind": "arch_gate",
+              "position": [
+                4.8,
+                0,
+                -8.8
+              ],
+              "width": 14,
+              "height": 12,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 10
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "https-shielded",
+              "points": [
+                [
+                  -1.6,
+                  1.3,
+                  9
+                ],
+                [
+                  -3.8,
+                  1.5,
+                  2.5
+                ],
+                [
+                  -4.8,
+                  1.7,
+                  -2.5
+                ],
+                [
+                  -4.6,
+                  1.6,
+                  -8.8
+                ]
+              ],
+              "color": "emerald",
+              "count": 5,
+              "cycleFrames": 60,
+              "blockSize": 0.36,
+              "delayFrames": 6
+            },
+            {
+              "id": "httpS-bypass",
+              "points": [
+                [
+                  1.6,
+                  1.3,
+                  9
+                ],
+                [
+                  3.8,
+                  1.5,
+                  2.5
+                ],
+                [
+                  4.8,
+                  1.6,
+                  -2.5
+                ],
+                [
+                  4.8,
+                  1.5,
+                  -11.5
+                ]
+              ],
+              "color": "coral",
+              "count": 6,
+              "cycleFrames": 52,
+              "blockSize": 0.38,
+              "delayFrames": 8
+            }
+          ],
+          "characters": [
+            {
+              "id": "dev-guard",
+              "preset": "php-maintainer",
+              "position": [
+                -2.2,
+                0,
+                2.8
+              ],
+              "yaw": 0.35,
+              "anim": "wave",
+              "scale": 0.16,
+              "delayFrames": 6
+            },
+            {
+              "id": "sniffer-scout",
+              "preset": "network-sniffer",
+              "waypoints": [
+                [
+                  2.4,
+                  0,
+                  3.5
+                ],
+                [
+                  3.2,
+                  0,
+                  -5.5
+                ],
+                [
+                  6.8,
+                  0,
+                  -6.5
+                ]
+              ],
+              "anim": "run",
+              "speed": 3,
+              "scale": 0.16,
+              "delayFrames": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s03-silent-downgrade",
+      "type": "split_versus",
+      "engine": "voxel_world",
+      "durationSeconds": 12.17,
+      "narration": {
+        "en": "No exception was thrown, and no error appeared in your logs. PHP treated the secure address like unencrypted traffic, exposing headers, payloads, and secret tokens across the network.",
+        "es": "No saltaba ninguna excepción ni aparecía un solo error en tus registros. PHP trataba esa dirección segura como tráfico sin cifrar, exponiendo cabeceras, datos y credenciales en la red."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.26
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 3.2,
+          "volume": 0.3
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 6.8,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "03 · SILENT LEAK",
+          "es": "03 · FUGA SILENCIOSA"
+        },
+        "headline": {
+          "en": "Zero Log Errors",
+          "es": "Cero Errores en Log"
+        },
+        "visualMetaphor": "3D voxel server alley contrasting armored emerald racks on the left against coral leaking racks on the right while ops staff see green status.",
+        "bigStat": {
+          "value": "0 ERRORS",
+          "label": {
+            "en": "SILENT",
+            "es": "SILENCIOSO"
+          },
+          "accent": "rose"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "0 LOG ERRORS",
+                "es": "0 ERRORES LOG"
+              },
+              "accent": "amber"
+            },
+            {
+              "text": {
+                "en": "TOKENS LEAKED",
+                "es": "CLAVES FUGADAS"
+              },
+              "accent": "rose"
+            },
+            {
+              "text": {
+                "en": "SILENT DOWNGRADE",
+                "es": "CAÍDA SILENCIOSA"
+              },
+              "accent": "blue"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": -5.5,
+              "z": -2,
+              "radius": 5,
+              "color": "emerald"
+            },
+            {
+              "x": 5.5,
+              "z": -2,
+              "radius": 5.5,
+              "color": "coral"
+            },
+            {
+              "x": 0,
+              "z": -10.5,
+              "radius": 4.5,
+              "color": "amber"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                -13.5,
+                10.8,
+                14.2
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -2.5
+              ],
+              "fov": 36,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.45,
+              "mode": "pov",
+              "position": [
+                0,
+                1.55,
+                8.2
+              ],
+              "lookAt": [
+                2.2,
+                1.5,
+                -4.5
+              ],
+              "fov": 64,
+              "headBob": 0.75
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                1.5,
+                1.5,
+                -0.5
+              ],
+              "lookAt": [
+                4.5,
+                1.6,
+                -10.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "ok-wall-l",
+              "kind": "data_wall",
+              "position": [
+                -5.2,
+                0,
+                2
+              ],
+              "rotationY": 1.57,
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "logo": "php",
+              "logoFace": "both",
+              "delayFrames": 2
+            },
+            {
+              "id": "ok-rack-l1",
+              "kind": "server_rack",
+              "position": [
+                -5.2,
+                0,
+                -3.5
+              ],
+              "rotationY": 1.57,
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 4
+            },
+            {
+              "id": "ok-rack-l2",
+              "kind": "server_rack",
+              "position": [
+                -5.2,
+                0,
+                -7.8
+              ],
+              "rotationY": 1.57,
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 6
+            },
+            {
+              "id": "leak-wall-r",
+              "kind": "data_wall",
+              "position": [
+                5.2,
+                0,
+                2
+              ],
+              "rotationY": -1.57,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 3
+            },
+            {
+              "id": "leak-rack-r1",
+              "kind": "server_rack",
+              "position": [
+                5.2,
+                0,
+                -3.5
+              ],
+              "rotationY": -1.57,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 5
+            },
+            {
+              "id": "leak-rack-r2",
+              "kind": "server_rack",
+              "position": [
+                5.2,
+                0,
+                -7.8
+              ],
+              "rotationY": -1.57,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 7
+            },
+            {
+              "id": "sniffer-dish-back",
+              "kind": "radar_dish",
+              "position": [
+                5.5,
+                0,
+                -12.2
+              ],
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 10
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "tls-safe-lane",
+              "points": [
+                [
+                  -2.4,
+                  1.4,
+                  7.5
+                ],
+                [
+                  -3.2,
+                  1.5,
+                  0
+                ],
+                [
+                  -3.2,
+                  1.5,
+                  -8.5
+                ]
+              ],
+              "color": "emerald",
+              "count": 4,
+              "cycleFrames": 64,
+              "blockSize": 0.34,
+              "delayFrames": 6
+            },
+            {
+              "id": "raw-token-leak",
+              "points": [
+                [
+                  2.4,
+                  1.4,
+                  7.5
+                ],
+                [
+                  3.4,
+                  1.6,
+                  -1
+                ],
+                [
+                  5.4,
+                  2.4,
+                  -11.8
+                ]
+              ],
+              "color": "coral",
+              "count": 6,
+              "cycleFrames": 48,
+              "blockSize": 0.38,
+              "delayFrames": 8
+            },
+            {
+              "id": "raw-header-leak",
+              "points": [
+                [
+                  5.2,
+                  2.2,
+                  -3.5
+                ],
+                [
+                  6.4,
+                  3.2,
+                  -7.8
+                ],
+                [
+                  5.5,
+                  2.8,
+                  -12
+                ]
+              ],
+              "color": "gold",
+              "count": 4,
+              "cycleFrames": 54,
+              "blockSize": 0.32,
+              "delayFrames": 10
+            }
+          ],
+          "characters": [
+            {
+              "id": "ops-unaware",
+              "preset": "datacenter-tech",
+              "position": [
+                -1.8,
+                0,
+                1.5
+              ],
+              "yaw": 0.4,
+              "anim": "wave",
+              "scale": 0.16,
+              "delayFrames": 4
+            },
+            {
+              "id": "ops-patrol",
+              "preset": "php-maintainer",
+              "waypoints": [
+                [
+                  0,
+                  0,
+                  5.5
+                ],
+                [
+                  0,
+                  0,
+                  -5.5
+                ]
+              ],
+              "anim": "walk",
+              "speed": 2.2,
+              "scale": 0.16,
+              "delayFrames": 6
+            },
+            {
+              "id": "thief-back",
+              "preset": "network-sniffer",
+              "position": [
+                3.4,
+                0,
+                -10.6
+              ],
+              "yaw": -0.6,
+              "anim": "jump",
+              "scale": 0.165,
+              "delayFrames": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s04-c-source-bug",
+      "type": "presenter_breakdown",
+      "engine": "svg_world",
+      "durationSeconds": 13.43,
+      "narration": {
+        "en": "The culprit hides inside PHP's underlying C source code. To enable SSL, it checks if the scheme length exceeds four and character index four equals lowercase s. An uppercase S simply fails.",
+        "es": "El culpable se esconde en el código fuente en C de PHP. Para activar SSL, comprueba si la longitud supera cuatro y la posición cuatro es ese minúscula. En mayúscula, falla."
+      },
+      "sfxCues": [
+        {
+          "name": "type",
+          "offsetSeconds": 0.3,
+          "volume": 0.32
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 4.2,
+          "volume": 0.32
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 8,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "04 · ROOT CAUSE",
+          "es": "04 · CAUSA RAÍZ"
+        },
+        "headline": {
+          "en": "scheme[4] == 's'",
+          "es": "scheme[4] == 's'"
+        },
+        "visualMetaphor": "Narrator character pointing at C byte-index array [0..4] for h-t-t-p-S where index [4] compares 0x53 ('S') != 0x73 ('s') -> use_ssl = 0.",
+        "diagramKind": "world-php-c-source",
+        "bigStat": {
+          "value": "[4] == 's'",
+          "label": {
+            "en": "C SOURCE",
+            "es": "CÓDIGO C"
+          },
+          "accent": "blue"
+        },
+        "character": {
+          "expression": "curious",
+          "position": "left",
+          "crop": "bust",
+          "gesture": "point-right",
+          "speechBubble": {
+            "en": "Index [4]!",
+            "es": "¡Posición [4]!"
+          }
+        },
+        "camera": {
+          "driftScale": 1.05,
+          "focuses": [
+            {
+              "startSec": 3.8,
+              "endSec": 9.6,
+              "panTo": [
+                -40,
+                -12
+              ],
+              "zoomTo": 1.07
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s05-ftps-twin-bug",
+      "type": "full_canvas_metaphor",
+      "engine": "voxel_world",
+      "durationSeconds": 11.93,
+      "narration": {
+        "en": "Right next to it sat the exact same mistake for secure FTP. Because FTP is one letter shorter, the code checked index three for lowercase s, leaving uppercase FTPS unencrypted too.",
+        "es": "Justo al lado estaba exactamente el mismo fallo para FTP seguro. Como FTP tiene una letra menos, el código miraba la posición tres buscando ese minúscula, dejando FTPS sin cifrar."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.26
+        },
+        {
+          "name": "type",
+          "offsetSeconds": 2.8,
+          "volume": 0.3
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 7.1,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "05 · TWIN FLAW",
+          "es": "05 · FALLO GEMELO"
+        },
+        "headline": {
+          "en": "ftpS:// [3] == 's'",
+          "es": "ftpS:// [3] == 's'"
+        },
+        "visualMetaphor": "3D voxel twin byte-pillar tracks: 5 blocks for h-t-t-p-S on the left and 4 blocks for f-t-p-S on the right, both failing SSL on uppercase S.",
+        "bigStat": {
+          "value": "[3] == 's'",
+          "label": {
+            "en": "FTPS BUG",
+            "es": "FALLO FTPS"
+          },
+          "accent": "amber"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "HTTPS · [4]",
+                "es": "HTTPS · [4]"
+              },
+              "accent": "rose"
+            },
+            {
+              "text": {
+                "en": "FTPS · [3]",
+                "es": "FTPS · [3]"
+              },
+              "accent": "amber"
+            },
+            {
+              "text": {
+                "en": "TWIN SSL BUG",
+                "es": "FALLO GEMELO"
+              },
+              "accent": "blue"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": -5.2,
+              "z": -9.5,
+              "radius": 4.8,
+              "color": "coral"
+            },
+            {
+              "x": 5.2,
+              "z": -6.5,
+              "radius": 4.8,
+              "color": "amber"
+            },
+            {
+              "x": 0,
+              "z": 3.5,
+              "radius": 4,
+              "color": "cyan"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                14.8,
+                12.4,
+                14.8
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -3.5
+              ],
+              "fov": 36,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.42,
+              "mode": "aerial",
+              "position": [
+                -9.5,
+                9.2,
+                12.2
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -4.5
+              ],
+              "fov": 38,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.75,
+              "mode": "pov",
+              "position": [
+                0,
+                1.65,
+                5.5
+              ],
+              "lookAt": [
+                1.5,
+                1.6,
+                -7.5
+              ],
+              "fov": 64,
+              "headBob": 0.85
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0.8,
+                1.6,
+                -1.5
+              ],
+              "lookAt": [
+                3.5,
+                1.8,
+                -9.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "http-0",
+              "kind": "memory_stack",
+              "position": [
+                -5.2,
+                0,
+                4.5
+              ],
+              "width": 7,
+              "height": 9,
+              "depth": 7,
+              "accent": "cyan",
+              "delayFrames": 2
+            },
+            {
+              "id": "http-1",
+              "kind": "memory_stack",
+              "position": [
+                -5.2,
+                0,
+                1
+              ],
+              "width": 7,
+              "height": 9,
+              "depth": 7,
+              "accent": "cyan",
+              "delayFrames": 4
+            },
+            {
+              "id": "http-2",
+              "kind": "memory_stack",
+              "position": [
+                -5.2,
+                0,
+                -2.5
+              ],
+              "width": 7,
+              "height": 9,
+              "depth": 7,
+              "accent": "cyan",
+              "delayFrames": 6
+            },
+            {
+              "id": "http-3",
+              "kind": "memory_stack",
+              "position": [
+                -5.2,
+                0,
+                -6
+              ],
+              "width": 7,
+              "height": 9,
+              "depth": 7,
+              "accent": "cyan",
+              "delayFrames": 8
+            },
+            {
+              "id": "http-4-S",
+              "kind": "power_core",
+              "position": [
+                -5.2,
+                0,
+                -10.2
+              ],
+              "scaleClass": "large",
+              "width": 9,
+              "height": 18,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 10
+            },
+            {
+              "id": "ftp-0",
+              "kind": "memory_stack",
+              "position": [
+                5.2,
+                0,
+                4.5
+              ],
+              "width": 7,
+              "height": 9,
+              "depth": 7,
+              "accent": "cyan",
+              "delayFrames": 3
+            },
+            {
+              "id": "ftp-1",
+              "kind": "memory_stack",
+              "position": [
+                5.2,
+                0,
+                1
+              ],
+              "width": 7,
+              "height": 9,
+              "depth": 7,
+              "accent": "cyan",
+              "delayFrames": 5
+            },
+            {
+              "id": "ftp-2",
+              "kind": "memory_stack",
+              "position": [
+                5.2,
+                0,
+                -2.5
+              ],
+              "width": 7,
+              "height": 9,
+              "depth": 7,
+              "accent": "cyan",
+              "delayFrames": 7
+            },
+            {
+              "id": "ftp-3-S",
+              "kind": "power_core",
+              "position": [
+                5.2,
+                0,
+                -6.8
+              ],
+              "scaleClass": "large",
+              "width": 9,
+              "height": 18,
+              "accent": "gold",
+              "secondaryColor": "coral",
+              "delayFrames": 11
+            },
+            {
+              "id": "shift-bridge",
+              "kind": "bridge",
+              "position": [
+                0,
+                0,
+                -8.2
+              ],
+              "width": 16,
+              "height": 5,
+              "depth": 5,
+              "accent": "gold",
+              "delayFrames": 12
+            },
+            {
+              "id": "php-plaza-sign",
+              "kind": "logo_sign",
+              "position": [
+                0,
+                0,
+                6.2
+              ],
+              "logo": "php",
+              "delayFrames": 4
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "https-idx-stream",
+              "points": [
+                [
+                  -5.2,
+                  2.4,
+                  5.5
+                ],
+                [
+                  -5.2,
+                  2.4,
+                  -2.5
+                ],
+                [
+                  -5.2,
+                  3.2,
+                  -10.2
+                ],
+                [
+                  -5.2,
+                  1.5,
+                  -14.5
+                ]
+              ],
+              "color": "coral",
+              "count": 5,
+              "cycleFrames": 56,
+              "blockSize": 0.35,
+              "delayFrames": 8
+            },
+            {
+              "id": "ftps-idx-stream",
+              "points": [
+                [
+                  5.2,
+                  2.4,
+                  5.5
+                ],
+                [
+                  5.2,
+                  2.4,
+                  -1.5
+                ],
+                [
+                  5.2,
+                  3.2,
+                  -6.8
+                ],
+                [
+                  5.2,
+                  1.5,
+                  -13
+                ]
+              ],
+              "color": "gold",
+              "count": 5,
+              "cycleFrames": 56,
+              "blockSize": 0.35,
+              "delayFrames": 10
+            }
+          ],
+          "characters": [
+            {
+              "id": "c-coder",
+              "preset": "php-maintainer",
+              "waypoints": [
+                [
+                  -2.2,
+                  0,
+                  3.5
+                ],
+                [
+                  2.2,
+                  0,
+                  -4.5
+                ],
+                [
+                  -2.2,
+                  0,
+                  -5.5
+                ]
+              ],
+              "anim": "run",
+              "speed": 2.9,
+              "scale": 0.16,
+              "delayFrames": 6
+            },
+            {
+              "id": "ftp-auditor",
+              "preset": "security-researcher",
+              "position": [
+                2.4,
+                0,
+                2.5
+              ],
+              "yaw": -0.4,
+              "anim": "wave",
+              "scale": 0.16,
+              "delayFrames": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s06-twenty-year-span",
+      "type": "timeline_track",
+      "engine": "voxel_world",
+      "durationSeconds": 11.63,
+      "narration": {
+        "en": "This flaw entered in PHP four point three over two decades ago, survived refactors nine years back, and reached PHP eight point five, earning a high severity score of eight point two.",
+        "es": "Este fallo entró en PHP cuatro punto tres hace más de dos décadas, sobrevivió a cambios hace nueve años y llegó hasta PHP ocho punto cinco, con severidad alta de ocho punto dos."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.26
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 3.6,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 8.4,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "06 · 20-YEAR SPAN",
+          "es": "06 · 20 AÑOS ACTIVO"
+        },
+        "headline": {
+          "en": "PHP 4.3 → 8.5",
+          "es": "PHP 4.3 → 8.5"
+        },
+        "visualMetaphor": "3D voxel 20-year avenue of 5 chronological PHP generation towers leading to a colossal coral CVSS 8.2 reactor core.",
+        "bigStat": {
+          "value": "8.2 / 10",
+          "label": {
+            "en": "HIGH CVSS",
+            "es": "CVSS ALTO"
+          },
+          "accent": "rose"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "PHP 4.3 → 8.5",
+                "es": "PHP 4.3 → 8.5"
+              },
+              "accent": "blue"
+            },
+            {
+              "text": {
+                "en": "20+ YEARS",
+                "es": "20+ AÑOS"
+              },
+              "accent": "amber"
+            },
+            {
+              "text": {
+                "en": "CVSS 8.2 HIGH",
+                "es": "CVSS 8.2 ALTO"
+              },
+              "accent": "rose"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": 0,
+              "z": 6.5,
+              "radius": 4.2,
+              "color": "cyan"
+            },
+            {
+              "x": 0,
+              "z": -2.5,
+              "radius": 4.8,
+              "color": "amber"
+            },
+            {
+              "x": 0,
+              "z": -13,
+              "radius": 6,
+              "color": "coral"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                16.2,
+                12.8,
+                16.5
+              ],
+              "lookAt": [
+                0,
+                1.6,
+                -3.5
+              ],
+              "fov": 35,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.36,
+              "mode": "pov",
+              "position": [
+                0,
+                1.65,
+                10.8
+              ],
+              "lookAt": [
+                0,
+                1.55,
+                -3
+              ],
+              "fov": 64,
+              "headBob": 0.7
+            },
+            {
+              "atProgress": 0.72,
+              "mode": "pov",
+              "position": [
+                0,
+                1.55,
+                2.2
+              ],
+              "lookAt": [
+                0,
+                1.75,
+                -12.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0,
+                1.6,
+                -4.8
+              ],
+              "lookAt": [
+                0,
+                2.2,
+                -13.5
+              ],
+              "fov": 68,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "era-php4",
+              "kind": "server_rack",
+              "position": [
+                -4.6,
+                0,
+                6.5
+              ],
+              "rotationY": 1.57,
+              "height": 12,
+              "accent": "cyan",
+              "secondaryColor": "coral",
+              "delayFrames": 2
+            },
+            {
+              "id": "era-php5",
+              "kind": "server_rack",
+              "position": [
+                4.6,
+                0,
+                3.2
+              ],
+              "rotationY": -1.57,
+              "height": 14,
+              "accent": "gold",
+              "secondaryColor": "coral",
+              "delayFrames": 4
+            },
+            {
+              "id": "era-git9y",
+              "kind": "arch_gate",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "scaleClass": "large",
+              "width": 24,
+              "height": 15,
+              "accent": "gold",
+              "secondaryColor": "coral",
+              "logo": "php",
+              "delayFrames": 6
+            },
+            {
+              "id": "era-php7",
+              "kind": "server_rack",
+              "position": [
+                -4.6,
+                0,
+                -3.8
+              ],
+              "rotationY": 1.57,
+              "height": 16,
+              "accent": "cyan",
+              "secondaryColor": "coral",
+              "delayFrames": 8
+            },
+            {
+              "id": "era-php8",
+              "kind": "server_rack",
+              "position": [
+                4.6,
+                0,
+                -7.2
+              ],
+              "rotationY": -1.57,
+              "height": 19,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 10
+            },
+            {
+              "id": "cvss-pad",
+              "kind": "zone_pad",
+              "position": [
+                0,
+                0,
+                -13
+              ],
+              "scaleClass": "large",
+              "width": 16,
+              "depth": 14,
+              "accent": "coral",
+              "delayFrames": 8
+            },
+            {
+              "id": "cvss-82-core",
+              "kind": "power_core",
+              "position": [
+                0,
+                0.55,
+                -13
+              ],
+              "scaleClass": "large",
+              "width": 11,
+              "height": 21,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 12
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "dormant-bug-line",
+              "points": [
+                [
+                  -1.3,
+                  1.4,
+                  10.2
+                ],
+                [
+                  -1.3,
+                  1.5,
+                  2
+                ],
+                [
+                  -1.1,
+                  1.6,
+                  -5.5
+                ],
+                [
+                  -0.5,
+                  2.2,
+                  -12.2
+                ]
+              ],
+              "color": "coral",
+              "count": 6,
+              "cycleFrames": 62,
+              "blockSize": 0.36,
+              "delayFrames": 6
+            },
+            {
+              "id": "legacy-echo",
+              "points": [
+                [
+                  1.3,
+                  1.4,
+                  10.2
+                ],
+                [
+                  1.3,
+                  1.5,
+                  2
+                ],
+                [
+                  1.1,
+                  1.6,
+                  -5.5
+                ],
+                [
+                  0.5,
+                  2.2,
+                  -12.2
+                ]
+              ],
+              "color": "gold",
+              "count": 5,
+              "cycleFrames": 68,
+              "blockSize": 0.32,
+              "delayFrames": 8
+            }
+          ],
+          "characters": [
+            {
+              "id": "legacy-dev-1",
+              "preset": "php-maintainer",
+              "waypoints": [
+                [
+                  -2.3,
+                  0,
+                  8.5
+                ],
+                [
+                  -2.3,
+                  0,
+                  -6.5
+                ]
+              ],
+              "anim": "walk",
+              "speed": 2.6,
+              "scale": 0.16,
+              "delayFrames": 4
+            },
+            {
+              "id": "legacy-tech-2",
+              "preset": "datacenter-tech",
+              "position": [
+                2.4,
+                0,
+                -2
+              ],
+              "yaw": -0.7,
+              "anim": "wave",
+              "scale": 0.16,
+              "delayFrames": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s07-rfc-case-standard",
+      "type": "split_versus",
+      "engine": "svg_world",
+      "durationSeconds": 13.1,
+      "narration": {
+        "en": "Online critics joked it was a feature, asking who writes uppercase schemes anyway. Yet the official URI standard, RFC thirty nine eighty six, mandates that protocol schemes are strictly case insensitive.",
+        "es": "En redes muchos bromearon diciendo que no era un error, preguntando quién escribe protocolos en mayúscula. Pero el estándar oficial RFC treinta y nueve ochenta y seis exige ignorar mayúsculas y minúsculas."
+      },
+      "sfxCues": [
+        {
+          "name": "pop",
+          "offsetSeconds": 0.2,
+          "volume": 0.28
+        },
+        {
+          "name": "whoosh",
+          "offsetSeconds": 4,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 7.6,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "07 · URI STANDARD",
+          "es": "07 · ESTÁNDAR URI"
+        },
+        "headline": {
+          "en": "RFC 3986",
+          "es": "RFC 3986"
+        },
+        "visualMetaphor": "Left side dismisses 'A FEATURE?' myth; right side stamps RFC 3986 Case Normalization proving HTTP:// === http:// and httpS:// === https://.",
+        "diagramKind": "world-php-rfc-debunk",
+        "bigStat": {
+          "value": "RFC 3986",
+          "label": {
+            "en": "CASE AGNOSTIC",
+            "es": "SIN MAYÚSCULAS"
+          },
+          "accent": "emerald"
+        },
+        "camera": {
+          "driftScale": 1.04,
+          "focuses": [
+            {
+              "startSec": 4,
+              "endSec": 9.5,
+              "panTo": [
+                -35,
+                0
+              ],
+              "zoomTo": 1.05
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s08-attacker-weapon",
+      "type": "kinetic_hook",
+      "engine": "voxel_world",
+      "durationSeconds": 11.9,
+      "narration": {
+        "en": "Developers do not type a capital S by mistake, attackers inject it on purpose. By feeding mixed case URLs into webhooks or callbacks, an attacker can force silent plaintext downgrades.",
+        "es": "Un programador no escribe esa mayúscula por accidente, un atacante la inyecta a propósito. Al colar direcciones mixtas en webhooks o redirecciones, puede forzar envíos silenciosos en texto plano."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.28
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 3.2,
+          "volume": 0.3
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 7.2,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "08 · EXPLOIT VECTOR",
+          "es": "08 · VECTOR ATAQUE"
+        },
+        "headline": {
+          "en": "Injected Downgrade",
+          "es": "Inyección Maliciosa"
+        },
+        "visualMetaphor": "3D voxel attacker outpost injecting coral httpS:// blocks straight through a green URL validation gate, stripping TLS armor inside the PHP server zone.",
+        "bigStat": {
+          "value": "DOWNGRADE",
+          "label": {
+            "en": "WEBHOOK URL",
+            "es": "URL WEBHOOK"
+          },
+          "accent": "rose"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "INJECT httpS://",
+                "es": "INYECTA httpS://"
+              },
+              "accent": "rose"
+            },
+            {
+              "text": {
+                "en": "FILTER PASSES",
+                "es": "PASA FILTRO"
+              },
+              "accent": "emerald"
+            },
+            {
+              "text": {
+                "en": "TLS STRIPPED",
+                "es": "SIN CIFRADO"
+              },
+              "accent": "amber"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": 0,
+              "z": 7.5,
+              "radius": 4.5,
+              "color": "coral"
+            },
+            {
+              "x": 0,
+              "z": 0.5,
+              "radius": 4.2,
+              "color": "emerald"
+            },
+            {
+              "x": 0,
+              "z": -8.5,
+              "radius": 5.5,
+              "color": "amber"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                -14.2,
+                11.4,
+                15.2
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -1
+              ],
+              "fov": 36,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.42,
+              "mode": "pov",
+              "position": [
+                0,
+                1.65,
+                9.5
+              ],
+              "lookAt": [
+                0,
+                1.55,
+                -2.5
+              ],
+              "fov": 64,
+              "headBob": 0.8
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0,
+                1.55,
+                -1.2
+              ],
+              "lookAt": [
+                0,
+                1.7,
+                -10.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "attacker-pad",
+              "kind": "zone_pad",
+              "position": [
+                -3.6,
+                0,
+                7.2
+              ],
+              "width": 10,
+              "depth": 10,
+              "accent": "coral",
+              "delayFrames": 2
+            },
+            {
+              "id": "attacker-dish",
+              "kind": "radar_dish",
+              "position": [
+                -3.6,
+                0.4,
+                7.2
+              ],
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 4
+            },
+            {
+              "id": "naive-filter-gate",
+              "kind": "arch_gate",
+              "position": [
+                0,
+                0,
+                1.2
+              ],
+              "scaleClass": "large",
+              "width": 22,
+              "height": 14,
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 6
+            },
+            {
+              "id": "php-webhook-wall-l",
+              "kind": "data_wall",
+              "position": [
+                -5.2,
+                0,
+                -5.2
+              ],
+              "rotationY": 1.57,
+              "accent": "gold",
+              "secondaryColor": "coral",
+              "logo": "php",
+              "logoFace": "both",
+              "delayFrames": 8
+            },
+            {
+              "id": "php-webhook-wall-r",
+              "kind": "data_wall",
+              "position": [
+                5.2,
+                0,
+                -5.2
+              ],
+              "rotationY": -1.57,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "logo": "php",
+              "logoFace": "both",
+              "delayFrames": 9
+            },
+            {
+              "id": "unlocked-target",
+              "kind": "tls_padlock",
+              "position": [
+                0,
+                0,
+                -9.2
+              ],
+              "scaleClass": "large",
+              "accent": "coral",
+              "secondaryColor": "coral",
+              "delayFrames": 10
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "injected-webhook",
+              "points": [
+                [
+                  -3.2,
+                  1.8,
+                  7.2
+                ],
+                [
+                  0,
+                  1.5,
+                  3.5
+                ],
+                [
+                  0,
+                  1.5,
+                  -2
+                ],
+                [
+                  0,
+                  1.8,
+                  -8.8
+                ]
+              ],
+              "color": "coral",
+              "count": 6,
+              "cycleFrames": 50,
+              "blockSize": 0.38,
+              "delayFrames": 6
+            },
+            {
+              "id": "callback-leak",
+              "points": [
+                [
+                  0.8,
+                  1.8,
+                  -8.8
+                ],
+                [
+                  3.5,
+                  2.2,
+                  -3.5
+                ],
+                [
+                  4.2,
+                  1.8,
+                  6.5
+                ]
+              ],
+              "color": "gold",
+              "count": 5,
+              "cycleFrames": 56,
+              "blockSize": 0.34,
+              "delayFrames": 10
+            }
+          ],
+          "characters": [
+            {
+              "id": "injector-hacker",
+              "preset": "network-sniffer",
+              "position": [
+                -1.8,
+                0,
+                6.8
+              ],
+              "yaw": 2.9,
+              "anim": "wave",
+              "scale": 0.165,
+              "delayFrames": 4
+            },
+            {
+              "id": " fooled-guard",
+              "preset": "datacenter-tech",
+              "position": [
+                2.4,
+                0,
+                1.5
+              ],
+              "yaw": -0.5,
+              "anim": "idle",
+              "scale": 0.16,
+              "delayFrames": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s09-hidden-wrappers",
+      "type": "full_canvas_metaphor",
+      "engine": "voxel_world",
+      "durationSeconds": 12.2,
+      "narration": {
+        "en": "Worst of all, avoiding file get contents directly did not protect your app. Built in PHP functions like exif read data and simple XML load file use that same stream engine underneath.",
+        "es": "Lo peor es que evitar file get contents directamente tampoco protegía tu aplicación. Funciones internas de PHP como exif read data o simple XML load file usan ese mismo motor por debajo."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.12,
+          "volume": 0.26
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.4,
+          "volume": 0.3
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 7.5,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "09 · HIDDEN WRAPPERS",
+          "es": "09 · FUNCIONES INTERNAS"
+        },
+        "headline": {
+          "en": "3 Wrappers, 1 Engine",
+          "es": "3 Funciones, 1 Motor"
+        },
+        "visualMetaphor": "3D voxel courtyard where 3 separate wrapper towers (file_get_contents, exif_read_data, simplexml_load_file) funnel data blocks into one central PHP stream core.",
+        "bigStat": {
+          "value": "3 WRAPPERS",
+          "label": {
+            "en": "SAME ENGINE",
+            "es": "MISMO MOTOR"
+          },
+          "accent": "blue"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "file_get_contents",
+                "es": "file_get_contents"
+              },
+              "accent": "blue"
+            },
+            {
+              "text": {
+                "en": "exif_read_data",
+                "es": "exif_read_data"
+              },
+              "accent": "amber"
+            },
+            {
+              "text": {
+                "en": "simplexml_load",
+                "es": "simplexml_load"
+              },
+              "accent": "emerald"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": -7.8,
+              "z": 3.5,
+              "radius": 4.4,
+              "color": "cyan"
+            },
+            {
+              "x": 0,
+              "z": 5.5,
+              "radius": 4.4,
+              "color": "amber"
+            },
+            {
+              "x": 7.8,
+              "z": 3.5,
+              "radius": 4.4,
+              "color": "emerald"
+            },
+            {
+              "x": 0,
+              "z": -7.5,
+              "radius": 5.8,
+              "color": "coral"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                15.5,
+                13.2,
+                16.5
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -1.5
+              ],
+              "fov": 36,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.45,
+              "mode": "aerial",
+              "position": [
+                -11.2,
+                10.4,
+                14.5
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -2.5
+              ],
+              "fov": 37,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.8,
+              "mode": "pov",
+              "position": [
+                0,
+                1.7,
+                3.2
+              ],
+              "lookAt": [
+                0,
+                1.8,
+                -8
+              ],
+              "fov": 64,
+              "headBob": 0.85
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0,
+                1.6,
+                -1.2
+              ],
+              "lookAt": [
+                0,
+                2,
+                -9.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "wrap-pad-1",
+              "kind": "zone_pad",
+              "position": [
+                -7.8,
+                0,
+                3.5
+              ],
+              "width": 12,
+              "depth": 12,
+              "accent": "cyan",
+              "delayFrames": 2
+            },
+            {
+              "id": "wrap-tower-1",
+              "kind": "memory_stack",
+              "position": [
+                -7.8,
+                0.45,
+                3.5
+              ],
+              "scaleClass": "large",
+              "accent": "cyan",
+              "secondaryColor": "emerald",
+              "delayFrames": 4
+            },
+            {
+              "id": "wrap-pad-2",
+              "kind": "zone_pad",
+              "position": [
+                0,
+                0,
+                5.5
+              ],
+              "width": 12,
+              "depth": 12,
+              "accent": "gold",
+              "delayFrames": 3
+            },
+            {
+              "id": "wrap-tower-2",
+              "kind": "memory_stack",
+              "position": [
+                0,
+                0.45,
+                5.5
+              ],
+              "scaleClass": "large",
+              "accent": "gold",
+              "secondaryColor": "cyan",
+              "delayFrames": 5
+            },
+            {
+              "id": "wrap-pad-3",
+              "kind": "zone_pad",
+              "position": [
+                7.8,
+                0,
+                3.5
+              ],
+              "width": 12,
+              "depth": 12,
+              "accent": "emerald",
+              "delayFrames": 4
+            },
+            {
+              "id": "wrap-tower-3",
+              "kind": "memory_stack",
+              "position": [
+                7.8,
+                0.45,
+                3.5
+              ],
+              "scaleClass": "large",
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 6
+            },
+            {
+              "id": "shared-c-pad",
+              "kind": "zone_pad",
+              "position": [
+                0,
+                0,
+                -7.5
+              ],
+              "scaleClass": "large",
+              "width": 16,
+              "depth": 14,
+              "accent": "coral",
+              "delayFrames": 6
+            },
+            {
+              "id": "shared-c-core",
+              "kind": "power_core",
+              "position": [
+                0,
+                0.55,
+                -7.5
+              ],
+              "scaleClass": "large",
+              "width": 10,
+              "height": 19,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "logo": "php",
+              "delayFrames": 8
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "funnel-fgc",
+              "points": [
+                [
+                  -7.8,
+                  2.4,
+                  3.5
+                ],
+                [
+                  -4.2,
+                  3.4,
+                  -2
+                ],
+                [
+                  -0.8,
+                  2.4,
+                  -7
+                ]
+              ],
+              "color": "cyan",
+              "count": 5,
+              "cycleFrames": 58,
+              "blockSize": 0.34,
+              "delayFrames": 6
+            },
+            {
+              "id": "funnel-exif",
+              "points": [
+                [
+                  0,
+                  2.6,
+                  5.5
+                ],
+                [
+                  0,
+                  3.6,
+                  -1
+                ],
+                [
+                  0,
+                  2.5,
+                  -7
+                ]
+              ],
+              "color": "gold",
+              "count": 5,
+              "cycleFrames": 54,
+              "blockSize": 0.34,
+              "delayFrames": 8
+            },
+            {
+              "id": "funnel-xml",
+              "points": [
+                [
+                  7.8,
+                  2.4,
+                  3.5
+                ],
+                [
+                  4.2,
+                  3.4,
+                  -2
+                ],
+                [
+                  0.8,
+                  2.4,
+                  -7
+                ]
+              ],
+              "color": "emerald",
+              "count": 5,
+              "cycleFrames": 60,
+              "blockSize": 0.34,
+              "delayFrames": 10
+            }
+          ],
+          "characters": [
+            {
+              "id": "app-dev-1",
+              "preset": "ai-engineer",
+              "position": [
+                -4.5,
+                0,
+                2.8
+              ],
+              "yaw": 2.4,
+              "anim": "wave",
+              "scale": 0.16,
+              "delayFrames": 6
+            },
+            {
+              "id": "app-dev-2",
+              "preset": "php-maintainer",
+              "waypoints": [
+                [
+                  4.5,
+                  0,
+                  2.8
+                ],
+                [
+                  2.5,
+                  0,
+                  -3.5
+                ],
+                [
+                  -2.5,
+                  0,
+                  -3.5
+                ]
+              ],
+              "anim": "walk",
+              "speed": 2.5,
+              "scale": 0.16,
+              "delayFrames": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s10-c-gate-diversion",
+      "type": "timeline_track",
+      "engine": "continuous_world",
+      "durationSeconds": 9.57,
+      "narration": {
+        "en": "When any of those wrappers fetches a remote image or XML feed with an uppercase S, the packet hits that single C character check and gets diverted away from TLS.",
+        "es": "Cuando cualquiera de esas funciones descarga una imagen remota o un archivo XML con ese mayúscula, el paquete choca contra esa validación en C y se desvía fuera de TLS."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.2,
+          "volume": 0.28
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 4.4,
+          "volume": 0.32
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 7.8,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "10 · STREAM GATE",
+          "es": "10 · COMPUERTA EN C"
+        },
+        "headline": {
+          "en": "Blocked from TLS",
+          "es": "Fuera de TLS"
+        },
+        "visualMetaphor": "2D cutaway cross-section tracking the httpS:// packet down the curved intake tube into the scheme[4] == 's' C gate, slamming TLS 443 shut.",
+        "bigStat": {
+          "value": "'S' != 's'",
+          "label": {
+            "en": "TLS SKIPPED",
+            "es": "SIN TLS"
+          },
+          "accent": "amber"
+        },
+        "continuousWorld": {
+          "worldId": "php-stream-pipeline",
+          "kind": "php-stream-sniffer-pipeline",
+          "worldProgressRange": [
+            0.34,
+            0.68
+          ]
+        }
+      }
+    },
+    {
+      "id": "s11-sniffer-intercept",
+      "type": "presenter_breakdown",
+      "engine": "voxel_world",
+      "durationSeconds": 11.1,
+      "narration": {
+        "en": "Instead of an encrypted tunnel, your server opens a transparent connection across the wire, letting any network sniffer read internal requests and credentials while legacy PHP versions stay vulnerable.",
+        "es": "En lugar de un túnel cifrado, tu servidor abre una conexión transparente en la red, permitiendo interceptar peticiones y claves mientras versiones antiguas de PHP siguen vulnerables sin parche."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.2,
+          "volume": 0.26
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 4,
+          "volume": 0.32
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 8.2,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "11 · WIRE EXPOSURE",
+          "es": "11 · RED EXPUESTA"
+        },
+        "headline": {
+          "en": "Exposed on the Wire",
+          "es": "Expuesto en la Red"
+        },
+        "visualMetaphor": "3D voxel open wire bridge carrying unencrypted coral data blocks straight into a dark-red Sniffer Radar Outpost while legacy PHP racks flash amber.",
+        "bigStat": {
+          "value": "PORT 80",
+          "label": {
+            "en": "PLAIN TEXT",
+            "es": "TEXTO PLANO"
+          },
+          "accent": "rose"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "PORT 80 · RAW",
+                "es": "PUERTO 80 · PLANO"
+              },
+              "accent": "rose"
+            },
+            {
+              "text": {
+                "en": "WIRE SNIFFER",
+                "es": "SNIFFER DE RED"
+              },
+              "accent": "amber"
+            },
+            {
+              "text": {
+                "en": "PHP 5/7 AT RISK",
+                "es": "PHP 5/7 EN RIESGO"
+              },
+              "accent": "blue"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": 0,
+              "z": 6.5,
+              "radius": 4.5,
+              "color": "cyan"
+            },
+            {
+              "x": 0,
+              "z": -10.5,
+              "radius": 6,
+              "color": "coral"
+            },
+            {
+              "x": -7.8,
+              "z": -3,
+              "radius": 4.2,
+              "color": "amber"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                14.2,
+                11.5,
+                14.8
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -2.5
+              ],
+              "fov": 36,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.42,
+              "mode": "pov",
+              "position": [
+                0,
+                1.65,
+                7.8
+              ],
+              "lookAt": [
+                0,
+                1.6,
+                -5.5
+              ],
+              "fov": 64,
+              "headBob": 0.8
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0,
+                1.75,
+                -1.8
+              ],
+              "lookAt": [
+                0,
+                1.9,
+                -11.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "php-exit-gate",
+              "kind": "arch_gate",
+              "position": [
+                0,
+                0,
+                5.8
+              ],
+              "scaleClass": "large",
+              "width": 20,
+              "height": 13,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "logo": "php",
+              "delayFrames": 2
+            },
+            {
+              "id": "open-wire-walkway",
+              "kind": "zone_pad",
+              "position": [0, 0, -2.2],
+              "width": 10,
+              "height": 1,
+              "depth": 16,
+              "accent": "coral",
+              "delayFrames": 4
+            },
+            {
+              "id": "sniffer-outpost-pad",
+              "kind": "zone_pad",
+              "position": [
+                0,
+                0,
+                -10.8
+              ],
+              "scaleClass": "large",
+              "width": 18,
+              "depth": 14,
+              "accent": "coral",
+              "delayFrames": 6
+            },
+            {
+              "id": "sniffer-dish-l",
+              "kind": "radar_dish",
+              "position": [
+                -4.2,
+                0.45,
+                -10.8
+              ],
+              "scaleClass": "large",
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 8
+            },
+            {
+              "id": "sniffer-dish-r",
+              "kind": "radar_dish",
+              "position": [
+                4.2,
+                0.45,
+                -10.8
+              ],
+              "scaleClass": "large",
+              "accent": "gold",
+              "secondaryColor": "coral",
+              "delayFrames": 9
+            },
+            {
+              "id": "sniffer-wall",
+              "kind": "data_wall",
+              "position": [
+                0,
+                0.45,
+                -13.2
+              ],
+              "width": 14,
+              "height": 11,
+              "accent": "coral",
+              "secondaryColor": "gold",
+              "delayFrames": 10
+            },
+            {
+              "id": "legacy-rack-1",
+              "kind": "server_rack",
+              "position": [
+                -7.8,
+                0,
+                -2.5
+              ],
+              "accent": "gold",
+              "secondaryColor": "coral",
+              "delayFrames": 7
+            },
+            {
+              "id": "legacy-rack-2",
+              "kind": "server_rack",
+              "position": [
+                -7.8,
+                0,
+                -6.2
+              ],
+              "accent": "gold",
+              "secondaryColor": "coral",
+              "delayFrames": 9
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "exposed-bridge-stream",
+              "points": [
+                [
+                  -0.9,
+                  1.8,
+                  6.8
+                ],
+                [
+                  -0.9,
+                  1.9,
+                  -1.5
+                ],
+                [
+                  -1.2,
+                  2.2,
+                  -10.5
+                ]
+              ],
+              "color": "coral",
+              "count": 6,
+              "cycleFrames": 48,
+              "blockSize": 0.38,
+              "delayFrames": 4
+            },
+            {
+              "id": "exposed-creds-stream",
+              "points": [
+                [
+                  0.9,
+                  1.8,
+                  6.8
+                ],
+                [
+                  0.9,
+                  1.9,
+                  -1.5
+                ],
+                [
+                  1.2,
+                  2.2,
+                  -10.5
+                ]
+              ],
+              "color": "gold",
+              "count": 5,
+              "cycleFrames": 54,
+              "blockSize": 0.34,
+              "delayFrames": 6
+            }
+          ],
+          "characters": [
+            {
+              "id": "sniffer-boss",
+              "preset": "network-sniffer",
+              "position": [
+                0,
+                0.45,
+                -9.2
+              ],
+              "yaw": 0,
+              "anim": "jump",
+              "scale": 0.17,
+              "delayFrames": 6
+            },
+            {
+              "id": "sniffer-runner",
+              "preset": "network-sniffer",
+              "waypoints": [
+                [
+                  2.8,
+                  0,
+                  2.5
+                ],
+                [
+                  2.8,
+                  0,
+                  -7.5
+                ],
+                [
+                  -2.8,
+                  0,
+                  -7.5
+                ]
+              ],
+              "anim": "run",
+              "speed": 3.2,
+              "scale": 0.16,
+              "delayFrames": 8
+            },
+            {
+              "id": "worried-admin",
+              "preset": "php-maintainer",
+              "position": [
+                -5.6,
+                0,
+                -3.5
+              ],
+              "yaw": 1.2,
+              "anim": "wave",
+              "scale": 0.16,
+              "delayFrames": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s12-ai-vs-human",
+      "type": "split_versus",
+      "engine": "voxel_world",
+      "durationSeconds": 12.3,
+      "narration": {
+        "en": "Then came the final twist. Viral posts praised artificial intelligence for uncovering a twenty year bug humans missed, yet a security researcher had already published it earlier and almost nobody paid attention.",
+        "es": "Y al final llegó la polémica. Muchos aplaudieron a la inteligencia artificial por descubrir un fallo de veinte años, pero una persona ya lo había publicado antes y casi nadie le hizo caso."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.26
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.5,
+          "volume": 0.3
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 8,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "12 · THE TWIST",
+          "es": "12 · EL GIRO FINAL"
+        },
+        "headline": {
+          "en": "AI vs Human Report",
+          "es": "IA vs Reporte Humano"
+        },
+        "visualMetaphor": "3D voxel arena contrasting a bustling cyan AI audit pavilion (OpenAI & Anthropic monuments) with a lone researcher beside an earlier gold report wall.",
+        "bigStat": {
+          "value": "AI OR HUMAN?",
+          "label": {
+            "en": "IGNORED FIRST",
+            "es": "ANTES IGNORADO"
+          },
+          "accent": "amber"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "AI SPOTLIGHT",
+                "es": "FOCO EN LA IA"
+              },
+              "accent": "blue"
+            },
+            {
+              "text": {
+                "en": "HUMAN FIRST",
+                "es": "HUMANO ANTES"
+              },
+              "accent": "amber"
+            },
+            {
+              "text": {
+                "en": "CODE OR POST?",
+                "es": "¿CÓDIGO O POST?"
+              },
+              "accent": "emerald"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": -6.2,
+              "z": -3.5,
+              "radius": 5.6,
+              "color": "cyan"
+            },
+            {
+              "x": 6.2,
+              "z": -3.5,
+              "radius": 4.8,
+              "color": "amber"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                0,
+                12.2,
+                16.8
+              ],
+              "lookAt": [
+                0,
+                1.6,
+                -3.5
+              ],
+              "fov": 36,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.45,
+              "mode": "aerial",
+              "position": [
+                -10.5,
+                8.6,
+                12.2
+              ],
+              "lookAt": [
+                -3.2,
+                1.6,
+                -3.5
+              ],
+              "fov": 37,
+              "headBob": 0
+            },
+            {
+              "atProgress": 1,
+              "mode": "aerial",
+              "position": [
+                10.5,
+                8.2,
+                11.8
+              ],
+              "lookAt": [
+                2.8,
+                1.6,
+                -3.5
+              ],
+              "fov": 37,
+              "headBob": 0
+            }
+          ],
+          "structures": [
+            {
+              "id": "ai-pad",
+              "kind": "zone_pad",
+              "position": [
+                -6.2,
+                0,
+                -3.5
+              ],
+              "scaleClass": "large",
+              "width": 16,
+              "depth": 14,
+              "accent": "cyan",
+              "delayFrames": 2
+            },
+            {
+              "id": "ai-core",
+              "kind": "power_core",
+              "position": [
+                -6.2,
+                0.5,
+                -3.5
+              ],
+              "scaleClass": "large",
+              "width": 10,
+              "height": 18,
+              "accent": "cyan",
+              "secondaryColor": "emerald",
+              "delayFrames": 4
+            },
+            {
+              "id": "openai-sign",
+              "kind": "logo_sign",
+              "position": [
+                -9.2,
+                0,
+                0.8
+              ],
+              "rotationY": 0.4,
+              "logo": "openai",
+              "delayFrames": 6
+            },
+            {
+              "id": "anthropic-sign",
+              "kind": "logo_sign",
+              "position": [
+                -3.2,
+                0,
+                0.8
+              ],
+              "rotationY": -0.3,
+              "logo": "anthropic",
+              "delayFrames": 7
+            },
+            {
+              "id": "human-pad",
+              "kind": "zone_pad",
+              "position": [
+                6.2,
+                0,
+                -3.5
+              ],
+              "width": 13,
+              "depth": 13,
+              "accent": "gold",
+              "delayFrames": 5
+            },
+            {
+              "id": "human-report-wall",
+              "kind": "data_wall",
+              "position": [
+                6.2,
+                0.45,
+                -5.2
+              ],
+              "width": 12,
+              "height": 11,
+              "accent": "gold",
+              "secondaryColor": "cyan",
+              "logo": "php",
+              "delayFrames": 8
+            },
+            {
+              "id": "mystery-bridge",
+              "kind": "bridge",
+              "position": [
+                0,
+                0,
+                -3.5
+              ],
+              "width": 12,
+              "height": 4,
+              "depth": 5,
+              "accent": "gold",
+              "delayFrames": 10
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "report-to-ai-arc",
+              "points": [
+                [
+                  5.5,
+                  2.5,
+                  -3.5
+                ],
+                [
+                  0,
+                  4.8,
+                  -3.5
+                ],
+                [
+                  -5.5,
+                  2.8,
+                  -3.5
+                ]
+              ],
+              "color": "gold",
+              "count": 5,
+              "cycleFrames": 62,
+              "blockSize": 0.34,
+              "delayFrames": 8
+            },
+            {
+              "id": "ai-scan-loop",
+              "points": [
+                [
+                  -8.5,
+                  1.8,
+                  1.5
+                ],
+                [
+                  -6.2,
+                  3.2,
+                  -3.5
+                ],
+                [
+                  -3.8,
+                  1.8,
+                  1.5
+                ]
+              ],
+              "color": "cyan",
+              "count": 4,
+              "cycleFrames": 52,
+              "blockSize": 0.32,
+              "delayFrames": 6
+            }
+          ],
+          "characters": [
+            {
+              "id": "crowd-1",
+              "preset": "ai-engineer",
+              "position": [
+                -7.8,
+                0,
+                2.2
+              ],
+              "yaw": 2.8,
+              "anim": "jump",
+              "scale": 0.16,
+              "delayFrames": 6
+            },
+            {
+              "id": "crowd-2",
+              "preset": "datacenter-tech",
+              "position": [
+                -4.6,
+                0,
+                2.4
+              ],
+              "yaw": -2.8,
+              "anim": "wave",
+              "scale": 0.16,
+              "delayFrames": 7
+            },
+            {
+              "id": "crowd-3",
+              "preset": "php-maintainer",
+              "position": [
+                -6.2,
+                0,
+                3
+              ],
+              "yaw": 3.1,
+              "anim": "jump",
+              "scale": 0.16,
+              "delayFrames": 8
+            },
+            {
+              "id": "lone-researcher",
+              "preset": "security-researcher",
+              "position": [
+                6.2,
+                0,
+                -0.5
+              ],
+              "yaw": -0.25,
+              "anim": "wave",
+              "scale": 0.17,
+              "delayFrames": 6
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s13-casefold-patch-3d",
+      "type": "full_canvas_metaphor",
+      "engine": "voxel_world",
+      "durationSeconds": 11.3,
+      "narration": {
+        "en": "Whether AI found the flaw directly in C or surfaced that overlooked report, modern PHP patches finally normalize scheme casing so both lowercase and uppercase URLs lock into TLS.",
+        "es": "Tanto si la IA halló el fallo en el código C como si rescató aquel aviso ignorado, el parche actual normaliza el protocolo para blindar cualquier variante dentro de TLS."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.12,
+          "volume": 0.26
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 3.4,
+          "volume": 0.32
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 7.6,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "13 · THE PATCH",
+          "es": "13 · EL PARCHE"
+        },
+        "headline": {
+          "en": "Case-Folded Shield",
+          "es": "Blindaje Normalizado"
+        },
+        "visualMetaphor": "3D voxel patched PHP fortress where both cyan https:// and coral httpS:// streams merge at a case-folding core and lock inside an emerald TLS padlock.",
+        "bigStat": {
+          "value": "PATCHED",
+          "label": {
+            "en": "TLS LOCKED",
+            "es": "TLS ACTIVO"
+          },
+          "accent": "emerald"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "CASE FOLD",
+                "es": "NORMALIZADO"
+              },
+              "accent": "blue"
+            },
+            {
+              "text": {
+                "en": "TLS LOCKED",
+                "es": "TLS BLINDADO"
+              },
+              "accent": "emerald"
+            },
+            {
+              "text": {
+                "en": "UPDATE PHP",
+                "es": "ACTUALIZA PHP"
+              },
+              "accent": "amber"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": -5.5,
+              "z": 5.5,
+              "radius": 4,
+              "color": "cyan"
+            },
+            {
+              "x": 5.5,
+              "z": 5.5,
+              "radius": 4,
+              "color": "coral"
+            },
+            {
+              "x": 0,
+              "z": -0.5,
+              "radius": 4.8,
+              "color": "cyan"
+            },
+            {
+              "x": 0,
+              "z": -10.5,
+              "radius": 6.2,
+              "color": "emerald"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                -14.8,
+                12.2,
+                15.6
+              ],
+              "lookAt": [
+                0,
+                1.6,
+                -2.5
+              ],
+              "fov": 35,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.42,
+              "mode": "pov",
+              "position": [
+                0,
+                1.7,
+                9.2
+              ],
+              "lookAt": [
+                0,
+                1.6,
+                -3.5
+              ],
+              "fov": 64,
+              "headBob": 0.75
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0,
+                1.6,
+                -2.2
+              ],
+              "lookAt": [
+                0,
+                2,
+                -11.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "in-https",
+              "kind": "memory_stack",
+              "position": [
+                -5.5,
+                0,
+                5.5
+              ],
+              "accent": "cyan",
+              "secondaryColor": "emerald",
+              "delayFrames": 2
+            },
+            {
+              "id": "in-httpS",
+              "kind": "memory_stack",
+              "position": [
+                5.5,
+                0,
+                5.5
+              ],
+              "accent": "coral",
+              "secondaryColor": "cyan",
+              "delayFrames": 3
+            },
+            {
+              "id": "casefold-core",
+              "kind": "power_core",
+              "position": [
+                0,
+                0,
+                0.2
+              ],
+              "width": 9,
+              "height": 15,
+              "accent": "cyan",
+              "secondaryColor": "emerald",
+              "delayFrames": 5
+            },
+            {
+              "id": "patched-gate",
+              "kind": "arch_gate",
+              "position": [
+                0,
+                0,
+                -5.2
+              ],
+              "scaleClass": "large",
+              "width": 24,
+              "height": 15,
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "logo": "php",
+              "delayFrames": 7
+            },
+            {
+              "id": "fortress-pad",
+              "kind": "zone_pad",
+              "position": [
+                0,
+                0,
+                -10.8
+              ],
+              "scaleClass": "large",
+              "width": 18,
+              "depth": 14,
+              "accent": "emerald",
+              "delayFrames": 8
+            },
+            {
+              "id": "fortress-padlock",
+              "kind": "tls_padlock",
+              "position": [
+                0,
+                0.5,
+                -10.8
+              ],
+              "scaleClass": "large",
+              "width": 14,
+              "height": 14,
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 10
+            },
+            {
+              "id": "fortress-rack-l",
+              "kind": "server_rack",
+              "position": [
+                -5.2,
+                0.5,
+                -10.8
+              ],
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 11
+            },
+            {
+              "id": "fortress-rack-r",
+              "kind": "server_rack",
+              "position": [
+                5.2,
+                0.5,
+                -10.8
+              ],
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 12
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "in-lower-stream",
+              "points": [
+                [
+                  -5.5,
+                  2,
+                  5.5
+                ],
+                [
+                  -2.5,
+                  2.2,
+                  2.5
+                ],
+                [
+                  0,
+                  2.2,
+                  0.2
+                ]
+              ],
+              "color": "cyan",
+              "count": 4,
+              "cycleFrames": 48,
+              "blockSize": 0.34,
+              "delayFrames": 6
+            },
+            {
+              "id": "in-upper-stream",
+              "points": [
+                [
+                  5.5,
+                  2,
+                  5.5
+                ],
+                [
+                  2.5,
+                  2.2,
+                  2.5
+                ],
+                [
+                  0,
+                  2.2,
+                  0.2
+                ]
+              ],
+              "color": "coral",
+              "count": 4,
+              "cycleFrames": 48,
+              "blockSize": 0.34,
+              "delayFrames": 6
+            },
+            {
+              "id": "unified-tls-stream",
+              "points": [
+                [
+                  0,
+                  2.2,
+                  -0.5
+                ],
+                [
+                  0,
+                  1.9,
+                  -5.2
+                ],
+                [
+                  0,
+                  2.4,
+                  -10.2
+                ]
+              ],
+              "color": "emerald",
+              "count": 6,
+              "cycleFrames": 46,
+              "blockSize": 0.4,
+              "delayFrames": 8
+            }
+          ],
+          "characters": [
+            {
+              "id": "patch-maintainer",
+              "preset": "php-maintainer",
+              "position": [
+                -2.8,
+                0,
+                -3.2
+              ],
+              "yaw": 0.4,
+              "anim": "wave",
+              "scale": 0.165,
+              "delayFrames": 6
+            },
+            {
+              "id": "patch-researcher",
+              "preset": "security-researcher",
+              "position": [
+                2.8,
+                0,
+                -3.2
+              ],
+              "yaw": -0.4,
+              "anim": "wave",
+              "scale": 0.165,
+              "delayFrames": 8
+            },
+            {
+              "id": "blocked-hacker",
+              "preset": "network-sniffer",
+              "position": [
+                6.8,
+                0,
+                2.2
+              ],
+              "yaw": -0.8,
+              "anim": "idle",
+              "scale": 0.155,
+              "delayFrames": 10
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s14-one-byte-takeaway",
+      "type": "presenter_breakdown",
+      "engine": "voxel_world",
+      "durationSeconds": 12.2,
+      "narration": {
+        "en": "Old code is not automatically broken, yet twenty years in production never guarantees perfection. Sometimes, the entire wall between encrypted security and plain text comes down to one capital letter.",
+        "es": "El código antiguo no es malo por ser viejo, pero veinte años en producción nunca garantizan perfección. A veces, toda la barrera entre seguridad y texto plano es una mayúscula."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 2.8,
+          "volume": 0.3
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 8,
+          "volume": 0.34
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "14 · TAKEAWAY",
+          "es": "14 · CONCLUSIÓN"
+        },
+        "headline": {
+          "en": "One Byte Apart",
+          "es": "Un Solo Byte"
+        },
+        "visualMetaphor": "Colossal 3D Lego/voxel precision balance scale monument in a PHP plaza weighing emerald 's' (TLS) on the left pan against coral 'S' (Plaintext) on the right pan.",
+        "bigStat": {
+          "value": "1 BYTE",
+          "label": {
+            "en": "'s' VS 'S'",
+            "es": "'s' VS 'S'"
+          },
+          "accent": "emerald"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "'s' · 0x73 TLS",
+                "es": "'s' · 0x73 TLS"
+              },
+              "accent": "emerald"
+            },
+            {
+              "text": {
+                "en": "'S' · 0x53 RAW",
+                "es": "'S' · 0x53 PLANO"
+              },
+              "accent": "rose"
+            },
+            {
+              "text": {
+                "en": "1 LETTER · 20Y",
+                "es": "1 LETRA · 20 AÑOS"
+              },
+              "accent": "amber"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": -5.8,
+              "z": -2,
+              "radius": 5,
+              "color": "emerald"
+            },
+            {
+              "x": 5.8,
+              "z": -2,
+              "radius": 5,
+              "color": "coral"
+            },
+            {
+              "x": 0,
+              "z": -2,
+              "radius": 4.5,
+              "color": "cyan"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                13.5,
+                10.5,
+                15.2
+              ],
+              "lookAt": [
+                0,
+                2.2,
+                -2
+              ],
+              "fov": 35,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.55,
+              "mode": "aerial",
+              "position": [
+                -9.5,
+                7.8,
+                13.5
+              ],
+              "lookAt": [
+                0,
+                2.4,
+                -2
+              ],
+              "fov": 36,
+              "headBob": 0
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0,
+                1.85,
+                7.8
+              ],
+              "lookAt": [
+                0,
+                2.6,
+                -2.5
+              ],
+              "fov": 56,
+              "headBob": 0.5
+            }
+          ],
+          "structures": [
+            {
+              "id": "colossal-byte-scale",
+              "kind": "custom_ops",
+              "position": [
+                0,
+                0,
+                -2
+              ],
+              "scaleClass": "large",
+              "delayFrames": 2,
+              "ops": [
+                {
+                  "op": "box",
+                  "x0": -6,
+                  "y0": 0,
+                  "z0": -4,
+                  "x1": 6,
+                  "y1": 2,
+                  "z1": 4,
+                  "color": "iron"
+                },
+                {
+                  "op": "box",
+                  "x0": -2,
+                  "y0": 2,
+                  "z0": -2,
+                  "x1": 2,
+                  "y1": 18,
+                  "z1": 2,
+                  "color": "studioSlate"
+                },
+                {
+                  "op": "box",
+                  "x0": -1,
+                  "y0": 4,
+                  "z0": 2,
+                  "x1": 1,
+                  "y1": 16,
+                  "z1": 3,
+                  "color": "cyan",
+                  "emit": 1.3
+                },
+                {
+                  "op": "box",
+                  "x0": -18,
+                  "y0": 17,
+                  "z0": -1,
+                  "x1": 18,
+                  "y1": 19,
+                  "z1": 2,
+                  "color": "chrome"
+                },
+                {
+                  "op": "box",
+                  "x0": -2,
+                  "y0": 19,
+                  "z0": -2,
+                  "x1": 2,
+                  "y1": 21,
+                  "z1": 2,
+                  "color": "gold",
+                  "emit": 1.4
+                },
+                {
+                  "op": "box",
+                  "x0": -17,
+                  "y0": 10,
+                  "z0": 0,
+                  "x1": -15,
+                  "y1": 17,
+                  "z1": 1,
+                  "color": "steel"
+                },
+                {
+                  "op": "box",
+                  "x0": -21,
+                  "y0": 8,
+                  "z0": -4,
+                  "x1": -11,
+                  "y1": 10,
+                  "z1": 5,
+                  "color": "emerald",
+                  "emit": 1.2
+                },
+                {
+                  "op": "box",
+                  "x0": -19,
+                  "y0": 10,
+                  "z0": -2,
+                  "x1": -13,
+                  "y1": 14,
+                  "z1": 3,
+                  "color": "emeraldLight",
+                  "emit": 1.35
+                },
+                {
+                  "op": "box",
+                  "x0": 15,
+                  "y0": 10,
+                  "z0": 0,
+                  "x1": 17,
+                  "y1": 17,
+                  "z1": 1,
+                  "color": "steel"
+                },
+                {
+                  "op": "box",
+                  "x0": 11,
+                  "y0": 8,
+                  "z0": -4,
+                  "x1": 21,
+                  "y1": 10,
+                  "z1": 5,
+                  "color": "coral",
+                  "emit": 1.2
+                },
+                {
+                  "op": "box",
+                  "x0": 13,
+                  "y0": 10,
+                  "z0": -2,
+                  "x1": 19,
+                  "y1": 14,
+                  "z1": 3,
+                  "color": "coralLight",
+                  "emit": 1.35
+                }
+              ]
+            },
+            {
+              "id": "finale-php-monument",
+              "kind": "logo_sign",
+              "position": [-6.4, 0, 2.6],
+              "rotationY": 0.48,
+              "logo": "php",
+              "delayFrames": 6
+            },
+            {
+              "id": "finale-lock-l",
+              "kind": "tls_padlock",
+              "position": [
+                -7.5,
+                0,
+                -7.2
+              ],
+              "accent": "emerald",
+              "secondaryColor": "cyan",
+              "delayFrames": 8
+            },
+            {
+              "id": "finale-lock-r",
+              "kind": "tls_padlock",
+              "position": [
+                7.5,
+                0,
+                -7.2
+              ],
+              "accent": "coral",
+              "secondaryColor": "coral",
+              "delayFrames": 9
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "left-emerald-orbit",
+              "points": [
+                [
+                  -7.5,
+                  2.2,
+                  -7.2
+                ],
+                [
+                  -4.5,
+                  3.2,
+                  -2
+                ],
+                [
+                  0,
+                  3.8,
+                  -2
+                ]
+              ],
+              "color": "emerald",
+              "count": 4,
+              "cycleFrames": 58,
+              "blockSize": 0.34,
+              "delayFrames": 8
+            },
+            {
+              "id": "right-coral-orbit",
+              "points": [
+                [
+                  7.5,
+                  2.2,
+                  -7.2
+                ],
+                [
+                  4.5,
+                  3.2,
+                  -2
+                ],
+                [
+                  0,
+                  3.8,
+                  -2
+                ]
+              ],
+              "color": "coral",
+              "count": 4,
+              "cycleFrames": 58,
+              "blockSize": 0.34,
+              "delayFrames": 8
+            }
+          ],
+          "characters": [
+            {
+              "id": "hero-dev",
+              "preset": "php-maintainer",
+              "position": [
+                -2.6,
+                0,
+                2.5
+              ],
+              "yaw": 0.2,
+              "anim": "wave",
+              "scale": 0.17,
+              "delayFrames": 4
+            },
+            {
+              "id": "hero-sec",
+              "preset": "security-researcher",
+              "position": [
+                0,
+                0,
+                3
+              ],
+              "yaw": 0,
+              "anim": "jump",
+              "scale": 0.17,
+              "delayFrames": 6
+            },
+            {
+              "id": "hero-ai",
+              "preset": "ai-engineer",
+              "position": [
+                2.6,
+                0,
+                2.5
+              ],
+              "yaw": -0.2,
+              "anim": "wave",
+              "scale": 0.17,
+              "delayFrames": 8
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "shorts": [
+    {
+      "id": "short-1-https-letter",
+      "hookTitle": {
+        "en": "One Capital Letter Broke PHP HTTPS for 20 Years",
+        "es": "Una Mayúscula Rompió HTTPS en PHP por 20 Años"
+      },
+      "sceneIds": [
+        "s01-capital-s-hook",
+        "s02-tls-gateway-3d",
+        "s04-c-source-bug",
+        "s05-ftps-twin-bug"
+      ]
+    },
+    {
+      "id": "short-2-hidden-wrappers",
+      "hookTitle": {
+        "en": "Why Avoiding file_get_contents() Didn't Save You",
+        "es": "No Usar file_get_contents() Tampoco Te Salvaba"
+      },
+      "sceneIds": [
+        "s08-attacker-weapon",
+        "s09-hidden-wrappers",
+        "s10-c-gate-diversion",
+        "s11-sniffer-intercept"
+      ]
+    },
+    {
+      "id": "short-3-ai-vs-human",
+      "hookTitle": {
+        "en": "Did AI Really Find PHP's 20-Year Security Bug?",
+        "es": "¿De Verdad una IA Descubrió el Bug de 20 Años?"
+      },
+      "sceneIds": [
+        "s06-twenty-year-span",
+        "s07-rfc-case-standard",
+        "s12-ai-vs-human",
+        "s14-one-byte-takeaway"
+      ]
+    }
+  ]
+}

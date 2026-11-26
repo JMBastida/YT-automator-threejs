@@ -1,0 +1,21 @@
+{
+  "id": "jensen-huang",
+  "displayName": "Jensen Huang",
+  "notes": "Signature black leather jacket over black tee, swept silver-white parted hair, thin dark glasses, warm tan skin.",
+  "seed": 19,
+  "appearance": {
+    "skin": "#d99866",
+    "hairStyle": "parted",
+    "hairColor": "#dfe4ec",
+    "hatStyle": "none",
+    "eyeStyle": "glasses",
+    "glassesColor": "#252932",
+    "facialHair": "none",
+    "topStyle": "leather_jacket",
+    "topColor": "#1d1f26",
+    "bottomStyle": "jeans",
+    "bottomColor": "#1e2533",
+    "shoeColor": "#181a20",
+    "accessory": "none"
+  }
+}

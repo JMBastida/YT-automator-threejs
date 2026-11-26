@@ -1,0 +1,22 @@
+{
+  "id": "security-researcher",
+  "displayName": "Security Researcher",
+  "notes": "Warm gold scarf over dark turtleneck, round glasses, curly brown hair.",
+  "seed": 73,
+  "appearance": {
+    "skin": "#eab586",
+    "hairStyle": "curly",
+    "hairColor": "#4a3121",
+    "hatStyle": "none",
+    "eyeStyle": "glasses",
+    "glassesColor": "#38BDF8",
+    "facialHair": "none",
+    "topStyle": "turtleneck",
+    "topColor": "#2d323b",
+    "bottomStyle": "cuffed",
+    "bottomColor": "#364d73",
+    "shoeColor": "#181a20",
+    "accessory": "scarf",
+    "accessoryColor": "#FBBF24"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "php-maintainer",
+  "displayName": "PHP Core Developer",
+  "notes": "Indigo PHP hoodie, dark glasses, short dark hair, cyan backpack.",
+  "seed": 52,
+  "appearance": {
+    "skin": "#f4cba6",
+    "hairStyle": "short",
+    "hairColor": "#242024",
+    "hatStyle": "none",
+    "eyeStyle": "glasses",
+    "glassesColor": "#1E293B",
+    "facialHair": "stubble",
+    "topStyle": "hoodie",
+    "topColor": "#5b63b8",
+    "bottomStyle": "jeans",
+    "bottomColor": "#1E293B",
+    "shoeColor": "#fcfaf5",
+    "accessory": "backpack",
+    "accessoryColor": "#38BDF8"
+  }
+}

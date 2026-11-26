@@ -1,0 +1,22 @@
+{
+  "id": "network-sniffer",
+  "displayName": "Network Sniffer / Attacker",
+  "notes": "Dark beanie, coral cyber visor, dark jacket with coral accents.",
+  "seed": 91,
+  "appearance": {
+    "skin": "#d99866",
+    "hairStyle": "none",
+    "hairColor": "#242024",
+    "hatStyle": "beanie",
+    "hatColor": "#181a20",
+    "eyeStyle": "visor",
+    "facialHair": "none",
+    "topStyle": "leather_jacket",
+    "topColor": "#23252b",
+    "bottomStyle": "cargo",
+    "bottomColor": "#1E293B",
+    "shoeColor": "#F43F5E",
+    "accessory": "jetpack",
+    "accessoryColor": "#F43F5E"
+  }
+}

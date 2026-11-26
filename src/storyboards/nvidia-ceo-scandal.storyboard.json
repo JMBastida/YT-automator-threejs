@@ -1,0 +1,1336 @@
+{
+  "id": "nvidia-ceo-scandal",
+  "compositionPrefix": "NvidiaCeoScandal",
+  "title": {
+    "en": "Nvidia CEO Scandal: Fired & Rehired in 11 Days",
+    "es": "Escándalo en Nvidia: Despedido y Readmitido en 11 Días"
+  },
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audioTracks": {
+    "en": "audio/nvidia-ceo-scandal-en.wav",
+    "es": "audio/nvidia-ceo-scandal-es.wav"
+  },
+  "subtitles": {
+    "en": "subtitles/nvidia-ceo-scandal-en.srt",
+    "es": "subtitles/nvidia-ceo-scandal-es.srt"
+  },
+  "shorts": [
+    {
+      "id": "scandal-short",
+      "hookTitle": {
+        "en": "Fired & Rehired in 11 Days?!",
+        "es": "¿Cesado y Readmitido en 11 Días?"
+      },
+      "sceneIds": [
+        "s01-shock-exit",
+        "s02-voxel-hq-crisis",
+        "s03-voxel-market-crash",
+        "s05-voxel-comeback"
+      ]
+    },
+    {
+      "id": "keyperson-short",
+      "hookTitle": {
+        "en": "Why One CEO Moves Trillions",
+        "es": "Por Qué Un CEO Mueve Billones"
+      },
+      "sceneIds": [
+        "s03-voxel-market-crash",
+        "s04-split-backlash",
+        "s05-voxel-comeback",
+        "s06-voxel-keyperson"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01-shock-exit",
+      "type": "kinetic_hook",
+      "engine": "svg_world",
+      "durationSeconds": 8.7,
+      "narration": {
+        "en": "On November twelfth twenty twenty six, Nvidia's iconic CEO Jensen Huang abruptly stepped down after an explosive workplace infidelity scandal.",
+        "es": "El doce de noviembre de dos mil veintiséis, Jensen Huang dejó Nvidia de golpe tras un escándalo por relaciones dentro de la empresa."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.28
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 2.9,
+          "volume": 0.3
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 5.6,
+          "volume": 0.25
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "01 · NOV 12 EXIT",
+          "es": "01 · SALIDA 12 NOV"
+        },
+        "headline": {
+          "en": "CEO Fired Over Scandal",
+          "es": "CEO Cesado por Escándalo"
+        },
+        "highlightPhrase": {
+          "en": "Fired Over Scandal",
+          "es": "Cesado por Escándalo"
+        },
+        "subheadline": {
+          "en": "Nvidia's 11-day leadership shockwave",
+          "es": "La crisis de 11 días en Nvidia"
+        },
+        "visualMetaphor": "Kinetic typography hook highlighting the November 12 resignation and 11-day saga.",
+        "bigStat": {
+          "value": "11 DAYS",
+          "label": {
+            "en": "Exit to Return",
+            "es": "Salida y Regreso"
+          },
+          "accent": "rose",
+          "secondaryValue": "NOV 12",
+          "secondaryLabel": {
+            "en": "Abrupt Ouster",
+            "es": "Salida Brusca"
+          }
+        },
+        "cards": [
+          {
+            "id": "pill-conduct",
+            "title": {
+              "en": "Code Breach",
+              "es": "Código Roto"
+            },
+            "icon": "AlertTriangle",
+            "accent": "rose"
+          },
+          {
+            "id": "pill-market",
+            "title": {
+              "en": "Market Shock",
+              "es": "Shock Bursátil"
+            },
+            "icon": "TrendingDown",
+            "accent": "amber"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s02-voxel-hq-crisis",
+      "type": "full_canvas_metaphor",
+      "engine": "voxel_world",
+      "durationSeconds": 7.03,
+      "narration": {
+        "en": "Disclosures revealed violations of company conduct rules with subordinates and an executive at a Singapore data center client.",
+        "es": "Salieron a la luz rupturas del código de conducta con subordinadas y una directiva de un cliente en Singapur."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.25
+        },
+        {
+          "name": "click",
+          "offsetSeconds": 3.4,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "02 · CONDUCT BREACH",
+          "es": "02 · CÓDIGO ROTO"
+        },
+        "headline": {
+          "en": "Policy & Security Probe",
+          "es": "Alerta Interna y Seguridad"
+        },
+        "visualMetaphor": "3D Lego-voxel Nvidia HQ courtyard with alert coral security gates, Singapore node pad, and camera swooping into POV.",
+        "bigStat": {
+          "value": "BREACH",
+          "label": {
+            "en": "Conduct Probe",
+            "es": "Investigación"
+          },
+          "accent": "rose"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "HQ ALERT",
+                "es": "ALERTA HQ"
+              },
+              "accent": "rose"
+            },
+            {
+              "text": {
+                "en": "CONDUCT RULE",
+                "es": "CÓDIGO ÉTICO"
+              },
+              "accent": "amber"
+            },
+            {
+              "text": {
+                "en": "SINGAPORE LINK",
+                "es": "NODO SINGAPUR"
+              },
+              "accent": "blue"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": 0,
+              "z": -10,
+              "radius": 5.5,
+              "color": "coral"
+            },
+            {
+              "x": -7.5,
+              "z": -1,
+              "radius": 4.2,
+              "color": "amber"
+            },
+            {
+              "x": 7.5,
+              "z": -1,
+              "radius": 4.2,
+              "color": "cyan"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                13.5,
+                11.2,
+                14.5
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                -2.5
+              ],
+              "fov": 35,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.35,
+              "mode": "aerial",
+              "position": [
+                7.5,
+                8.2,
+                13
+              ],
+              "lookAt": [
+                0,
+                1.4,
+                -2
+              ],
+              "fov": 38,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.65,
+              "mode": "pov",
+              "position": [
+                0,
+                1.55,
+                8.5
+              ],
+              "lookAt": [
+                0,
+                1.45,
+                -4
+              ],
+              "fov": 64,
+              "headBob": 0.8
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0,
+                1.5,
+                0.5
+              ],
+              "lookAt": [
+                0,
+                1.7,
+                -10.5
+              ],
+              "fov": 66,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "hq-gate-1",
+              "kind": "arch_gate",
+              "position": [
+                0,
+                0,
+                5.2
+              ],
+              "scaleClass": "large",
+              "width": 22,
+              "height": 14,
+              "accent": "coral",
+              "secondaryColor": "amber",
+              "delayFrames": 2
+            },
+            {
+              "id": "hq-tower-l",
+              "kind": "data_wall",
+              "position": [
+                -5.2,
+                0,
+                -1.5
+              ],
+              "rotationY": 1.57,
+              "accent": "coral",
+              "secondaryColor": "amber",
+              "logo": "nvidia",
+              "logoFace": "both",
+              "delayFrames": 4
+            },
+            {
+              "id": "hq-tower-r",
+              "kind": "data_wall",
+              "position": [
+                5.2,
+                0,
+                -1.5
+              ],
+              "rotationY": -1.57,
+              "accent": "amber",
+              "secondaryColor": "coral",
+              "logo": "nvidia",
+              "logoFace": "both",
+              "delayFrames": 5
+            },
+            {
+              "id": "sg-pad",
+              "kind": "zone_pad",
+              "position": [
+                7.8,
+                0,
+                -1.5
+              ],
+              "width": 12,
+              "depth": 12,
+              "accent": "cyan",
+              "delayFrames": 6
+            },
+            {
+              "id": "sg-node",
+              "kind": "memory_stack",
+              "position": [
+                7.8,
+                0.45,
+                -1.5
+              ],
+              "accent": "cyan",
+              "secondaryColor": "coral",
+              "delayFrames": 8
+            },
+            {
+              "id": "hq-board-pad",
+              "kind": "zone_pad",
+              "position": [
+                0,
+                0,
+                -10
+              ],
+              "scaleClass": "large",
+              "width": 16,
+              "depth": 14,
+              "accent": "coral",
+              "delayFrames": 4
+            },
+            {
+              "id": "hq-board-core",
+              "kind": "power_core",
+              "position": [
+                0,
+                0.55,
+                -10
+              ],
+              "scaleClass": "large",
+              "width": 10,
+              "height": 18,
+              "accent": "coral",
+              "secondaryColor": "amber",
+              "logo": "nvidia",
+              "delayFrames": 8
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "alert-stream-sg",
+              "points": [
+                [
+                  7.8,
+                  2.2,
+                  -1.5
+                ],
+                [
+                  4.2,
+                  3.6,
+                  -5
+                ],
+                [
+                  0.8,
+                  2.4,
+                  -9.5
+                ]
+              ],
+              "color": "coral",
+              "count": 4,
+              "cycleFrames": 60,
+              "blockSize": 0.34,
+              "delayFrames": 6
+            },
+            {
+              "id": "corridor-alert",
+              "points": [
+                [
+                  -1.3,
+                  1.4,
+                  7
+                ],
+                [
+                  -1.3,
+                  1.4,
+                  0
+                ],
+                [
+                  -1.3,
+                  1.6,
+                  -9
+                ]
+              ],
+              "color": "amber",
+              "count": 4,
+              "cycleFrames": 66,
+              "blockSize": 0.3,
+              "delayFrames": 8
+            }
+          ],
+          "characters": [
+            {
+              "id": "ceo-voxel",
+              "preset": "jensen-huang",
+              "position": [
+                0,
+                0,
+                -4.8
+              ],
+              "yaw": 0.2,
+              "anim": "idle",
+              "scale": 0.165,
+              "delayFrames": 4
+            },
+            {
+              "id": "board-rep-1",
+              "seed": 33,
+              "appearance": {
+                "hatStyle": "none",
+                "hairStyle": "bob",
+                "topStyle": "suit",
+                "topColor": "#1E293B",
+                "eyeStyle": "classic"
+              },
+              "position": [
+                -2.2,
+                0,
+                -6.4
+              ],
+              "yaw": 0.5,
+              "anim": "idle",
+              "scale": 0.16,
+              "delayFrames": 6
+            },
+            {
+              "id": "reporter-1",
+              "seed": 44,
+              "appearance": {
+                "hatStyle": "cap",
+                "hatColor": "#F43F5E",
+                "topStyle": "hoodie",
+                "topColor": "#38BDF8",
+                "eyeStyle": "classic"
+              },
+              "waypoints": [
+                [
+                  -2,
+                  0,
+                  7.5
+                ],
+                [
+                  -2,
+                  0,
+                  1
+                ],
+                [
+                  -2.4,
+                  0,
+                  3.5
+                ]
+              ],
+              "anim": "walk",
+              "speed": 2.3,
+              "scale": 0.155,
+              "delayFrames": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s03-voxel-market-crash",
+      "type": "full_canvas_metaphor",
+      "engine": "voxel_world",
+      "durationSeconds": 7.9,
+      "narration": {
+        "en": "Wall Street panicked immediately. Nvidia lost over one trillion dollars in market value as interim leadership stepped in.",
+        "es": "Wall Street entró en pánico al instante. Nvidia perdió más de un billón en bolsa mientras asumía una dirección interina."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.26
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.2,
+          "volume": 0.28
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "03 · MARKET PANIC",
+          "es": "03 · PÁNICO BURSÁTIL"
+        },
+        "headline": {
+          "en": "$1T+ Wiped Out Fast",
+          "es": "Más de $1B Borrados"
+        },
+        "visualMetaphor": "3D Lego server campus glowing red/amber as market capital drains in reverse data streams during a POV corridor sweep.",
+        "bigStat": {
+          "value": "-$1.2T",
+          "label": {
+            "en": "Market Cap Drop",
+            "es": "Caída Bursátil"
+          },
+          "accent": "rose"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "-$1.2T LOSS",
+                "es": "-$1.2B CAÍDA"
+              },
+              "accent": "rose"
+            },
+            {
+              "text": {
+                "en": "INTERIM CEO",
+                "es": "CEO INTERINA"
+              },
+              "accent": "amber"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": 0,
+              "z": -2,
+              "radius": 5.5,
+              "color": "coral"
+            },
+            {
+              "x": 0,
+              "z": -12,
+              "radius": 5,
+              "color": "amber"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "aerial",
+              "position": [
+                -13,
+                10.5,
+                14
+              ],
+              "lookAt": [
+                0,
+                1.4,
+                -2
+              ],
+              "fov": 36,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.35,
+              "mode": "pov",
+              "position": [
+                0,
+                1.55,
+                9.2
+              ],
+              "lookAt": [
+                0,
+                1.4,
+                -3.5
+              ],
+              "fov": 65,
+              "headBob": 0.8
+            },
+            {
+              "atProgress": 1,
+              "mode": "pov",
+              "position": [
+                0,
+                1.48,
+                -3.2
+              ],
+              "lookAt": [
+                0,
+                1.75,
+                -14
+              ],
+              "fov": 67,
+              "headBob": 1
+            }
+          ],
+          "structures": [
+            {
+              "id": "crash-rack-l1",
+              "kind": "server_rack",
+              "position": [
+                -4.4,
+                0,
+                4
+              ],
+              "rotationY": 1.57,
+              "accent": "coral",
+              "secondaryColor": "amber",
+              "delayFrames": 2
+            },
+            {
+              "id": "crash-rack-l2",
+              "kind": "server_rack",
+              "position": [
+                -4.4,
+                0,
+                -1
+              ],
+              "rotationY": 1.57,
+              "accent": "coral",
+              "secondaryColor": "slate",
+              "delayFrames": 4
+            },
+            {
+              "id": "crash-rack-l3",
+              "kind": "server_rack",
+              "position": [
+                -4.4,
+                0,
+                -6
+              ],
+              "rotationY": 1.57,
+              "accent": "amber",
+              "secondaryColor": "coral",
+              "delayFrames": 6
+            },
+            {
+              "id": "crash-rack-r1",
+              "kind": "server_rack",
+              "position": [
+                4.4,
+                0,
+                4
+              ],
+              "rotationY": -1.57,
+              "accent": "coral",
+              "secondaryColor": "amber",
+              "delayFrames": 3
+            },
+            {
+              "id": "crash-rack-r2",
+              "kind": "server_rack",
+              "position": [
+                4.4,
+                0,
+                -1
+              ],
+              "rotationY": -1.57,
+              "accent": "coral",
+              "secondaryColor": "slate",
+              "delayFrames": 5
+            },
+            {
+              "id": "crash-rack-r3",
+              "kind": "server_rack",
+              "position": [
+                4.4,
+                0,
+                -6
+              ],
+              "rotationY": -1.57,
+              "accent": "amber",
+              "secondaryColor": "coral",
+              "delayFrames": 7
+            },
+            {
+              "id": "crash-gate",
+              "kind": "arch_gate",
+              "position": [
+                0,
+                0,
+                1.5
+              ],
+              "scaleClass": "large",
+              "width": 22,
+              "height": 14,
+              "accent": "coral",
+              "secondaryColor": "amber",
+              "delayFrames": 4
+            },
+            {
+              "id": "crash-core",
+              "kind": "power_core",
+              "position": [
+                0,
+                0.5,
+                -12.5
+              ],
+              "scaleClass": "large",
+              "width": 10,
+              "height": 18,
+              "accent": "amber",
+              "secondaryColor": "coral",
+              "delayFrames": 8
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "drain-left",
+              "points": [
+                [
+                  -1.3,
+                  1.6,
+                  -11
+                ],
+                [
+                  -1.3,
+                  1.4,
+                  -2
+                ],
+                [
+                  -1.3,
+                  1.3,
+                  8.5
+                ]
+              ],
+              "color": "coral",
+              "count": 5,
+              "cycleFrames": 56,
+              "blockSize": 0.34,
+              "delayFrames": 4
+            },
+            {
+              "id": "drain-right",
+              "points": [
+                [
+                  1.3,
+                  1.6,
+                  -11
+                ],
+                [
+                  1.3,
+                  1.4,
+                  -2
+                ],
+                [
+                  1.3,
+                  1.3,
+                  8.5
+                ]
+              ],
+              "color": "amber",
+              "count": 5,
+              "cycleFrames": 62,
+              "blockSize": 0.32,
+              "delayFrames": 6
+            }
+          ],
+          "characters": [
+            {
+              "id": "interim-ceo",
+              "preset": "colette-kress",
+              "position": [
+                1.8,
+                0,
+                -5.5
+              ],
+              "yaw": -0.35,
+              "anim": "idle",
+              "scale": 0.16,
+              "delayFrames": 6
+            },
+            {
+              "id": "trader-rush",
+              "seed": 61,
+              "appearance": {
+                "hatStyle": "headphones",
+                "hatColor": "#F43F5E",
+                "topStyle": "tee",
+                "topColor": "#FBBF24",
+                "eyeStyle": "visor"
+              },
+              "waypoints": [
+                [
+                  -2,
+                  0,
+                  -7.5
+                ],
+                [
+                  -2,
+                  0,
+                  2.5
+                ],
+                [
+                  -2.4,
+                  0,
+                  7.5
+                ]
+              ],
+              "anim": "run",
+              "speed": 3.4,
+              "scale": 0.16,
+              "delayFrames": 4
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s04-split-backlash",
+      "type": "split_versus",
+      "engine": "svg_world",
+      "durationSeconds": 8.47,
+      "narration": {
+        "en": "The board cited strict governance rules, yet investors, tech leaders, and the White House rallied behind a one hundred eighty thousand signature petition.",
+        "es": "La junta invocó las reglas de gobierno, pero inversores, líderes tech y la Casa Blanca apoyaron una petición con ciento ochenta mil firmas."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.25
+        },
+        {
+          "name": "pop",
+          "offsetSeconds": 3.6,
+          "volume": 0.3
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "04 · PRESSURE CAMPAIGN",
+          "es": "04 · PRESIÓN TOTAL"
+        },
+        "headline": {
+          "en": "Rules vs. Replaceability",
+          "es": "Reglas vs. Irremplazable"
+        },
+        "visualMetaphor": "50/50 split comparing Board Governance Rules against the 180K+ employee petition and White House backing.",
+        "cards": [
+          {
+            "id": "board-side",
+            "badge": "GOVERNANCE",
+            "title": {
+              "en": "Board Policy",
+              "es": "Código Interno"
+            },
+            "subtitle": {
+              "en": "Strict Ethics Rules",
+              "es": "Reglas Estrictas"
+            },
+            "icon": "Shield",
+            "accent": "rose"
+          },
+          {
+            "id": "rally-side",
+            "badge": "180K+ SIGNATURES",
+            "title": {
+              "en": "Global Pushback",
+              "es": "Presión Global"
+            },
+            "subtitle": {
+              "en": "Petition & White House",
+              "es": "Petición y Casa Blanca"
+            },
+            "icon": "Sparkles",
+            "accent": "emerald"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s05-voxel-comeback",
+      "type": "full_canvas_metaphor",
+      "engine": "voxel_world",
+      "durationSeconds": 8.83,
+      "narration": {
+        "en": "Just eleven days later, the board reversed course unanimously. Huang returned to cheering staff, and Nvidia stock surged thirty one percent.",
+        "es": "Solo once días después, la junta rectificó por unanimidad. Huang volvió entre aplausos y Nvidia se disparó un treinta y uno por ciento."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.08,
+          "volume": 0.28
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 4.2,
+          "volume": 0.34
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "05 · NOV 23 RETURN",
+          "es": "05 · REGRESO 23 NOV"
+        },
+        "headline": {
+          "en": "Reinstated & +31.5% Surge",
+          "es": "Readmitido y +31.5% Alza"
+        },
+        "visualMetaphor": "Vibrant emerald & cyan Lego server campus roaring back to life as camera swoops from aerial overview into a celebratory POV run.",
+        "bigStat": {
+          "value": "+31.5%",
+          "label": {
+            "en": "One-Day Surge",
+            "es": "Subida en 1 Día"
+          },
+          "accent": "emerald"
+        },
+        "voxelWorld": {
+          "kind": "server-campus",
+          "theme": "studio",
+          "logos": [
+            {
+              "id": "nv-gate-entry",
+              "preset": "nvidia",
+              "position": [0, 4.15, 7.42],
+              "style": "wall_plaque",
+              "voxelSize": 0.11
+            },
+            {
+              "id": "nv-gate-mid",
+              "preset": "nvidia",
+              "position": [0, 4.15, -1.38],
+              "style": "wall_plaque",
+              "voxelSize": 0.11
+            }
+          ],
+          "hudLabels": [
+            {
+              "text": {
+                "en": "NOV 23 RETURN",
+                "es": "REGRESO 23 NOV"
+              },
+              "accent": "emerald"
+            },
+            {
+              "text": {
+                "en": "+31.5% SURGE",
+                "es": "+31.5% SUBIDA"
+              },
+              "accent": "blue"
+            },
+            {
+              "text": {
+                "en": "UNANIMOUS VOTE",
+                "es": "VOTO UNÁNIME"
+              },
+              "accent": "amber"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "s06-voxel-keyperson",
+      "type": "full_canvas_metaphor",
+      "engine": "voxel_world",
+      "durationSeconds": 7.57,
+      "narration": {
+        "en": "Huang apologized for his mistakes, yet the saga proved a bigger truth: global AI still depends dangerously on one leader.",
+        "es": "Huang pidió perdón por sus errores, pero la crisis probó algo mayor: la IA global sigue dependiendo de un solo líder."
+      },
+      "sfxCues": [
+        {
+          "name": "whoosh",
+          "offsetSeconds": 0.1,
+          "volume": 0.26
+        },
+        {
+          "name": "chime",
+          "offsetSeconds": 5,
+          "volume": 0.32
+        }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "06 · KEY-PERSON RISK",
+          "es": "06 · RIESGO CLAVE"
+        },
+        "headline": {
+          "en": "One Leader. $24T Web.",
+          "es": "Un Líder. Red de $24B."
+        },
+        "visualMetaphor": "Orbital aerial view of the central voxel keystone core linked by glowing streams to surrounding AI infrastructure towers.",
+        "bigStat": {
+          "value": "1 LEADER",
+          "label": {
+            "en": "Keystone Risk",
+            "es": "Riesgo Central"
+          },
+          "accent": "amber"
+        },
+        "voxelWorld": {
+          "kind": "procedural",
+          "theme": "studio",
+          "hudLabels": [
+            {
+              "text": {
+                "en": "1 KEYSTONE",
+                "es": "1 PIEZA CLAVE"
+              },
+              "accent": "amber"
+            },
+            {
+              "text": {
+                "en": "TSMC & CLOUD",
+                "es": "TSMC Y NUBE"
+              },
+              "accent": "blue"
+            },
+            {
+              "text": {
+                "en": "SINGLE POINT",
+                "es": "PUNTO ÚNICO"
+              },
+              "accent": "rose"
+            }
+          ],
+          "floorZones": [
+            {
+              "x": 0,
+              "z": 0,
+              "radius": 5.5,
+              "color": "emerald"
+            },
+            {
+              "x": -9,
+              "z": -5,
+              "radius": 4.2,
+              "color": "cyan"
+            },
+            {
+              "x": 9,
+              "z": -5,
+              "radius": 4.2,
+              "color": "gold"
+            },
+            {
+              "x": 0,
+              "z": 9,
+              "radius": 4.2,
+              "color": "coral"
+            }
+          ],
+          "cameraKeyframes": [
+            {
+              "atProgress": 0,
+              "mode": "pov",
+              "position": [
+                0,
+                2.4,
+                9.5
+              ],
+              "lookAt": [
+                0,
+                2,
+                0
+              ],
+              "fov": 56,
+              "headBob": 0
+            },
+            {
+              "atProgress": 0.45,
+              "mode": "aerial",
+              "position": [
+                11.5,
+                9.5,
+                12.5
+              ],
+              "lookAt": [
+                0,
+                1.6,
+                0
+              ],
+              "fov": 38,
+              "headBob": 0
+            },
+            {
+              "atProgress": 1,
+              "mode": "aerial",
+              "position": [
+                -14,
+                13.5,
+                14.5
+              ],
+              "lookAt": [
+                0,
+                1.5,
+                0
+              ],
+              "fov": 35,
+              "headBob": 0
+            }
+          ],
+          "structures": [
+            {
+              "id": "keystone-pad",
+              "kind": "zone_pad",
+              "position": [
+                0,
+                0,
+                0
+              ],
+              "scaleClass": "large",
+              "width": 16,
+              "depth": 16,
+              "accent": "emerald",
+              "delayFrames": 2
+            },
+            {
+              "id": "keystone-core",
+              "kind": "power_core",
+              "position": [
+                0,
+                0.55,
+                0
+              ],
+              "scaleClass": "large",
+              "width": 10,
+              "height": 22,
+              "accent": "emerald",
+              "secondaryColor": "gold",
+              "logo": "nvidia",
+              "logoFace": "both",
+              "delayFrames": 4
+            },
+            {
+              "id": "sat-tsmc",
+              "kind": "memory_stack",
+              "position": [
+                -9,
+                0,
+                -5
+              ],
+              "scaleClass": "large",
+              "accent": "cyan",
+              "secondaryColor": "emerald",
+              "logo": "tsmc",
+              "logoFace": "both",
+              "delayFrames": 6
+            },
+            {
+              "id": "sat-cloud",
+              "kind": "server_rack",
+              "position": [
+                9,
+                0,
+                -5
+              ],
+              "rotationY": -0.6,
+              "scaleClass": "large",
+              "accent": "gold",
+              "secondaryColor": "cyan",
+              "logo": "google",
+              "logoFace": "both",
+              "delayFrames": 8
+            },
+            {
+              "id": "sat-labs",
+              "kind": "data_wall",
+              "position": [
+                0,
+                0,
+                9
+              ],
+              "scaleClass": "medium",
+              "accent": "coral",
+              "secondaryColor": "emerald",
+              "logo": "openai",
+              "logoFace": "both",
+              "delayFrames": 10
+            }
+          ],
+          "packetStreams": [
+            {
+              "id": "link-tsmc",
+              "points": [
+                [
+                  -9,
+                  2.2,
+                  -5
+                ],
+                [
+                  -4.5,
+                  4.2,
+                  -2.5
+                ],
+                [
+                  0,
+                  3,
+                  0
+                ]
+              ],
+              "color": "cyan",
+              "count": 4,
+              "cycleFrames": 60,
+              "blockSize": 0.34,
+              "delayFrames": 6
+            },
+            {
+              "id": "link-cloud",
+              "points": [
+                [
+                  0,
+                  3,
+                  0
+                ],
+                [
+                  4.5,
+                  4.2,
+                  -2.5
+                ],
+                [
+                  9,
+                  2.2,
+                  -5
+                ]
+              ],
+              "color": "gold",
+              "count": 4,
+              "cycleFrames": 60,
+              "blockSize": 0.34,
+              "delayFrames": 8
+            },
+            {
+              "id": "link-labs",
+              "points": [
+                [
+                  0,
+                  2.6,
+                  0
+                ],
+                [
+                  0,
+                  3.8,
+                  4.5
+                ],
+                [
+                  0,
+                  2,
+                  8.8
+                ]
+              ],
+              "color": "emerald",
+              "count": 4,
+              "cycleFrames": 58,
+              "blockSize": 0.34,
+              "delayFrames": 10
+            }
+          ],
+          "characters": [
+            {
+              "id": "keystone-leader",
+              "preset": "jensen-huang",
+              "position": [
+                0,
+                0.55,
+                2.2
+              ],
+              "yaw": 0,
+              "anim": "wave",
+              "scale": 0.17,
+              "delayFrames": 6
+            },
+            {
+              "id": "orbit-eng-1",
+              "seed": 77,
+              "appearance": {
+                "hatStyle": "hard_hat",
+                "hatColor": "#76B900",
+                "topStyle": "hoodie",
+                "topColor": "#38BDF8",
+                "eyeStyle": "classic"
+              },
+              "waypoints": [
+                [
+                  -5.5,
+                  0,
+                  -5.5
+                ],
+                [
+                  5.5,
+                  0,
+                  -5.5
+                ],
+                [
+                  5.5,
+                  0,
+                  5.5
+                ],
+                [
+                  -5.5,
+                  0,
+                  5.5
+                ]
+              ],
+              "anim": "walk",
+              "speed": 2.8,
+              "scale": 0.155,
+              "delayFrames": 8
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

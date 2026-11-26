@@ -1,0 +1,234 @@
+{
+  "id": "ai-token-poc",
+  "title": {
+    "en": "What is an AI Token?",
+    "es": "¿Qué es un Token de IA?"
+  },
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "audioTracks": {
+    "en": "audio/ai-token-poc-en.wav",
+    "es": "audio/ai-token-poc-es.wav"
+  },
+  "subtitles": {
+    "en": "subtitles/ai-token-poc-en.srt",
+    "es": "subtitles/ai-token-poc-es.srt"
+  },
+  "scenes": [
+    {
+      "id": "scene-1-intro",
+      "type": "intro-concept",
+      "durationSeconds": 6.5,
+      "narration": {
+        "en": "AI models never read words the way you do. They slice every prompt into tiny pieces called tokens.",
+        "es": "La IA nunca lee palabras como tú. Corta cada texto en piezas pequeñas llamadas tokens."
+      },
+      "sfxCues": [
+        { "name": "whoosh", "offsetSeconds": 0.1, "volume": 0.3 },
+        { "name": "pop", "offsetSeconds": 0.9, "volume": 0.35 },
+        { "name": "click", "offsetSeconds": 2.4, "volume": 0.3 }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "01 · AI FUNDAMENTALS",
+          "es": "01 · FUNDAMENTOS DE IA"
+        },
+        "headline": {
+          "en": "What is an AI Token?",
+          "es": "¿Qué es un Token de IA?"
+        },
+        "subheadline": {
+          "en": "How large language models actually see your text",
+          "es": "Cómo ven realmente los modelos de lenguaje tu texto"
+        },
+        "visualMetaphor": "Curious stick figure next to two clean cards: Human Words flowing via a progressive Tokenizer arrow into Machine Tokens.",
+        "character": {
+          "expression": "curious",
+          "position": "left",
+          "speechBubble": {
+            "en": "Not whole words?",
+            "es": "¿No lee palabras?"
+          }
+        },
+        "cards": [
+          {
+            "id": "human-text",
+            "title": {
+              "en": "Human Prompt",
+              "es": "Texto Humano"
+            },
+            "subtitle": {
+              "en": "Sentences, spaces & punctuation",
+              "es": "Frases, espacios y puntuación"
+            },
+            "badge": "INPUT",
+            "icon": "MessageSquare",
+            "accent": "slate"
+          },
+          {
+            "id": "ai-tokens",
+            "title": {
+              "en": "Token Stream",
+              "es": "Flujo de Tokens"
+            },
+            "subtitle": {
+              "en": "Compact subword chunks & integer IDs",
+              "es": "Fragmentos de texto e IDs numéricos"
+            },
+            "badge": "LLM",
+            "icon": "Cpu",
+            "accent": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-2-split",
+      "type": "token-split",
+      "durationSeconds": 6,
+      "narration": {
+        "en": "A common word is one token, while complex words break into chunks, each mapped to a unique ID.",
+        "es": "Una palabra común es un token, pero las largas se dividen en trozos con un número único."
+      },
+      "sfxCues": [
+        { "name": "whoosh", "offsetSeconds": 0.05, "volume": 0.25 },
+        { "name": "type", "offsetSeconds": 0.8, "volume": 0.3 },
+        { "name": "pop", "offsetSeconds": 1.6, "volume": 0.35 },
+        { "name": "chime", "offsetSeconds": 3.4, "volume": 0.3 }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "02 · TOKENIZATION",
+          "es": "02 · TOKENIZACIÓN"
+        },
+        "headline": {
+          "en": "Text Splits Into Numeric IDs",
+          "es": "El Texto se Divide en IDs"
+        },
+        "subheadline": {
+          "en": "Byte-Pair Encoding turns subwords into model vocabulary indices",
+          "es": "El tokenizador convierte fragmentos en índices del vocabulario"
+        },
+        "visualMetaphor": "Source prompt box splits with animated arrows into 5 color-coded token pills with integer IDs feeding into a Neural Network card.",
+        "sourcePrompt": {
+          "en": "\"Understanding AI!\"",
+          "es": "\"Understanding AI!\""
+        },
+        "character": {
+          "expression": "neutral",
+          "position": "bottom-right"
+        },
+        "tokens": [
+          { "text": "Under", "tokenId": 7619, "accent": "blue" },
+          { "text": "stand", "tokenId": 4832, "accent": "amber" },
+          { "text": "ing", "tokenId": 287, "accent": "emerald" },
+          { "text": " AI", "tokenId": 9552, "accent": "rose" },
+          { "text": "!", "tokenId": 0, "accent": "slate" }
+        ],
+        "cards": [
+          {
+            "id": "embedding-layer",
+            "title": {
+              "en": "Vector Embeddings",
+              "es": "Vectores Numéricos"
+            },
+            "subtitle": {
+              "en": "[7619, 4832, 287, 9552, 0] -> Math",
+              "es": "[7619, 4832, 287, 9552, 0] -> Cálculo"
+            },
+            "badge": "5 TOKENS",
+            "icon": "Binary",
+            "accent": "blue"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene-3-metrics",
+      "type": "metric-breakdown",
+      "durationSeconds": 7.5,
+      "narration": {
+        "en": "Roughly four characters make one token. More tokens mean higher cost, slower speed, and less memory.",
+        "es": "Cuatro letras equivalen a un token. Más tokens implican mayor costo, menos velocidad y menos memoria."
+      },
+      "sfxCues": [
+        { "name": "whoosh", "offsetSeconds": 0.05, "volume": 0.25 },
+        { "name": "click", "offsetSeconds": 0.9, "volume": 0.3 },
+        { "name": "chime", "offsetSeconds": 3.2, "volume": 0.35 }
+      ],
+      "visuals": {
+        "sectionTag": {
+          "en": "03 · THE TRADEOFF",
+          "es": "03 · EL COMPROMISO"
+        },
+        "headline": {
+          "en": "Why Tokens Matter",
+          "es": "Por Qué Importan los Tokens"
+        },
+        "subheadline": {
+          "en": "Every extra token directly affects latency, memory, and API billing",
+          "es": "Cada token adicional afecta latencia, memoria y costo de API"
+        },
+        "visualMetaphor": "Three animated counters with progress bars showing ~4 chars/token, 1,333 tokens/1k words, and 128K context window alongside an excited stick character.",
+        "character": {
+          "expression": "excited",
+          "position": "right",
+          "speechBubble": {
+            "en": "Tokens = Cost + Speed!",
+            "es": "¡Tokens = Costo y Velocidad!"
+          }
+        },
+        "metrics": [
+          {
+            "label": {
+              "en": "Average Characters / Token",
+              "es": "Caracteres Promedio / Token"
+            },
+            "value": 4,
+            "prefix": "~",
+            "suffix": " chars",
+            "maxValue": 8,
+            "accent": "amber"
+          },
+          {
+            "label": {
+              "en": "Tokens per 1,000 Words",
+              "es": "Tokens por 1,000 Palabras"
+            },
+            "value": 1333,
+            "suffix": " tok",
+            "maxValue": 2000,
+            "accent": "blue"
+          },
+          {
+            "label": {
+              "en": "Typical Context Budget",
+              "es": "Presupuesto de Contexto"
+            },
+            "value": 128,
+            "suffix": "K",
+            "maxValue": 200,
+            "accent": "emerald"
+          }
+        ],
+        "cards": [
+          {
+            "id": "tradeoff-summary",
+            "title": {
+              "en": "Efficiency Rule",
+              "es": "Regla de Eficiencia"
+            },
+            "subtitle": {
+              "en": "Shorter prompts = faster & cheaper AI",
+              "es": "Prompts concisos = IA más rápida y económica"
+            },
+            "badge": "TRADEOFF",
+            "icon": "Scale",
+            "accent": "rose"
+          }
+        ]
+      }
+    }
+  ]
+}

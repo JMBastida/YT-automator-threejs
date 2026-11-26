@@ -1,0 +1,25 @@
+{
+  "id": "php",
+  "displayName": "PHP",
+  "brandColor": "#777BB4",
+  "backingColor": "#121624",
+  "backingEmit": 0.15,
+  "borderColor": "#8993BE",
+  "grid": [
+    "....PPPPPPPPPPPP....",
+    "..PPPPPPPPPPPPPPPP..",
+    ".PPPPPPPWPPPPPPPPPP.",
+    "PPPWWWPPWWWPPWWWPPPP",
+    "PPPWPPWPWPPWPWPPWPPP",
+    "PPPWPPWPWPPWPWPPWPPP",
+    "PPPWWWPPWPPWPWWWPPPP",
+    "PPPWPPPPPPPPPWPPPPPP",
+    ".PPWPPPPPPPPPWPPPPP.",
+    "..PPPPPPPPPPPPPPPP..",
+    "....PPPPPPPPPPPP...."
+  ],
+  "palette": {
+    "P": { "color": "#777BB4", "emit": 0.85 },
+    "W": { "color": "#F8FAFC", "emit": 1.2 }
+  }
+}

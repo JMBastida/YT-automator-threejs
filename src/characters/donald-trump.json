@@ -1,0 +1,20 @@
+{
+  "id": "donald-trump",
+  "displayName": "Donald Trump",
+  "notes": "Sculpted swept-over blonde pompadour hairstyle, warm bronze skin, navy suit with signature red tie.",
+  "seed": 45,
+  "appearance": {
+    "skin": "#e8a46f",
+    "hairStyle": "pompadour",
+    "hairColor": "#e8c468",
+    "hatStyle": "none",
+    "eyeStyle": "classic",
+    "facialHair": "none",
+    "topStyle": "suit",
+    "topColor": "#1e3256",
+    "bottomStyle": "jeans",
+    "bottomColor": "#1e3256",
+    "shoeColor": "#181a20",
+    "accessory": "none"
+  }
+}

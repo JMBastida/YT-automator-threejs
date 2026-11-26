@@ -1,0 +1,75 @@
+1
+00:00:00,100 --> 00:00:02,455
+On November twelfth twenty twenty six, Nvidia's
+
+2
+00:00:02,455 --> 00:00:04,865
+iconic CEO Jensen Huang abruptly stepped down
+
+3
+00:00:04,865 --> 00:00:08,277
+after an explosive workplace infidelity scandal.
+
+4
+00:00:08,800 --> 00:00:11,501
+Disclosures revealed violations of company conduct rules
+
+5
+00:00:11,501 --> 00:00:13,752
+with subordinates and an executive at a
+
+6
+00:00:13,752 --> 00:00:15,313
+Singapore data center client.
+
+7
+00:00:15,833 --> 00:00:19,376
+Wall Street panicked immediately. Nvidia lost over
+
+8
+00:00:19,376 --> 00:00:21,436
+one trillion dollars in market value as
+
+9
+00:00:21,436 --> 00:00:23,222
+interim leadership stepped in.
+
+10
+00:00:23,733 --> 00:00:25,863
+The board cited strict governance rules, yet
+
+11
+00:00:25,863 --> 00:00:28,110
+investors, tech leaders, and the White House
+
+12
+00:00:28,110 --> 00:00:30,290
+rallied behind a one hundred eighty thousand
+
+13
+00:00:30,290 --> 00:00:31,699
+signature petition.
+
+14
+00:00:32,200 --> 00:00:34,234
+Just eleven days later, the board reversed
+
+15
+00:00:34,234 --> 00:00:38,134
+course unanimously. Huang returned to cheering staff,
+
+16
+00:00:38,134 --> 00:00:40,528
+and Nvidia stock surged thirty one percent.
+
+17
+00:00:41,033 --> 00:00:43,518
+Huang apologized for his mistakes, yet the
+
+18
+00:00:43,518 --> 00:00:45,640
+saga proved a bigger truth: global AI
+
+19
+00:00:45,640 --> 00:00:48,070
+still depends dangerously on one leader.

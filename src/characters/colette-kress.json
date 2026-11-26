@@ -1,0 +1,20 @@
+{
+  "id": "colette-kress",
+  "displayName": "Colette Kress",
+  "notes": "Executive navy blazer over cream blouse, shoulder-length blonde hair, classic expression.",
+  "seed": 52,
+  "appearance": {
+    "skin": "#f4cba6",
+    "hairStyle": "long",
+    "hairColor": "#dfc06d",
+    "hatStyle": "none",
+    "eyeStyle": "classic",
+    "facialHair": "none",
+    "topStyle": "jacket",
+    "topColor": "#25395c",
+    "bottomStyle": "cuffed",
+    "bottomColor": "#1e293b",
+    "shoeColor": "#262930",
+    "accessory": "none"
+  }
+}

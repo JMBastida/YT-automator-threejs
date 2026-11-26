@@ -1,0 +1,19 @@
+{
+  "id": "meta",
+  "displayName": "Meta",
+  "brandColor": "#0081FB",
+  "backingColor": "#131823",
+  "borderColor": "#38BDF8",
+  "grid": [
+    "..BBBB....BBBB..",
+    ".BBBBBB..BBBBBB.",
+    "BB....BBBB....BB",
+    "BB.....BB.....BB",
+    "BB....BBBB....BB",
+    ".BBBBBB..BBBBBB.",
+    "..BBBB....BBBB.."
+  ],
+  "palette": {
+    "B": { "color": "#38BDF8", "emit": 1.1 }
+  }
+}

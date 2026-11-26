@@ -1,0 +1,279 @@
+1
+00:00:00,100 --> 00:00:02,401
+Durante más de veinte años, una sola
+
+2
+00:00:02,401 --> 00:00:04,921
+letra mayúscula desactivó el cifrado HTTPS en
+
+3
+00:00:04,921 --> 00:00:08,023
+PHP. Si el protocolo llevaba la ese
+
+4
+00:00:08,023 --> 00:00:09,964
+en mayúscula, tus datos viajaban en texto
+
+5
+00:00:09,964 --> 00:00:10,445
+plano.
+
+6
+00:00:12,367 --> 00:00:15,238
+Si escribías https en minúscula usando file
+
+7
+00:00:15,238 --> 00:00:17,669
+get contents, PHP envolvía tu petición en
+
+8
+00:00:17,669 --> 00:00:20,815
+un túnel TLS seguro. Pero con la
+
+9
+00:00:20,815 --> 00:00:23,060
+ese mayúscula, esquivaba el cifrado sin ningún
+
+10
+00:00:23,060 --> 00:00:23,652
+aviso.
+
+11
+00:00:25,733 --> 00:00:27,965
+No saltaba ninguna excepción ni aparecía un
+
+12
+00:00:27,965 --> 00:00:31,030
+solo error en tus registros. PHP trataba
+
+13
+00:00:31,030 --> 00:00:33,593
+esa dirección segura como tráfico sin cifrar,
+
+14
+00:00:33,593 --> 00:00:36,309
+exponiendo cabeceras, datos y credenciales en la
+
+15
+00:00:36,309 --> 00:00:36,677
+red.
+
+16
+00:00:37,900 --> 00:00:39,811
+El culpable se esconde en el código
+
+17
+00:00:39,811 --> 00:00:42,642
+fuente en C de PHP. Para activar
+
+18
+00:00:42,642 --> 00:00:44,825
+SSL, comprueba si la longitud supera cuatro
+
+19
+00:00:44,825 --> 00:00:47,113
+y la posición cuatro es ese minúscula.
+
+20
+00:00:48,113 --> 00:00:49,486
+En mayúscula, falla.
+
+21
+00:00:51,333 --> 00:00:53,514
+Justo al lado estaba exactamente el mismo
+
+22
+00:00:53,514 --> 00:00:56,620
+fallo para FTP seguro. Como FTP tiene
+
+23
+00:00:56,620 --> 00:00:59,045
+una letra menos, el código miraba la
+
+24
+00:00:59,045 --> 00:01:01,965
+posición tres buscando ese minúscula, dejando FTPS
+
+25
+00:01:01,965 --> 00:01:02,691
+sin cifrar.
+
+26
+00:01:03,267 --> 00:01:05,166
+Este fallo entró en PHP cuatro punto
+
+27
+00:01:05,166 --> 00:01:07,334
+tres hace más de dos décadas, sobrevivió
+
+28
+00:01:07,334 --> 00:01:09,233
+a cambios hace nueve años y llegó
+
+29
+00:01:09,233 --> 00:01:11,559
+hasta PHP ocho punto cinco, con severidad
+
+30
+00:01:11,559 --> 00:01:13,046
+alta de ocho punto dos.
+
+31
+00:01:14,900 --> 00:01:16,749
+En redes muchos bromearon diciendo que no
+
+32
+00:01:16,749 --> 00:01:19,267
+era un error, preguntando quién escribe protocolos
+
+33
+00:01:19,267 --> 00:01:22,478
+en mayúscula. Pero el estándar oficial RFC
+
+34
+00:01:22,478 --> 00:01:24,354
+treinta y nueve ochenta y seis exige
+
+35
+00:01:24,354 --> 00:01:26,144
+ignorar mayúsculas y minúsculas.
+
+36
+00:01:28,000 --> 00:01:29,976
+Un programador no escribe esa mayúscula por
+
+37
+00:01:29,976 --> 00:01:32,624
+accidente, un atacante la inyecta a propósito.
+
+38
+00:01:33,624 --> 00:01:35,711
+Al colar direcciones mixtas en webhooks o
+
+39
+00:01:35,711 --> 00:01:38,712
+redirecciones, puede forzar envíos silenciosos en texto
+
+40
+00:01:38,712 --> 00:01:39,258
+plano.
+
+41
+00:01:39,900 --> 00:01:41,323
+Lo peor es que evitar file get
+
+42
+00:01:41,323 --> 00:01:45,577
+contents directamente tampoco protegía tu aplicación. Funciones
+
+43
+00:01:45,577 --> 00:01:47,554
+internas de PHP como exif read data
+
+44
+00:01:47,554 --> 00:01:49,366
+o simple XML load file usan ese
+
+45
+00:01:49,366 --> 00:01:50,915
+mismo motor por debajo.
+
+46
+00:01:52,100 --> 00:01:54,510
+Cuando cualquiera de esas funciones descarga una
+
+47
+00:01:54,510 --> 00:01:56,468
+imagen remota o un archivo XML con
+
+48
+00:01:56,468 --> 00:01:58,833
+ese mayúscula, el paquete choca contra esa
+
+49
+00:01:58,833 --> 00:02:00,641
+validación en C y se desvía fuera
+
+50
+00:02:00,641 --> 00:02:01,153
+de TLS.
+
+51
+00:02:01,667 --> 00:02:03,489
+En lugar de un túnel cifrado, tu
+
+52
+00:02:03,489 --> 00:02:05,981
+servidor abre una conexión transparente en la
+
+53
+00:02:05,981 --> 00:02:08,893
+red, permitiendo interceptar peticiones y claves mientras
+
+54
+00:02:08,893 --> 00:02:11,229
+versiones antiguas de PHP siguen vulnerables sin
+
+55
+00:02:11,229 --> 00:02:11,759
+parche.
+
+56
+00:02:12,767 --> 00:02:15,504
+Y al final llegó la polémica. Muchos
+
+57
+00:02:15,504 --> 00:02:17,969
+aplaudieron a la inteligencia artificial por descubrir
+
+58
+00:02:17,969 --> 00:02:19,617
+un fallo de veinte años, pero una
+
+59
+00:02:19,617 --> 00:02:21,434
+persona ya lo había publicado antes y
+
+60
+00:02:21,434 --> 00:02:22,783
+casi nadie le hizo caso.
+
+61
+00:02:25,067 --> 00:02:26,478
+Tanto si la IA halló el fallo
+
+62
+00:02:26,478 --> 00:02:28,172
+en el código C como si rescató
+
+63
+00:02:28,172 --> 00:02:30,812
+aquel aviso ignorado, el parche actual normaliza
+
+64
+00:02:30,812 --> 00:02:33,070
+el protocolo para blindar cualquier variante dentro
+
+65
+00:02:33,070 --> 00:02:33,550
+de TLS.
+
+66
+00:02:36,367 --> 00:02:38,074
+El código antiguo no es malo por
+
+67
+00:02:38,074 --> 00:02:40,023
+ser viejo, pero veinte años en producción
+
+68
+00:02:40,023 --> 00:02:43,403
+nunca garantizan perfección. A veces, toda la
+
+69
+00:02:43,403 --> 00:02:45,419
+barrera entre seguridad y texto plano es
+
+70
+00:02:45,419 --> 00:02:46,279
+una mayúscula.

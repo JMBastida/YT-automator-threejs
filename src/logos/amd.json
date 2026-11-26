@@ -1,0 +1,21 @@
+{
+  "id": "amd",
+  "displayName": "AMD",
+  "brandColor": "#F43F5E",
+  "backingColor": "#131823",
+  "borderColor": "#F43F5E",
+  "grid": [
+    "WWWWWWWWWWWW",
+    "W..WWWWWWWWW",
+    "W....WWWWWWW",
+    "W......WWWWW",
+    "W...WW..WWWW",
+    "W..W....WWWW",
+    "W.W.....WWWW",
+    "WW.......WWW",
+    "WWWWWWWWWWWW"
+  ],
+  "palette": {
+    "W": { "color": "#F8FAFC", "emit": 1.0 }
+  }
+}

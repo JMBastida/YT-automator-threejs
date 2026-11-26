@@ -1,0 +1,26 @@
+{
+  "id": "google",
+  "displayName": "Google",
+  "brandColor": "#4285F4",
+  "backingColor": "#131823",
+  "borderColor": "#475569",
+  "grid": [
+    "....RRRRRR....",
+    "..RRRRRRRRRR..",
+    ".RRR......RRR.",
+    ".YY...........",
+    ".YY...........",
+    ".YY.....BBBBB.",
+    ".YY.....BBBBB.",
+    ".YY........BB.",
+    ".GGG......BBB.",
+    "..GGGGGGGGGG..",
+    "....GGGGGG...."
+  ],
+  "palette": {
+    "R": { "color": "#EA4335", "emit": 0.95 },
+    "Y": { "color": "#FBBC05", "emit": 0.95 },
+    "G": { "color": "#34A853", "emit": 0.95 },
+    "B": { "color": "#4285F4", "emit": 0.95 }
+  }
+}
